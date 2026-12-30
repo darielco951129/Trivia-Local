@@ -1,0 +1,3442 @@
+[
+ {
+  "id": "LIT-0001",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió Don Quijote de la Mancha?",
+  "opciones": [
+   "Federico García Lorca",
+   "Miguel de Cervantes",
+   "Lope de Vega",
+   "Francisco de Quevedo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La novela fue escrita por Miguel de Cervantes.",
+  "imagen": null,
+  "fuente": "Biblioteca Nacional de España"
+ },
+ {
+  "id": "LIT-0002",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Cómo se llama el lugar donde transcurre gran parte de La Odisea?",
+  "opciones": [
+   "Ítaca y el Mediterráneo",
+   "Camelot",
+   "Macondo",
+   "La Mancha"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La obra narra el viaje de regreso de Odiseo a Ítaca.",
+  "imagen": null,
+  "fuente": "The British Museum"
+ },
+ {
+  "id": "LIT-0003",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué escritor creó al detective Sherlock Holmes?",
+  "opciones": [
+   "Agatha Christie",
+   "Arthur Conan Doyle",
+   "Edgar Allan Poe",
+   "Charles Dickens"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "Sherlock Holmes fue creado por Arthur Conan Doyle.",
+  "imagen": null,
+  "fuente": "British Library"
+ },
+ {
+  "id": "LIT-5001",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «Don Quijote de la Mancha»?",
+  "opciones": [
+   "Cervantes",
+   "Lope de Vega",
+   "Quevedo",
+   "Góngora"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "Respuesta: Cervantes.",
+  "imagen": null,
+  "fuente": null
+ },
+ {
+  "id": "LIT-5002",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «Cien años de soledad»?",
+  "opciones": [
+   "Vargas Llosa",
+   "García Márquez",
+   "Cortázar",
+   "Carpentier"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "Respuesta: García Márquez.",
+  "imagen": null,
+  "fuente": null
+ },
+ {
+  "id": "LIT-1001",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «Romeo y Julieta»?",
+  "opciones": [
+   "Cirilo Villaverde",
+   "William Shakespeare",
+   "Jonathan Swift",
+   "Calderón de la Barca"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es William Shakespeare.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1002",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «Hamlet»?",
+  "opciones": [
+   "Mark Twain",
+   "Goethe",
+   "Arthur Conan Doyle",
+   "William Shakespeare"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es William Shakespeare.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1003",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «Macbeth»?",
+  "opciones": [
+   "León Tolstói",
+   "Charles Dickens",
+   "Marcel Proust",
+   "William Shakespeare"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es William Shakespeare.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1004",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «Otelo»?",
+  "opciones": [
+   "Daniel Defoe",
+   "William Shakespeare",
+   "Julio Verne",
+   "Umberto Eco"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es William Shakespeare.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1005",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «El rey Lear»?",
+  "opciones": [
+   "William Shakespeare",
+   "Umberto Eco",
+   "José Hernández",
+   "Charles Dickens"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es William Shakespeare.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1006",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «La Odisea»?",
+  "opciones": [
+   "Alejandro Dumas",
+   "Robert Louis Stevenson",
+   "Homero",
+   "Gustave Flaubert"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Homero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1007",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «La Eneida»?",
+  "opciones": [
+   "José Zorrilla",
+   "Virgilio",
+   "Aldous Huxley",
+   "Alejandro Dumas"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Virgilio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1008",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «La Divina Comedia»?",
+  "opciones": [
+   "Dante Alighieri",
+   "Virgilio",
+   "José Martí",
+   "Sófocles"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Dante Alighieri.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1009",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «La Edad de Oro»?",
+  "opciones": [
+   "José Martí",
+   "Jack London",
+   "Marcel Proust",
+   "Bram Stoker"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es José Martí.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1010",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «Ismaelillo»?",
+  "opciones": [
+   "José Zorrilla",
+   "Umberto Eco",
+   "Juan Ramón Jiménez",
+   "José Martí"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es José Martí.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1011",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «Versos sencillos»?",
+  "opciones": [
+   "Emily Brontë",
+   "Rómulo Gallegos",
+   "José Martí",
+   "Thomas Mann"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es José Martí.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1012",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «El principito»?",
+  "opciones": [
+   "Julio Verne",
+   "Antoine de Saint-Exupéry",
+   "José Lezama Lima",
+   "Isabel Allende"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Antoine de Saint-Exupéry.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1013",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «Los miserables»?",
+  "opciones": [
+   "Alejandro Dumas",
+   "Victor Hugo",
+   "Robert Louis Stevenson",
+   "Gustave Flaubert"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Victor Hugo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1014",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «Nuestra Señora de París»?",
+  "opciones": [
+   "José Zorrilla",
+   "Victor Hugo",
+   "Lope de Vega",
+   "Fiódor Dostoyevski"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Victor Hugo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1015",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «Los tres mosqueteros»?",
+  "opciones": [
+   "Robert Louis Stevenson",
+   "Daniel Defoe",
+   "Alejandro Dumas",
+   "Voltaire"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Alejandro Dumas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1016",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «El conde de Montecristo»?",
+  "opciones": [
+   "Calderón de la Barca",
+   "Mario Vargas Llosa",
+   "Alejo Carpentier",
+   "Alejandro Dumas"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Alejandro Dumas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1017",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «La vuelta al mundo en ochenta días»?",
+  "opciones": [
+   "Bram Stoker",
+   "Lope de Vega",
+   "Julio Verne",
+   "Umberto Eco"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Julio Verne.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1018",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «Veinte mil leguas de viaje submarino»?",
+  "opciones": [
+   "Julio Verne",
+   "Emily Brontë",
+   "José Zorrilla",
+   "Alejo Carpentier"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Julio Verne.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1019",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «Viaje al centro de la Tierra»?",
+  "opciones": [
+   "Julio Verne",
+   "H. G. Wells",
+   "Bram Stoker",
+   "Antoine de Saint-Exupéry"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Julio Verne.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1020",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «De la Tierra a la Luna»?",
+  "opciones": [
+   "William Shakespeare",
+   "Sófocles",
+   "Hans Christian Andersen",
+   "Julio Verne"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Julio Verne.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1021",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «Las aventuras de Tom Sawyer»?",
+  "opciones": [
+   "Jane Austen",
+   "Jack London",
+   "Mark Twain",
+   "Fiódor Dostoyevski"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Mark Twain.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1022",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «Las aventuras de Huckleberry Finn»?",
+  "opciones": [
+   "H. G. Wells",
+   "Mark Twain",
+   "Mary Shelley",
+   "Gustave Flaubert"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Mark Twain.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1023",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «El viejo y el mar»?",
+  "opciones": [
+   "Jack London",
+   "Ernest Hemingway",
+   "Voltaire",
+   "Marcel Proust"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Ernest Hemingway.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1024",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «Por quién doblan las campanas»?",
+  "opciones": [
+   "Ernest Hemingway",
+   "Molière",
+   "H. G. Wells",
+   "Homero"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Ernest Hemingway.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1025",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «Adiós a las armas»?",
+  "opciones": [
+   "Ernest Hemingway",
+   "Fiódor Dostoyevski",
+   "Mark Twain",
+   "Jack London"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Ernest Hemingway.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1026",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «La metamorfosis»?",
+  "opciones": [
+   "Julio Cortázar",
+   "Franz Kafka",
+   "Fiódor Dostoyevski",
+   "Jonathan Swift"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Franz Kafka.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1027",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «El proceso»?",
+  "opciones": [
+   "Antoine de Saint-Exupéry",
+   "Calderón de la Barca",
+   "Franz Kafka",
+   "Pablo Neruda"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Franz Kafka.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1028",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «El castillo»?",
+  "opciones": [
+   "Franz Kafka",
+   "Arthur Conan Doyle",
+   "William Shakespeare",
+   "Virgilio"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Franz Kafka.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1029",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «1984»?",
+  "opciones": [
+   "George Orwell",
+   "Juan Ramón Jiménez",
+   "Thomas Mann",
+   "Julio Verne"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es George Orwell.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1030",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «Rebelión en la granja»?",
+  "opciones": [
+   "George Orwell",
+   "Aldous Huxley",
+   "Lewis Carroll",
+   "Goethe"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es George Orwell.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1031",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «Frankenstein»?",
+  "opciones": [
+   "Mary Shelley",
+   "Miguel de Cervantes",
+   "Antoine de Saint-Exupéry",
+   "George Orwell"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Mary Shelley.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1032",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «Drácula»?",
+  "opciones": [
+   "José Zorrilla",
+   "Juan Rulfo",
+   "Bram Stoker",
+   "Julio Verne"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Bram Stoker.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1033",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «La isla del tesoro»?",
+  "opciones": [
+   "José Hernández",
+   "Robert Louis Stevenson",
+   "Voltaire",
+   "Hans Christian Andersen"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Robert Louis Stevenson.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1034",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Quién escribió «Robinson Crusoe»?",
+  "opciones": [
+   "Rómulo Gallegos",
+   "Lope de Vega",
+   "Daniel Defoe",
+   "Fiódor Dostoyevski"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Daniel Defoe.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1035",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «Los viajes de Gulliver»?",
+  "opciones": [
+   "Juan Rulfo",
+   "Jonathan Swift",
+   "Lewis Carroll",
+   "Daniel Defoe"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Jonathan Swift.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1036",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «Alicia en el país de las maravillas»?",
+  "opciones": [
+   "Robert Louis Stevenson",
+   "Lewis Carroll",
+   "Dante Alighieri",
+   "Alejo Carpentier"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Lewis Carroll.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1037",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «Moby Dick»?",
+  "opciones": [
+   "Herman Melville",
+   "Charlotte Brontë",
+   "Miguel de Cervantes",
+   "Cirilo Villaverde"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Herman Melville.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1038",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «Oliver Twist»?",
+  "opciones": [
+   "Arthur Conan Doyle",
+   "Charlotte Brontë",
+   "Mario Vargas Llosa",
+   "Charles Dickens"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Charles Dickens.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1039",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «David Copperfield»?",
+  "opciones": [
+   "Gabriel García Márquez",
+   "George Orwell",
+   "Umberto Eco",
+   "Charles Dickens"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Charles Dickens.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1040",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «Grandes esperanzas»?",
+  "opciones": [
+   "H. G. Wells",
+   "Rómulo Gallegos",
+   "Charles Dickens",
+   "José Martí"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Charles Dickens.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1041",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «Historia de dos ciudades»?",
+  "opciones": [
+   "Charles Dickens",
+   "James Joyce",
+   "José Lezama Lima",
+   "Albert Camus"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Charles Dickens.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1042",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «Orgullo y prejuicio»?",
+  "opciones": [
+   "Daniel Defoe",
+   "Jane Austen",
+   "Franz Kafka",
+   "Victor Hugo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Jane Austen.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1043",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «Emma»?",
+  "opciones": [
+   "Dante Alighieri",
+   "H. G. Wells",
+   "Mary Shelley",
+   "Jane Austen"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Jane Austen.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1044",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «Sentido y sensibilidad»?",
+  "opciones": [
+   "Jane Austen",
+   "Hans Christian Andersen",
+   "Virgilio",
+   "Dante Alighieri"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Jane Austen.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1045",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «Cumbres borrascosas»?",
+  "opciones": [
+   "H. G. Wells",
+   "Voltaire",
+   "Federico García Lorca",
+   "Emily Brontë"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Emily Brontë.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1046",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «Jane Eyre»?",
+  "opciones": [
+   "Federico García Lorca",
+   "León Tolstói",
+   "Charlotte Brontë",
+   "Victor Hugo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Charlotte Brontë.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1047",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «Guerra y paz»?",
+  "opciones": [
+   "León Tolstói",
+   "Virgilio",
+   "Julio Verne",
+   "Gabriel García Márquez"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es León Tolstói.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1048",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «Ana Karénina»?",
+  "opciones": [
+   "Lope de Vega",
+   "Rómulo Gallegos",
+   "Julio Verne",
+   "León Tolstói"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es León Tolstói.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1049",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «Crimen y castigo»?",
+  "opciones": [
+   "Marcel Proust",
+   "Umberto Eco",
+   "Arthur Conan Doyle",
+   "Fiódor Dostoyevski"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Fiódor Dostoyevski.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1050",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «Los hermanos Karamázov»?",
+  "opciones": [
+   "Homero",
+   "James Joyce",
+   "Fiódor Dostoyevski",
+   "Juan Ramón Jiménez"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Fiódor Dostoyevski.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1051",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «El idiota»?",
+  "opciones": [
+   "Antoine de Saint-Exupéry",
+   "Daniel Defoe",
+   "Fiódor Dostoyevski",
+   "Sófocles"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Fiódor Dostoyevski.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1052",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «Madame Bovary»?",
+  "opciones": [
+   "Antoine de Saint-Exupéry",
+   "Herman Melville",
+   "Virgilio",
+   "Gustave Flaubert"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Gustave Flaubert.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1053",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «El retrato de Dorian Gray»?",
+  "opciones": [
+   "Dante Alighieri",
+   "Albert Camus",
+   "Oscar Wilde",
+   "Daniel Defoe"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Oscar Wilde.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1054",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «Novelas ejemplares»?",
+  "opciones": [
+   "James Joyce",
+   "Julio Verne",
+   "Daniel Defoe",
+   "Miguel de Cervantes"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Miguel de Cervantes.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1055",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «Fuenteovejuna»?",
+  "opciones": [
+   "Sófocles",
+   "Alejandro Dumas",
+   "Lope de Vega",
+   "Hans Christian Andersen"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Lope de Vega.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1056",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «La vida es sueño»?",
+  "opciones": [
+   "Victor Hugo",
+   "Calderón de la Barca",
+   "Oscar Wilde",
+   "Thomas Mann"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Calderón de la Barca.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1057",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «La Celestina»?",
+  "opciones": [
+   "Federico García Lorca",
+   "Mario Vargas Llosa",
+   "Fernando de Rojas",
+   "Mary Shelley"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Fernando de Rojas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1058",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «Don Juan Tenorio»?",
+  "opciones": [
+   "Aldous Huxley",
+   "Jane Austen",
+   "Federico García Lorca",
+   "José Zorrilla"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es José Zorrilla.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1059",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «Bodas de sangre»?",
+  "opciones": [
+   "Federico García Lorca",
+   "Arthur Conan Doyle",
+   "Alejo Carpentier",
+   "Calderón de la Barca"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Federico García Lorca.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1060",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «La casa de Bernarda Alba»?",
+  "opciones": [
+   "Julio Verne",
+   "Pablo Neruda",
+   "Voltaire",
+   "Federico García Lorca"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Federico García Lorca.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1061",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «Yerma»?",
+  "opciones": [
+   "Federico García Lorca",
+   "Juan Ramón Jiménez",
+   "Mario Vargas Llosa",
+   "Albert Camus"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Federico García Lorca.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1062",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «Romancero gitano»?",
+  "opciones": [
+   "Arthur Conan Doyle",
+   "Federico García Lorca",
+   "Thomas Mann",
+   "Lewis Carroll"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Federico García Lorca.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1063",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «Platero y yo»?",
+  "opciones": [
+   "George Orwell",
+   "Charlotte Brontë",
+   "Juan Ramón Jiménez",
+   "León Tolstói"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Juan Ramón Jiménez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1064",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «El coronel no tiene quien le escriba»?",
+  "opciones": [
+   "Victor Hugo",
+   "Gabriel García Márquez",
+   "Gustave Flaubert",
+   "Emily Brontë"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Gabriel García Márquez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1065",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «Crónica de una muerte anunciada»?",
+  "opciones": [
+   "Julio Cortázar",
+   "José Martí",
+   "Gabriel García Márquez",
+   "Virgilio"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Gabriel García Márquez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1066",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «El amor en los tiempos del cólera»?",
+  "opciones": [
+   "Voltaire",
+   "Sófocles",
+   "Gabriel García Márquez",
+   "Pablo Neruda"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Gabriel García Márquez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1067",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió «La ciudad y los perros»?",
+  "opciones": [
+   "Gustave Flaubert",
+   "Herman Melville",
+   "Mario Vargas Llosa",
+   "Charles Dickens"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Mario Vargas Llosa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1068",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «La fiesta del Chivo»?",
+  "opciones": [
+   "Mario Vargas Llosa",
+   "Jonathan Swift",
+   "Charles Dickens",
+   "James Joyce"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Mario Vargas Llosa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1069",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «Rayuela»?",
+  "opciones": [
+   "Federico García Lorca",
+   "Alejandro Dumas",
+   "Julio Cortázar",
+   "Mark Twain"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Julio Cortázar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1070",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «Bestiario»?",
+  "opciones": [
+   "H. G. Wells",
+   "Albert Camus",
+   "Julio Cortázar",
+   "Charles Dickens"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Julio Cortázar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1071",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «El siglo de las luces»?",
+  "opciones": [
+   "Mario Vargas Llosa",
+   "José Martí",
+   "Alejo Carpentier",
+   "Miguel de Cervantes"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Alejo Carpentier.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1072",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «El reino de este mundo»?",
+  "opciones": [
+   "Calderón de la Barca",
+   "Lope de Vega",
+   "Alejo Carpentier",
+   "H. G. Wells"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Alejo Carpentier.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1073",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «Los pasos perdidos»?",
+  "opciones": [
+   "Alejo Carpentier",
+   "Aldous Huxley",
+   "James Joyce",
+   "León Tolstói"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Alejo Carpentier.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1074",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «Cecilia Valdés»?",
+  "opciones": [
+   "Cirilo Villaverde",
+   "Aldous Huxley",
+   "Julio Cortázar",
+   "Sófocles"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Cirilo Villaverde.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1075",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «Paradiso»?",
+  "opciones": [
+   "Julio Verne",
+   "Dante Alighieri",
+   "Federico García Lorca",
+   "José Lezama Lima"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es José Lezama Lima.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1076",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «Pedro Páramo»?",
+  "opciones": [
+   "Mario Vargas Llosa",
+   "Juan Rulfo",
+   "Hans Christian Andersen",
+   "Daniel Defoe"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Juan Rulfo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1077",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «Canto general»?",
+  "opciones": [
+   "Isabel Allende",
+   "Mario Vargas Llosa",
+   "Pablo Neruda",
+   "James Joyce"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Pablo Neruda.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1078",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «Doña Bárbara»?",
+  "opciones": [
+   "Charlotte Brontë",
+   "Sófocles",
+   "Rómulo Gallegos",
+   "Juan Rulfo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Rómulo Gallegos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1079",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «Martín Fierro»?",
+  "opciones": [
+   "Fiódor Dostoyevski",
+   "Herman Melville",
+   "José Hernández",
+   "Lope de Vega"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es José Hernández.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1080",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «La casa de los espíritus»?",
+  "opciones": [
+   "Isabel Allende",
+   "Juan Ramón Jiménez",
+   "José Zorrilla",
+   "Ernest Hemingway"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Isabel Allende.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1081",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «El nombre de la rosa»?",
+  "opciones": [
+   "Mark Twain",
+   "Umberto Eco",
+   "Daniel Defoe",
+   "Rómulo Gallegos"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Umberto Eco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1082",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «El extranjero»?",
+  "opciones": [
+   "Albert Camus",
+   "Mario Vargas Llosa",
+   "Julio Verne",
+   "H. G. Wells"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Albert Camus.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1083",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «La peste»?",
+  "opciones": [
+   "Albert Camus",
+   "Franz Kafka",
+   "Goethe",
+   "Gustave Flaubert"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Albert Camus.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1084",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «Ulises»?",
+  "opciones": [
+   "Sófocles",
+   "Victor Hugo",
+   "James Joyce",
+   "Juan Ramón Jiménez"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es James Joyce.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1085",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «En busca del tiempo perdido»?",
+  "opciones": [
+   "Isabel Allende",
+   "Victor Hugo",
+   "Marcel Proust",
+   "Mary Shelley"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Marcel Proust.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1086",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «Fausto»?",
+  "opciones": [
+   "Goethe",
+   "José Martí",
+   "José Lezama Lima",
+   "Mario Vargas Llosa"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Goethe.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1087",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «El avaro»?",
+  "opciones": [
+   "Hans Christian Andersen",
+   "Molière",
+   "José Martí",
+   "Goethe"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Molière.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1088",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «Tartufo»?",
+  "opciones": [
+   "Juan Rulfo",
+   "Thomas Mann",
+   "Franz Kafka",
+   "Molière"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Molière.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1089",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «Edipo rey»?",
+  "opciones": [
+   "Homero",
+   "Julio Cortázar",
+   "Charlotte Brontë",
+   "Sófocles"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Sófocles.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1090",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «Antígona»?",
+  "opciones": [
+   "Isabel Allende",
+   "Sófocles",
+   "Molière",
+   "Lewis Carroll"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Sófocles.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1091",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «Cándido»?",
+  "opciones": [
+   "Arthur Conan Doyle",
+   "George Orwell",
+   "Alejo Carpentier",
+   "Voltaire"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Voltaire.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1092",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «La montaña mágica»?",
+  "opciones": [
+   "Carlo Collodi",
+   "Arthur Conan Doyle",
+   "Robert Louis Stevenson",
+   "Thomas Mann"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Thomas Mann.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1093",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «El patito feo»?",
+  "opciones": [
+   "Miguel de Cervantes",
+   "Hans Christian Andersen",
+   "Rómulo Gallegos",
+   "Charlotte Brontë"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Hans Christian Andersen.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1094",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «La sirenita»?",
+  "opciones": [
+   "Hans Christian Andersen",
+   "Molière",
+   "Calderón de la Barca",
+   "Umberto Eco"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Hans Christian Andersen.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1095",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «Las aventuras de Pinocho»?",
+  "opciones": [
+   "Sófocles",
+   "Voltaire",
+   "Daniel Defoe",
+   "Carlo Collodi"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Carlo Collodi.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1096",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «Colmillo Blanco»?",
+  "opciones": [
+   "George Orwell",
+   "William Shakespeare",
+   "Albert Camus",
+   "Jack London"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Jack London.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1097",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «La llamada de lo salvaje»?",
+  "opciones": [
+   "Jack London",
+   "José Zorrilla",
+   "Carlo Collodi",
+   "Fernando de Rojas"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Jack London.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1098",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «Estudio en escarlata»?",
+  "opciones": [
+   "Fiódor Dostoyevski",
+   "Cirilo Villaverde",
+   "Carlo Collodi",
+   "Arthur Conan Doyle"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Arthur Conan Doyle.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1099",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «La guerra de los mundos»?",
+  "opciones": [
+   "Virgilio",
+   "Emily Brontë",
+   "Thomas Mann",
+   "H. G. Wells"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es H. G. Wells.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-1100",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «La máquina del tiempo»?",
+  "opciones": [
+   "H. G. Wells",
+   "William Shakespeare",
+   "George Orwell",
+   "Herman Melville"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es H. G. Wells.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2001",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece Sancho Panza?",
+  "opciones": [
+   "La Celestina",
+   "Don Quijote de la Mancha",
+   "Las mil y una noches",
+   "El amor en los tiempos del cólera"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Don Quijote de la Mancha.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2002",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece Mercucio?",
+  "opciones": [
+   "Macbeth",
+   "Grandes esperanzas",
+   "Romeo y Julieta",
+   "El maravilloso mago de Oz"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Romeo y Julieta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2003",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece Ofelia?",
+  "opciones": [
+   "1984",
+   "Rebelión en la granja",
+   "El siglo de las luces",
+   "Hamlet"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Hamlet.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2004",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece Yago?",
+  "opciones": [
+   "El hobbit",
+   "Otelo",
+   "Madame Bovary",
+   "El principito"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Otelo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2005",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece Banquo?",
+  "opciones": [
+   "Macbeth",
+   "La Celestina",
+   "Drácula",
+   "Las mil y una noches"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Macbeth.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2006",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece Cordelia?",
+  "opciones": [
+   "Guerra y paz",
+   "Frankenstein",
+   "Ana Karénina",
+   "El rey Lear"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es El rey Lear.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2007",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece Penélope?",
+  "opciones": [
+   "El siglo de las luces",
+   "Cumbres borrascosas",
+   "La Odisea",
+   "Las aventuras de Tom Sawyer"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es La Odisea.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2008",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece Héctor?",
+  "opciones": [
+   "Cecilia Valdés",
+   "Don Quijote de la Mancha",
+   "Un mundo feliz",
+   "La Ilíada"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es La Ilíada.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2009",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece Dido?",
+  "opciones": [
+   "La Eneida",
+   "Las aventuras de Pinocho",
+   "Oliver Twist",
+   "Robinson Crusoe"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es La Eneida.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2010",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece Beatriz, que guía al poeta por el Paraíso?",
+  "opciones": [
+   "El reino de este mundo",
+   "Fuenteovejuna",
+   "La Divina Comedia",
+   "El extranjero"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es La Divina Comedia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2011",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece el zorro que pide ser domesticado?",
+  "opciones": [
+   "El principito",
+   "Harry Potter",
+   "Peter Pan",
+   "El viejo y el mar"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es El principito.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2012",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece Jean Valjean?",
+  "opciones": [
+   "La Edad de Oro",
+   "Rebelión en la granja",
+   "Los miserables",
+   "El extranjero"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Los miserables.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2013",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece Quasimodo?",
+  "opciones": [
+   "Nuestra Señora de París",
+   "La vida es sueño",
+   "Romeo y Julieta",
+   "Un mundo feliz"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Nuestra Señora de París.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2014",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece D'Artagnan?",
+  "opciones": [
+   "Peter Pan",
+   "Los tres mosqueteros",
+   "La vuelta al mundo en ochenta días",
+   "El maravilloso mago de Oz"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Los tres mosqueteros.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2015",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece Edmundo Dantés?",
+  "opciones": [
+   "Las mil y una noches",
+   "Los hermanos Karamázov",
+   "El conde de Montecristo",
+   "Fuenteovejuna"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es El conde de Montecristo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2016",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece Phileas Fogg?",
+  "opciones": [
+   "Drácula",
+   "La vuelta al mundo en ochenta días",
+   "La Odisea",
+   "Los tres mosqueteros"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es La vuelta al mundo en ochenta días.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2017",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece el capitán Nemo?",
+  "opciones": [
+   "Veinte mil leguas de viaje submarino",
+   "Viaje al centro de la Tierra",
+   "Rebelión en la granja",
+   "La Odisea"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Veinte mil leguas de viaje submarino.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2018",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece el profesor Lidenbrock?",
+  "opciones": [
+   "Jane Eyre",
+   "Don Quijote de la Mancha",
+   "La Ilíada",
+   "Viaje al centro de la Tierra"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Viaje al centro de la Tierra.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2019",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece Long John Silver?",
+  "opciones": [
+   "La isla del tesoro",
+   "Hamlet",
+   "La Eneida",
+   "La Ilíada"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es La isla del tesoro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2020",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece el personaje llamado Viernes?",
+  "opciones": [
+   "Macbeth",
+   "El nombre de la rosa",
+   "Robinson Crusoe",
+   "El amor en los tiempos del cólera"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Robinson Crusoe.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2021",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece la niña Becky Thatcher?",
+  "opciones": [
+   "Hamlet",
+   "Las aventuras de Tom Sawyer",
+   "El cantar de mio Cid",
+   "Romeo y Julieta"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Las aventuras de Tom Sawyer.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2022",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece el capitán Ahab?",
+  "opciones": [
+   "El retrato de Dorian Gray",
+   "Orgullo y prejuicio",
+   "Moby Dick",
+   "El idiota"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Moby Dick.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2023",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece el anciano Fagin?",
+  "opciones": [
+   "La Edad de Oro",
+   "El extranjero",
+   "Oliver Twist",
+   "El señor de los anillos"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Oliver Twist.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2024",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece Uriah Heep?",
+  "opciones": [
+   "Drácula",
+   "Grandes esperanzas",
+   "Cumbres borrascosas",
+   "David Copperfield"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es David Copperfield.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2025",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece la señorita Havisham?",
+  "opciones": [
+   "La Ilíada",
+   "Guerra y paz",
+   "La peste",
+   "Grandes esperanzas"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Grandes esperanzas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2026",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece Ebenezer Scrooge?",
+  "opciones": [
+   "Macbeth",
+   "Crónica de una muerte anunciada",
+   "Cien años de soledad",
+   "Canción de Navidad"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Canción de Navidad.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2027",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece Elizabeth Bennet?",
+  "opciones": [
+   "La vuelta al mundo en ochenta días",
+   "Orgullo y prejuicio",
+   "Hamlet",
+   "Ulises"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Orgullo y prejuicio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2028",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece Heathcliff?",
+  "opciones": [
+   "El maravilloso mago de Oz",
+   "Cumbres borrascosas",
+   "Los miserables",
+   "David Copperfield"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Cumbres borrascosas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2029",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece el señor Rochester?",
+  "opciones": [
+   "Jane Eyre",
+   "Frankenstein",
+   "Oliver Twist",
+   "1984"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Jane Eyre.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2030",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece el capitán Robert Walton?",
+  "opciones": [
+   "Frankenstein",
+   "La Ilíada",
+   "El viejo y el mar",
+   "La isla del tesoro"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Frankenstein.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2031",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece Van Helsing?",
+  "opciones": [
+   "Drácula",
+   "La casa de Bernarda Alba",
+   "Robinson Crusoe",
+   "Frankenstein"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Drácula.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2032",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece Natasha Rostova?",
+  "opciones": [
+   "Guerra y paz",
+   "El proceso",
+   "Pedro Páramo",
+   "La Ilíada"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Guerra y paz.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2033",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece el conde Vronski?",
+  "opciones": [
+   "La casa de Bernarda Alba",
+   "Ana Karénina",
+   "Canción de Navidad",
+   "Frankenstein"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Ana Karénina.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2034",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué obra pertenece Raskólnikov?",
+  "opciones": [
+   "Crimen y castigo",
+   "La vuelta al mundo en ochenta días",
+   "La Ilíada",
+   "Canción de Navidad"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Crimen y castigo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2035",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿A qué obra pertenece Aliosha?",
+  "opciones": [
+   "El conde de Montecristo",
+   "Los miserables",
+   "Los hermanos Karamázov",
+   "Jane Eyre"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Los hermanos Karamázov.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2036",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿A qué obra pertenece el príncipe Myshkin?",
+  "opciones": [
+   "Ana Karénina",
+   "El idiota",
+   "El hobbit",
+   "La vida es sueño"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es El idiota.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2037",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿A qué obra pertenece Gregorio Samsa?",
+  "opciones": [
+   "Macbeth",
+   "Ana Karénina",
+   "La metamorfosis",
+   "Grandes esperanzas"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es La metamorfosis.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2038",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿A qué obra pertenece Josef K.?",
+  "opciones": [
+   "Pedro Páramo",
+   "Rayuela",
+   "Fausto",
+   "El proceso"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es El proceso.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2039",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿A qué obra pertenece el cerdo Napoleón?",
+  "opciones": [
+   "La ciudad y los perros",
+   "Rebelión en la granja",
+   "Los miserables",
+   "La vida es sueño"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Rebelión en la granja.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2040",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿A qué obra pertenece Winston Smith?",
+  "opciones": [
+   "1984",
+   "Peter Pan",
+   "El amor en los tiempos del cólera",
+   "Oliver Twist"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 1984.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2041",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿A qué obra pertenece Bernard Marx?",
+  "opciones": [
+   "Drácula",
+   "La Divina Comedia",
+   "Un mundo feliz",
+   "Fuenteovejuna"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Un mundo feliz.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2042",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿A qué obra pertenece el pescador Santiago?",
+  "opciones": [
+   "El nombre de la rosa",
+   "Rebelión en la granja",
+   "El viejo y el mar",
+   "Crónica de una muerte anunciada"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es El viejo y el mar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2043",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿A qué obra pertenece Úrsula Iguarán?",
+  "opciones": [
+   "La Celestina",
+   "Fausto",
+   "Cien años de soledad",
+   "Cecilia Valdés"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Cien años de soledad.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2044",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿A qué obra pertenece Santiago Nasar?",
+  "opciones": [
+   "Crónica de una muerte anunciada",
+   "Un mundo feliz",
+   "Doña Bárbara",
+   "El retrato de Dorian Gray"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Crónica de una muerte anunciada.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2045",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿A qué obra pertenece Florentino Ariza?",
+  "opciones": [
+   "El reino de este mundo",
+   "El amor en los tiempos del cólera",
+   "Veinte mil leguas de viaje submarino",
+   "Rebelión en la granja"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es El amor en los tiempos del cólera.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2046",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿A qué obra pertenece Juan Preciado?",
+  "opciones": [
+   "Rebelión en la granja",
+   "Pedro Páramo",
+   "Ulises",
+   "Veinte mil leguas de viaje submarino"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Pedro Páramo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2047",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿A qué obra pertenece la Maga?",
+  "opciones": [
+   "Moby Dick",
+   "Rayuela",
+   "Fausto",
+   "Robinson Crusoe"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Rayuela.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2048",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿A qué obra pertenece Leonardo Gamboa?",
+  "opciones": [
+   "Las aventuras de Tom Sawyer",
+   "El principito",
+   "Cecilia Valdés",
+   "El cantar de mio Cid"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Cecilia Valdés.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2049",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿A qué obra pertenece el esclavo Ti Noel?",
+  "opciones": [
+   "Drácula",
+   "El reino de este mundo",
+   "Pedro Páramo",
+   "Un mundo feliz"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es El reino de este mundo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2050",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿A qué obra pertenece Víctor Hugues?",
+  "opciones": [
+   "El siglo de las luces",
+   "El idiota",
+   "El retrato de Dorian Gray",
+   "1984"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es El siglo de las luces.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2051",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿A qué obra pertenece el cadete apodado el Jaguar?",
+  "opciones": [
+   "La vida es sueño",
+   "Robinson Crusoe",
+   "La ciudad y los perros",
+   "El extranjero"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es La ciudad y los perros.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2052",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿A qué obra pertenece Santos Luzardo?",
+  "opciones": [
+   "El Lazarillo de Tormes",
+   "Los tres mosqueteros",
+   "Doña Bárbara",
+   "Robinson Crusoe"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Doña Bárbara.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2053",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿A qué obra pertenece Esteban Trueba?",
+  "opciones": [
+   "La casa de los espíritus",
+   "La Eneida",
+   "David Copperfield",
+   "Alicia en el país de las maravillas"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es La casa de los espíritus.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2054",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿A qué obra pertenece Calisto?",
+  "opciones": [
+   "El rey Lear",
+   "Grandes esperanzas",
+   "La Celestina",
+   "Pedro Páramo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es La Celestina.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2055",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿A qué obra pertenece doña Inés?",
+  "opciones": [
+   "El maravilloso mago de Oz",
+   "Pedro Páramo",
+   "Don Juan Tenorio",
+   "Cecilia Valdés"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Don Juan Tenorio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2056",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿A qué obra pertenece el príncipe Segismundo?",
+  "opciones": [
+   "La vida es sueño",
+   "La vuelta al mundo en ochenta días",
+   "David Copperfield",
+   "El reino de este mundo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es La vida es sueño.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2057",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿A qué obra pertenece la joven Laurencia?",
+  "opciones": [
+   "Fuenteovejuna",
+   "Los hermanos Karamázov",
+   "El cantar de mio Cid",
+   "Orgullo y prejuicio"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Fuenteovejuna.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2058",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿A qué obra pertenece la hija menor Adela?",
+  "opciones": [
+   "Guerra y paz",
+   "Rebelión en la granja",
+   "El viejo y el mar",
+   "La casa de Bernarda Alba"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es La casa de Bernarda Alba.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2059",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿A qué obra pertenece el ciego que es el primer amo?",
+  "opciones": [
+   "Guerra y paz",
+   "El Lazarillo de Tormes",
+   "Rayuela",
+   "La Odisea"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es El Lazarillo de Tormes.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2060",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿A qué obra pertenece Mefistófeles?",
+  "opciones": [
+   "El proceso",
+   "Fausto",
+   "Ulises",
+   "Don Quijote de la Mancha"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Fausto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2061",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿A qué obra pertenece el boticario Homais?",
+  "opciones": [
+   "Nuestra Señora de París",
+   "Viaje al centro de la Tierra",
+   "Madame Bovary",
+   "Jane Eyre"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Madame Bovary.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2062",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿A qué obra pertenece el pintor Basil Hallward?",
+  "opciones": [
+   "El maravilloso mago de Oz",
+   "El retrato de Dorian Gray",
+   "Los hermanos Karamázov",
+   "La isla del tesoro"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es El retrato de Dorian Gray.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2063",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿A qué obra pertenece el Sombrerero?",
+  "opciones": [
+   "Frankenstein",
+   "La Divina Comedia",
+   "1984",
+   "Alicia en el país de las maravillas"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Alicia en el país de las maravillas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2064",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿A qué obra pertenece el capitán Garfio?",
+  "opciones": [
+   "Fuenteovejuna",
+   "La Edad de Oro",
+   "Harry Potter",
+   "Peter Pan"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Peter Pan.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2065",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿A qué obra pertenece Geppetto?",
+  "opciones": [
+   "David Copperfield",
+   "Las aventuras de Pinocho",
+   "Harry Potter",
+   "Pedro Páramo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Las aventuras de Pinocho.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2066",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿A qué obra pertenece la niña Dorothy?",
+  "opciones": [
+   "La vida es sueño",
+   "El maravilloso mago de Oz",
+   "La Divina Comedia",
+   "El idiota"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es El maravilloso mago de Oz.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2067",
+  "categoria": "Literatura",
+  "dificultad": "medio",
+  "pregunta": "¿A qué obra pertenece Hermione Granger?",
+  "opciones": [
+   "Frankenstein",
+   "Harry Potter",
+   "La isla del tesoro",
+   "Viaje al centro de la Tierra"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Harry Potter.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2068",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué obra pertenece Frodo Bolsón?",
+  "opciones": [
+   "Hamlet",
+   "Las aventuras de Tom Sawyer",
+   "El señor de los anillos",
+   "Alicia en el país de las maravillas"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es El señor de los anillos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2069",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué obra pertenece el dragón Smaug?",
+  "opciones": [
+   "El hobbit",
+   "David Copperfield",
+   "La Odisea",
+   "Rayuela"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es El hobbit.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2070",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué obra pertenece Guillermo de Baskerville?",
+  "opciones": [
+   "El nombre de la rosa",
+   "El cantar de mio Cid",
+   "Drácula",
+   "Cumbres borrascosas"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es El nombre de la rosa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2071",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué obra pertenece el doctor Watson?",
+  "opciones": [
+   "Fuenteovejuna",
+   "Canción de Navidad",
+   "Estudio en escarlata",
+   "Las mil y una noches"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Estudio en escarlata.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2072",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué obra pertenece Meursault?",
+  "opciones": [
+   "Moby Dick",
+   "El extranjero",
+   "El avaro",
+   "Hamlet"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es El extranjero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2073",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué obra pertenece el doctor Rieux?",
+  "opciones": [
+   "La peste",
+   "Un mundo feliz",
+   "El retrato de Dorian Gray",
+   "Estudio en escarlata"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es La peste.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2074",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué obra pertenece Leopold Bloom?",
+  "opciones": [
+   "La Odisea",
+   "Rayuela",
+   "Ulises",
+   "Peter Pan"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Ulises.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2075",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué obra pertenece Harpagón?",
+  "opciones": [
+   "Viaje al centro de la Tierra",
+   "Alicia en el país de las maravillas",
+   "El avaro",
+   "La Eneida"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es El avaro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2076",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué obra pertenece la muñeca Leonor, amiga de Piedad?",
+  "opciones": [
+   "La peste",
+   "1984",
+   "La Edad de Oro",
+   "Las mil y una noches"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es La Edad de Oro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2077",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué obra pertenece el burro de pelo suave?",
+  "opciones": [
+   "Ulises",
+   "Los miserables",
+   "Platero y yo",
+   "El retrato de Dorian Gray"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Platero y yo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2078",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué obra pertenece Mowgli?",
+  "opciones": [
+   "El libro de la selva",
+   "La Celestina",
+   "La Divina Comedia",
+   "Crimen y castigo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es El libro de la selva.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2079",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué obra pertenece Sherezade?",
+  "opciones": [
+   "El viejo y el mar",
+   "Hamlet",
+   "Las mil y una noches",
+   "David Copperfield"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Las mil y una noches.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2080",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué obra pertenece el caballo Babieca?",
+  "opciones": [
+   "Jane Eyre",
+   "Un mundo feliz",
+   "El cantar de mio Cid",
+   "Crimen y castigo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es El cantar de mio Cid.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2081",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué obra pertenece Dulcinea del Toboso?",
+  "opciones": [
+   "Don Quijote de la Mancha",
+   "Un mundo feliz",
+   "Peter Pan",
+   "Don Juan Tenorio"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Don Quijote de la Mancha.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2082",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué obra pertenece Teobaldo?",
+  "opciones": [
+   "Romeo y Julieta",
+   "Rebelión en la granja",
+   "Moby Dick",
+   "La Ilíada"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Romeo y Julieta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2083",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué obra pertenece Polonio?",
+  "opciones": [
+   "Fuenteovejuna",
+   "El cantar de mio Cid",
+   "Hamlet",
+   "Jane Eyre"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Hamlet.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2084",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué obra pertenece Desdémona?",
+  "opciones": [
+   "Rayuela",
+   "Ulises",
+   "Otelo",
+   "Las aventuras de Pinocho"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Otelo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2085",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué obra pertenece Telémaco?",
+  "opciones": [
+   "Las mil y una noches",
+   "Crimen y castigo",
+   "La Odisea",
+   "David Copperfield"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es La Odisea.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2086",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué obra pertenece Patroclo?",
+  "opciones": [
+   "Robinson Crusoe",
+   "Rayuela",
+   "Los tres mosqueteros",
+   "La Ilíada"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es La Ilíada.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2087",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué obra pertenece Cosette?",
+  "opciones": [
+   "Rayuela",
+   "Los miserables",
+   "El señor de los anillos",
+   "Ulises"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Los miserables.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2088",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué obra pertenece Esmeralda?",
+  "opciones": [
+   "Doña Bárbara",
+   "El Lazarillo de Tormes",
+   "Las aventuras de Tom Sawyer",
+   "Nuestra Señora de París"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Nuestra Señora de París.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2089",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué obra pertenece Athos?",
+  "opciones": [
+   "Los tres mosqueteros",
+   "Ana Karénina",
+   "Macbeth",
+   "El principito"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Los tres mosqueteros.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2090",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué obra pertenece Passepartout?",
+  "opciones": [
+   "Macbeth",
+   "El señor de los anillos",
+   "El maravilloso mago de Oz",
+   "La vuelta al mundo en ochenta días"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es La vuelta al mundo en ochenta días.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2091",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué obra pertenece Jim Hawkins?",
+  "opciones": [
+   "Ulises",
+   "La isla del tesoro",
+   "Alicia en el país de las maravillas",
+   "Cien años de soledad"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es La isla del tesoro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2092",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué obra pertenece el narrador Ismael?",
+  "opciones": [
+   "Moby Dick",
+   "Ulises",
+   "Las aventuras de Pinocho",
+   "Doña Bárbara"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Moby Dick.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2093",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué obra pertenece el joven Pip?",
+  "opciones": [
+   "La ciudad y los perros",
+   "El extranjero",
+   "La peste",
+   "Grandes esperanzas"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Grandes esperanzas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2094",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué obra pertenece el señor Darcy?",
+  "opciones": [
+   "Orgullo y prejuicio",
+   "Moby Dick",
+   "Platero y yo",
+   "El reino de este mundo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Orgullo y prejuicio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2095",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué obra pertenece Jonathan Harker?",
+  "opciones": [
+   "El reino de este mundo",
+   "Drácula",
+   "Rayuela",
+   "La casa de Bernarda Alba"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Drácula.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2096",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué obra pertenece Pierre Bezújov?",
+  "opciones": [
+   "Estudio en escarlata",
+   "1984",
+   "Los miserables",
+   "Guerra y paz"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Guerra y paz.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2097",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué obra pertenece el caballo Boxer?",
+  "opciones": [
+   "Rayuela",
+   "Rebelión en la granja",
+   "Grandes esperanzas",
+   "Las aventuras de Tom Sawyer"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Rebelión en la granja.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2098",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué obra pertenece el gitano Melquíades?",
+  "opciones": [
+   "La casa de Bernarda Alba",
+   "El rey Lear",
+   "Cien años de soledad",
+   "Cecilia Valdés"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Cien años de soledad.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2099",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué obra pertenece Fermina Daza?",
+  "opciones": [
+   "Oliver Twist",
+   "Ulises",
+   "Peter Pan",
+   "El amor en los tiempos del cólera"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es El amor en los tiempos del cólera.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-2100",
+  "categoria": "Literatura",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué obra pertenece Susana San Juan?",
+  "opciones": [
+   "Pedro Páramo",
+   "Romeo y Julieta",
+   "El avaro",
+   "Frankenstein"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Pedro Páramo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-3001",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llama quien escribe libros?",
+  "opciones": [
+   "Poema",
+   "Cuento",
+   "Escritor",
+   "Caperucita Roja"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Escritor.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-3002",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Qué lugar presta libros al público?",
+  "opciones": [
+   "Biblioteca",
+   "Poema",
+   "Escritor",
+   "Cenicienta"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Biblioteca.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-3003",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llama el texto escrito en versos?",
+  "opciones": [
+   "Cenicienta",
+   "Caperucita Roja",
+   "Pinocho",
+   "Poema"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Poema.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-3004",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llama la primera parte exterior de un libro?",
+  "opciones": [
+   "Cenicienta",
+   "Diccionario",
+   "Caperucita Roja",
+   "Portada"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Portada.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-3005",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Qué libro reúne palabras ordenadas con su significado?",
+  "opciones": [
+   "Biblioteca",
+   "Poema",
+   "Diccionario",
+   "Escritor"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Diccionario.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-3006",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llama la narración corta que suele leerse a los niños?",
+  "opciones": [
+   "Caperucita Roja",
+   "Cuento",
+   "Portada",
+   "Cenicienta"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Cuento.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-3007",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Qué personaje de cuento pierde un zapato de cristal?",
+  "opciones": [
+   "Poema",
+   "Capítulo",
+   "Cenicienta",
+   "Cuento"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Cenicienta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-3008",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿A qué personaje le crece la nariz cuando miente?",
+  "opciones": [
+   "Caperucita Roja",
+   "Escritor",
+   "Cenicienta",
+   "Pinocho"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Pinocho.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-3009",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Qué niña de cuento va a casa de su abuela con una capa roja?",
+  "opciones": [
+   "Capítulo",
+   "Caperucita Roja",
+   "Cenicienta",
+   "Portada"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Caperucita Roja.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "LIT-3010",
+  "categoria": "Literatura",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llama cada una de las partes numeradas de una novela?",
+  "opciones": [
+   "Biblioteca",
+   "Cenicienta",
+   "Diccionario",
+   "Capítulo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Capítulo.",
+  "imagen": null,
+  "fuente": ""
+ }
+]

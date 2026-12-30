@@ -1,0 +1,3442 @@
+[
+ {
+  "id": "CIE-0001",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Qué gas absorben principalmente las plantas durante la fotosíntesis?",
+  "opciones": [
+   "Oxígeno",
+   "Dióxido de carbono",
+   "Nitrógeno",
+   "Helio"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "Las plantas utilizan dióxido de carbono y agua para producir compuestos orgánicos.",
+  "imagen": null,
+  "fuente": "NASA Earth Observatory"
+ },
+ {
+  "id": "CIE-0002",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la unidad básica de los seres vivos?",
+  "opciones": [
+   "Átomo",
+   "Célula",
+   "Tejido",
+   "Órgano"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La célula es la unidad estructural y funcional básica de la vida.",
+  "imagen": null,
+  "fuente": "National Institutes of Health"
+ },
+ {
+  "id": "CIE-0003",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué científico formuló las leyes clásicas del movimiento y la gravitación universal?",
+  "opciones": [
+   "Albert Einstein",
+   "Isaac Newton",
+   "Galileo Galilei",
+   "Niels Bohr"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "Newton formuló las leyes del movimiento y la gravitación universal.",
+  "imagen": null,
+  "fuente": "The Royal Society"
+ },
+ {
+  "id": "CIE-5001",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del oro?",
+  "opciones": [
+   "Au",
+   "Ag",
+   "Fe",
+   "Or"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "Respuesta: Au.",
+  "imagen": null,
+  "fuente": null
+ },
+ {
+  "id": "CIE-5002",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿A cuántos °C hierve el agua pura al nivel del mar?",
+  "opciones": [
+   "90",
+   "100",
+   "110",
+   "120"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "Respuesta: 100.",
+  "imagen": null,
+  "fuente": null
+ },
+ {
+  "id": "CIE-1001",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento oxígeno?",
+  "opciones": [
+   "O",
+   "K",
+   "Es",
+   "Po"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es O.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1002",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento hidrógeno?",
+  "opciones": [
+   "Sm",
+   "Fr",
+   "H",
+   "Pm"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es H.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1003",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento carbono?",
+  "opciones": [
+   "C",
+   "Ti",
+   "Sr",
+   "W"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es C.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1004",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento nitrógeno?",
+  "opciones": [
+   "Xe",
+   "Sn",
+   "N",
+   "Sb"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es N.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1005",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento hierro?",
+  "opciones": [
+   "Fe",
+   "Mn",
+   "Rn",
+   "Mg"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Fe.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1006",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento plata?",
+  "opciones": [
+   "Mn",
+   "Ag",
+   "Ar",
+   "C"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Ag.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1007",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento cobre?",
+  "opciones": [
+   "Cu",
+   "Mo",
+   "Al",
+   "Br"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Cu.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1008",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento sodio?",
+  "opciones": [
+   "Na",
+   "Pa",
+   "Al",
+   "C"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Na.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1009",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento calcio?",
+  "opciones": [
+   "As",
+   "Es",
+   "Ga",
+   "Ca"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Ca.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1010",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento helio?",
+  "opciones": [
+   "Nb",
+   "F",
+   "He",
+   "Mg"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es He.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1011",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento aluminio?",
+  "opciones": [
+   "He",
+   "Al",
+   "Te",
+   "Gd"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Al.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1012",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento cloro?",
+  "opciones": [
+   "Ni",
+   "F",
+   "Cl",
+   "I"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Cl.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1013",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento potasio?",
+  "opciones": [
+   "W",
+   "Zn",
+   "K",
+   "Tm"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es K.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1014",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento magnesio?",
+  "opciones": [
+   "Mg",
+   "S",
+   "B",
+   "I"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Mg.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1015",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento zinc?",
+  "opciones": [
+   "Sb",
+   "Zn",
+   "Ta",
+   "Tb"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Zn.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1016",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento plomo?",
+  "opciones": [
+   "Ni",
+   "Pb",
+   "Ba",
+   "Bi"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Pb.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1017",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento mercurio?",
+  "opciones": [
+   "Cu",
+   "Hg",
+   "Yb",
+   "Gd"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Hg.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1018",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento azufre?",
+  "opciones": [
+   "Co",
+   "Ca",
+   "Dy",
+   "S"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es S.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1019",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento fósforo?",
+  "opciones": [
+   "Bi",
+   "Os",
+   "Co",
+   "P"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es P.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1020",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento yodo?",
+  "opciones": [
+   "Nd",
+   "Sc",
+   "H",
+   "I"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es I.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1021",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento flúor?",
+  "opciones": [
+   "Pu",
+   "Si",
+   "Pt",
+   "F"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es F.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1022",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento neón?",
+  "opciones": [
+   "Ne",
+   "N",
+   "Pm",
+   "Cd"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Ne.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1023",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento silicio?",
+  "opciones": [
+   "Na",
+   "Si",
+   "Ho",
+   "Ga"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Si.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1024",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento níquel?",
+  "opciones": [
+   "Np",
+   "Hg",
+   "Ni",
+   "S"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Ni.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1025",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento estaño?",
+  "opciones": [
+   "Kr",
+   "Zr",
+   "At",
+   "Sn"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Sn.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1026",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento uranio?",
+  "opciones": [
+   "Si",
+   "U",
+   "Hf",
+   "Cl"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es U.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1027",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento litio?",
+  "opciones": [
+   "Ru",
+   "O",
+   "Li",
+   "Si"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Li.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1028",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento boro?",
+  "opciones": [
+   "In",
+   "B",
+   "Sm",
+   "Th"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es B.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1029",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento berilio?",
+  "opciones": [
+   "Cr",
+   "Sb",
+   "Rh",
+   "Be"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Be.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1030",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento argón?",
+  "opciones": [
+   "Be",
+   "Yb",
+   "Ar",
+   "Pd"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Ar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1031",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento titanio?",
+  "opciones": [
+   "Tl",
+   "Hf",
+   "Ti",
+   "Pa"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Ti.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1032",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento cromo?",
+  "opciones": [
+   "Cr",
+   "Pm",
+   "Be",
+   "Cu"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Cr.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1033",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento manganeso?",
+  "opciones": [
+   "Fm",
+   "Te",
+   "Mn",
+   "Pm"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Mn.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1034",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento cobalto?",
+  "opciones": [
+   "F",
+   "Co",
+   "Te",
+   "Md"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Co.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1035",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el símbolo químico del elemento platino?",
+  "opciones": [
+   "W",
+   "Ba",
+   "Pt",
+   "Ho"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Pt.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1036",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el símbolo químico del elemento bromo?",
+  "opciones": [
+   "Os",
+   "Se",
+   "Ne",
+   "Br"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Br.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1037",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el símbolo químico del elemento kriptón?",
+  "opciones": [
+   "Am",
+   "Al",
+   "Pb",
+   "Kr"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Kr.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1038",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el símbolo químico del elemento radio?",
+  "opciones": [
+   "Si",
+   "I",
+   "Mn",
+   "Ra"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Ra.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1039",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el símbolo químico del elemento arsénico?",
+  "opciones": [
+   "As",
+   "B",
+   "At",
+   "Lu"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es As.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1040",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el símbolo químico del elemento bario?",
+  "opciones": [
+   "Rh",
+   "Dy",
+   "Ba",
+   "Zr"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Ba.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1041",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el símbolo químico del elemento wolframio?",
+  "opciones": [
+   "W",
+   "Sr",
+   "Te",
+   "Ne"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es W.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1042",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el símbolo químico del elemento antimonio?",
+  "opciones": [
+   "Sb",
+   "Ce",
+   "Cl",
+   "Mn"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Sb.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1043",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el símbolo químico del elemento xenón?",
+  "opciones": [
+   "Pt",
+   "Xe",
+   "Bk",
+   "Al"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Xe.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1044",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el símbolo químico del elemento radón?",
+  "opciones": [
+   "Rn",
+   "Hf",
+   "Eu",
+   "Dy"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Rn.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1045",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el símbolo químico del elemento plutonio?",
+  "opciones": [
+   "Th",
+   "Ti",
+   "Rb",
+   "Pu"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Pu.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1046",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el símbolo químico del elemento vanadio?",
+  "opciones": [
+   "Zr",
+   "Ne",
+   "Sb",
+   "V"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es V.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1047",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el símbolo químico del elemento galio?",
+  "opciones": [
+   "Hg",
+   "Ga",
+   "Ta",
+   "Ru"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Ga.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1048",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el símbolo químico del elemento germanio?",
+  "opciones": [
+   "Pb",
+   "Bi",
+   "Am",
+   "Ge"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Ge.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1049",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el símbolo químico del elemento selenio?",
+  "opciones": [
+   "Pb",
+   "Eu",
+   "Se",
+   "Ra"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Se.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1050",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el símbolo químico del elemento rubidio?",
+  "opciones": [
+   "Rb",
+   "Cr",
+   "Se",
+   "Cf"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Rb.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1051",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el símbolo químico del elemento estroncio?",
+  "opciones": [
+   "Sr",
+   "Sn",
+   "Ce",
+   "Th"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Sr.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1052",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el símbolo químico del elemento circonio?",
+  "opciones": [
+   "N",
+   "Zr",
+   "Re",
+   "Cm"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Zr.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1053",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el símbolo químico del elemento molibdeno?",
+  "opciones": [
+   "Co",
+   "Li",
+   "Mo",
+   "Si"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Mo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1054",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el símbolo químico del elemento paladio?",
+  "opciones": [
+   "P",
+   "Ir",
+   "Pd",
+   "U"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Pd.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1055",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el símbolo químico del elemento cadmio?",
+  "opciones": [
+   "Ba",
+   "Ac",
+   "Cd",
+   "Es"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Cd.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1056",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el símbolo químico del elemento cesio?",
+  "opciones": [
+   "Dy",
+   "Po",
+   "Cs",
+   "Ne"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Cs.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1057",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el símbolo químico del elemento bismuto?",
+  "opciones": [
+   "Ru",
+   "Bi",
+   "Pd",
+   "Pb"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Bi.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1058",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el símbolo químico del elemento torio?",
+  "opciones": [
+   "Fr",
+   "Rb",
+   "Th",
+   "Li"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Th.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1059",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el símbolo químico del elemento polonio?",
+  "opciones": [
+   "Po",
+   "Mg",
+   "N",
+   "Pb"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Po.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1060",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el símbolo químico del elemento escandio?",
+  "opciones": [
+   "Ir",
+   "Sc",
+   "Ra",
+   "Tb"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Sc.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1061",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el símbolo químico del elemento itrio?",
+  "opciones": [
+   "He",
+   "In",
+   "Y",
+   "Ge"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Y.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1062",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el símbolo químico del elemento niobio?",
+  "opciones": [
+   "Cs",
+   "In",
+   "Nb",
+   "Tb"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Nb.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1063",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el símbolo químico del elemento tecnecio?",
+  "opciones": [
+   "Tc",
+   "Fm",
+   "Ce",
+   "Sb"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Tc.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1064",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el símbolo químico del elemento rutenio?",
+  "opciones": [
+   "Pb",
+   "Bi",
+   "Yb",
+   "Ru"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Ru.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1065",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el símbolo químico del elemento rodio?",
+  "opciones": [
+   "Pu",
+   "Ba",
+   "Ir",
+   "Rh"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Rh.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1066",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el símbolo químico del elemento indio?",
+  "opciones": [
+   "Rn",
+   "Pa",
+   "Dy",
+   "In"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es In.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1067",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el símbolo químico del elemento telurio?",
+  "opciones": [
+   "Zn",
+   "Pm",
+   "Se",
+   "Te"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Te.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1068",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento lantano?",
+  "opciones": [
+   "Li",
+   "Tl",
+   "La",
+   "O"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es La.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1069",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento cerio?",
+  "opciones": [
+   "Pr",
+   "Ce",
+   "Am",
+   "Lu"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Ce.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1070",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento neodimio?",
+  "opciones": [
+   "Sc",
+   "Am",
+   "Te",
+   "Nd"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Nd.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1071",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento iridio?",
+  "opciones": [
+   "Cf",
+   "Ir",
+   "Yb",
+   "Ba"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Ir.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1072",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento osmio?",
+  "opciones": [
+   "Th",
+   "Os",
+   "Ta",
+   "Gd"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Os.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1073",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento talio?",
+  "opciones": [
+   "Ga",
+   "La",
+   "O",
+   "Tl"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Tl.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1074",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento astato?",
+  "opciones": [
+   "Ac",
+   "Cd",
+   "At",
+   "Zr"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es At.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1075",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento francio?",
+  "opciones": [
+   "Fr",
+   "Ta",
+   "Ac",
+   "Pa"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Fr.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1076",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento actinio?",
+  "opciones": [
+   "Ru",
+   "Cf",
+   "Ac",
+   "Cr"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Ac.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1077",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento neptunio?",
+  "opciones": [
+   "Re",
+   "Np",
+   "C",
+   "Mo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Np.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1078",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento americio?",
+  "opciones": [
+   "Pr",
+   "Am",
+   "Sr",
+   "Pt"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Am.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1079",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento curio?",
+  "opciones": [
+   "Cm",
+   "Md",
+   "He",
+   "Am"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Cm.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1080",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento hafnio?",
+  "opciones": [
+   "Pu",
+   "Co",
+   "Tm",
+   "Hf"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Hf.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1081",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento tantalio?",
+  "opciones": [
+   "Dy",
+   "Ta",
+   "Nd",
+   "As"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Ta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1082",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento renio?",
+  "opciones": [
+   "Sc",
+   "Re",
+   "Co",
+   "Tc"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Re.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1083",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento praseodimio?",
+  "opciones": [
+   "Sc",
+   "In",
+   "Pr",
+   "Ag"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Pr.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1084",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento prometio?",
+  "opciones": [
+   "In",
+   "K",
+   "Cf",
+   "Pm"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Pm.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1085",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento samario?",
+  "opciones": [
+   "Ca",
+   "V",
+   "Eu",
+   "Sm"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Sm.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1086",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento europio?",
+  "opciones": [
+   "C",
+   "Eu",
+   "Ne",
+   "Rh"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Eu.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1087",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento gadolinio?",
+  "opciones": [
+   "Ho",
+   "Cl",
+   "Gd",
+   "Zr"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Gd.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1088",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento terbio?",
+  "opciones": [
+   "Am",
+   "Tb",
+   "As",
+   "Li"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Tb.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1089",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento disprosio?",
+  "opciones": [
+   "Dy",
+   "Ti",
+   "Xe",
+   "Pt"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Dy.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1090",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento holmio?",
+  "opciones": [
+   "He",
+   "Er",
+   "Ho",
+   "Te"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Ho.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1091",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento erbio?",
+  "opciones": [
+   "Er",
+   "Sc",
+   "In",
+   "Os"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Er.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1092",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento tulio?",
+  "opciones": [
+   "Ne",
+   "As",
+   "Tm",
+   "Pm"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Tm.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1093",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento iterbio?",
+  "opciones": [
+   "V",
+   "Yb",
+   "Cm",
+   "Bk"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Yb.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1094",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento lutecio?",
+  "opciones": [
+   "Sr",
+   "Lu",
+   "Os",
+   "Zr"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Lu.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1095",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento protactinio?",
+  "opciones": [
+   "Nb",
+   "Co",
+   "Pa",
+   "Cm"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Pa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1096",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento berkelio?",
+  "opciones": [
+   "Tm",
+   "Bk",
+   "Be",
+   "Co"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Bk.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1097",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento californio?",
+  "opciones": [
+   "Sm",
+   "N",
+   "Hf",
+   "Cf"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Cf.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1098",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento einstenio?",
+  "opciones": [
+   "W",
+   "Es",
+   "Cs",
+   "Fm"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Es.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1099",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento fermio?",
+  "opciones": [
+   "Pt",
+   "Fm",
+   "Sn",
+   "He"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Fm.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-1100",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el símbolo químico del elemento mendelevio?",
+  "opciones": [
+   "Fr",
+   "Md",
+   "Bi",
+   "Lu"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Md.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2001",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento hidrógeno?",
+  "opciones": [
+   "4",
+   "1",
+   "3",
+   "2"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 1.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2002",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento helio?",
+  "opciones": [
+   "5",
+   "2",
+   "3",
+   "1"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 2.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2003",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento litio?",
+  "opciones": [
+   "2",
+   "4",
+   "5",
+   "3"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 3.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2004",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento berilio?",
+  "opciones": [
+   "1",
+   "7",
+   "6",
+   "4"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 4.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2005",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento boro?",
+  "opciones": [
+   "5",
+   "7",
+   "3",
+   "8"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 5.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2006",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento carbono?",
+  "opciones": [
+   "6",
+   "7",
+   "5",
+   "8"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 6.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2007",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento nitrógeno?",
+  "opciones": [
+   "7",
+   "9",
+   "8",
+   "6"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 7.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2008",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento oxígeno?",
+  "opciones": [
+   "8",
+   "11",
+   "9",
+   "6"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 8.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2009",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento flúor?",
+  "opciones": [
+   "9",
+   "10",
+   "8",
+   "11"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 9.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2010",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento neón?",
+  "opciones": [
+   "9",
+   "13",
+   "8",
+   "10"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 10.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2011",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento sodio?",
+  "opciones": [
+   "13",
+   "12",
+   "9",
+   "11"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 11.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2012",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento magnesio?",
+  "opciones": [
+   "9",
+   "10",
+   "14",
+   "12"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 12.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2013",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento aluminio?",
+  "opciones": [
+   "11",
+   "12",
+   "15",
+   "13"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 13.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2014",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento silicio?",
+  "opciones": [
+   "12",
+   "13",
+   "14",
+   "17"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 14.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2015",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento fósforo?",
+  "opciones": [
+   "15",
+   "18",
+   "16",
+   "17"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 15.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2016",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento azufre?",
+  "opciones": [
+   "14",
+   "16",
+   "13",
+   "15"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 16.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2017",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento cloro?",
+  "opciones": [
+   "16",
+   "20",
+   "17",
+   "15"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 17.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2018",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento argón?",
+  "opciones": [
+   "18",
+   "20",
+   "21",
+   "15"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 18.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2019",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento potasio?",
+  "opciones": [
+   "21",
+   "19",
+   "16",
+   "17"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 19.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2020",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento calcio?",
+  "opciones": [
+   "18",
+   "23",
+   "22",
+   "20"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 20.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2021",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento escandio?",
+  "opciones": [
+   "20",
+   "23",
+   "24",
+   "21"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 21.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2022",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento titanio?",
+  "opciones": [
+   "22",
+   "21",
+   "23",
+   "19"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 22.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2023",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento vanadio?",
+  "opciones": [
+   "20",
+   "21",
+   "22",
+   "23"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 23.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2024",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento cromo?",
+  "opciones": [
+   "22",
+   "24",
+   "23",
+   "21"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 24.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2025",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento manganeso?",
+  "opciones": [
+   "27",
+   "28",
+   "24",
+   "25"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 25.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2026",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento hierro?",
+  "opciones": [
+   "28",
+   "29",
+   "27",
+   "26"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 26.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2027",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento cobalto?",
+  "opciones": [
+   "30",
+   "24",
+   "27",
+   "26"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 27.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2028",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento níquel?",
+  "opciones": [
+   "25",
+   "27",
+   "26",
+   "28"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 28.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2029",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento cobre?",
+  "opciones": [
+   "26",
+   "27",
+   "29",
+   "28"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 29.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2030",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento zinc?",
+  "opciones": [
+   "29",
+   "27",
+   "30",
+   "32"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 30.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2031",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento galio?",
+  "opciones": [
+   "30",
+   "34",
+   "28",
+   "31"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 31.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2032",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento germanio?",
+  "opciones": [
+   "30",
+   "31",
+   "32",
+   "35"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 32.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2033",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento arsénico?",
+  "opciones": [
+   "33",
+   "35",
+   "32",
+   "30"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 33.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2034",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el número atómico del elemento selenio?",
+  "opciones": [
+   "37",
+   "31",
+   "32",
+   "34"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 34.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2035",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el número atómico del elemento bromo?",
+  "opciones": [
+   "36",
+   "35",
+   "33",
+   "34"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 35.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2036",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el número atómico del elemento kriptón?",
+  "opciones": [
+   "36",
+   "38",
+   "35",
+   "33"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 36.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2037",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el número atómico del elemento rubidio?",
+  "opciones": [
+   "34",
+   "37",
+   "39",
+   "36"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 37.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2038",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el número atómico del elemento estroncio?",
+  "opciones": [
+   "37",
+   "38",
+   "35",
+   "36"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 38.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2039",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el número atómico del elemento itrio?",
+  "opciones": [
+   "38",
+   "40",
+   "41",
+   "39"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 39.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2040",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el número atómico del elemento circonio?",
+  "opciones": [
+   "42",
+   "40",
+   "41",
+   "37"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 40.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2041",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el número atómico del elemento niobio?",
+  "opciones": [
+   "41",
+   "43",
+   "44",
+   "42"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 41.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2042",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el número atómico del elemento molibdeno?",
+  "opciones": [
+   "40",
+   "41",
+   "42",
+   "45"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 42.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2043",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el número atómico del elemento tecnecio?",
+  "opciones": [
+   "43",
+   "45",
+   "40",
+   "41"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 43.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2044",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el número atómico del elemento rutenio?",
+  "opciones": [
+   "47",
+   "44",
+   "41",
+   "46"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 44.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2045",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el número atómico del elemento rodio?",
+  "opciones": [
+   "47",
+   "43",
+   "45",
+   "48"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 45.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2046",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el número atómico del elemento paladio?",
+  "opciones": [
+   "46",
+   "47",
+   "43",
+   "45"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 46.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2047",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el número atómico del elemento plata?",
+  "opciones": [
+   "47",
+   "49",
+   "46",
+   "50"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 47.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2048",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el número atómico del elemento cadmio?",
+  "opciones": [
+   "49",
+   "50",
+   "48",
+   "47"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 48.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2049",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el número atómico del elemento indio?",
+  "opciones": [
+   "50",
+   "47",
+   "46",
+   "49"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 49.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2050",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el número atómico del elemento estaño?",
+  "opciones": [
+   "53",
+   "49",
+   "47",
+   "50"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 50.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2051",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el número atómico del elemento antimonio?",
+  "opciones": [
+   "51",
+   "53",
+   "50",
+   "54"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 51.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2052",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el número atómico del elemento telurio?",
+  "opciones": [
+   "49",
+   "55",
+   "54",
+   "52"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 52.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2053",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el número atómico del elemento yodo?",
+  "opciones": [
+   "52",
+   "54",
+   "53",
+   "55"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 53.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2054",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el número atómico del elemento xenón?",
+  "opciones": [
+   "57",
+   "52",
+   "56",
+   "54"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 54.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2055",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el número atómico del elemento cesio?",
+  "opciones": [
+   "55",
+   "53",
+   "52",
+   "57"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 55.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2056",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el número atómico del elemento bario?",
+  "opciones": [
+   "57",
+   "59",
+   "56",
+   "54"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 56.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2057",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el número atómico del elemento lantano?",
+  "opciones": [
+   "60",
+   "59",
+   "57",
+   "56"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 57.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2058",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el número atómico del elemento cerio?",
+  "opciones": [
+   "58",
+   "59",
+   "56",
+   "61"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 58.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2059",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el número atómico del elemento praseodimio?",
+  "opciones": [
+   "59",
+   "56",
+   "62",
+   "60"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 59.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2060",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el número atómico del elemento neodimio?",
+  "opciones": [
+   "62",
+   "60",
+   "58",
+   "59"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 60.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2061",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el número atómico del elemento prometio?",
+  "opciones": [
+   "60",
+   "58",
+   "63",
+   "61"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 61.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2062",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el número atómico del elemento samario?",
+  "opciones": [
+   "59",
+   "60",
+   "62",
+   "64"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 62.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2063",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el número atómico del elemento europio?",
+  "opciones": [
+   "63",
+   "65",
+   "60",
+   "64"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 63.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2064",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el número atómico del elemento gadolinio?",
+  "opciones": [
+   "67",
+   "65",
+   "61",
+   "64"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 64.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2065",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el número atómico del elemento terbio?",
+  "opciones": [
+   "65",
+   "64",
+   "66",
+   "67"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 65.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2066",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el número atómico del elemento disprosio?",
+  "opciones": [
+   "68",
+   "65",
+   "67",
+   "66"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 66.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2067",
+  "categoria": "Ciencia",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el número atómico del elemento holmio?",
+  "opciones": [
+   "69",
+   "64",
+   "67",
+   "68"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 67.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2068",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el número atómico del elemento erbio?",
+  "opciones": [
+   "65",
+   "71",
+   "68",
+   "69"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 68.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2069",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el número atómico del elemento tulio?",
+  "opciones": [
+   "71",
+   "66",
+   "69",
+   "72"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 69.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2070",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el número atómico del elemento iterbio?",
+  "opciones": [
+   "67",
+   "68",
+   "70",
+   "72"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 70.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2071",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el número atómico del elemento lutecio?",
+  "opciones": [
+   "74",
+   "73",
+   "70",
+   "71"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 71.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2072",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el número atómico del elemento hafnio?",
+  "opciones": [
+   "71",
+   "74",
+   "72",
+   "75"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 72.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2073",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el número atómico del elemento tantalio?",
+  "opciones": [
+   "71",
+   "74",
+   "75",
+   "73"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 73.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2074",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el número atómico del elemento wolframio?",
+  "opciones": [
+   "74",
+   "71",
+   "73",
+   "76"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 74.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2075",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el número atómico del elemento renio?",
+  "opciones": [
+   "77",
+   "73",
+   "75",
+   "72"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 75.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2076",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el número atómico del elemento osmio?",
+  "opciones": [
+   "75",
+   "79",
+   "76",
+   "77"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 76.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2077",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el número atómico del elemento iridio?",
+  "opciones": [
+   "76",
+   "77",
+   "79",
+   "80"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 77.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2078",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el número atómico del elemento platino?",
+  "opciones": [
+   "79",
+   "81",
+   "75",
+   "78"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 78.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2079",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el número atómico del elemento oro?",
+  "opciones": [
+   "79",
+   "80",
+   "78",
+   "82"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 79.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2080",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el número atómico del elemento mercurio?",
+  "opciones": [
+   "79",
+   "80",
+   "81",
+   "83"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 80.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2081",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el número atómico del elemento talio?",
+  "opciones": [
+   "84",
+   "83",
+   "79",
+   "81"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 81.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2082",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el número atómico del elemento plomo?",
+  "opciones": [
+   "81",
+   "79",
+   "82",
+   "85"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 82.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2083",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el número atómico del elemento bismuto?",
+  "opciones": [
+   "81",
+   "83",
+   "84",
+   "85"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 83.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2084",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el número atómico del elemento polonio?",
+  "opciones": [
+   "86",
+   "83",
+   "84",
+   "81"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 84.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2085",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el número atómico del elemento astato?",
+  "opciones": [
+   "88",
+   "83",
+   "85",
+   "86"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 85.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2086",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el número atómico del elemento radón?",
+  "opciones": [
+   "86",
+   "89",
+   "84",
+   "87"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 86.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2087",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el número atómico del elemento francio?",
+  "opciones": [
+   "84",
+   "85",
+   "87",
+   "90"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 87.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2088",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el número atómico del elemento radio?",
+  "opciones": [
+   "86",
+   "87",
+   "90",
+   "88"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 88.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2089",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el número atómico del elemento actinio?",
+  "opciones": [
+   "90",
+   "87",
+   "92",
+   "89"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 89.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2090",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el número atómico del elemento torio?",
+  "opciones": [
+   "93",
+   "91",
+   "89",
+   "90"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 90.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2091",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el número atómico del elemento protactinio?",
+  "opciones": [
+   "94",
+   "89",
+   "91",
+   "92"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 91.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2092",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el número atómico del elemento uranio?",
+  "opciones": [
+   "93",
+   "89",
+   "95",
+   "92"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 92.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2093",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el número atómico del elemento neptunio?",
+  "opciones": [
+   "94",
+   "93",
+   "95",
+   "92"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 93.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2094",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el número atómico del elemento plutonio?",
+  "opciones": [
+   "91",
+   "94",
+   "97",
+   "92"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 94.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2095",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el número atómico del elemento americio?",
+  "opciones": [
+   "95",
+   "98",
+   "92",
+   "96"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 95.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2096",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el número atómico del elemento curio?",
+  "opciones": [
+   "96",
+   "99",
+   "93",
+   "94"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 96.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2097",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el número atómico del elemento berkelio?",
+  "opciones": [
+   "100",
+   "96",
+   "97",
+   "98"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 97.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2098",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el número atómico del elemento californio?",
+  "opciones": [
+   "101",
+   "98",
+   "95",
+   "96"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 98.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2099",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el número atómico del elemento einstenio?",
+  "opciones": [
+   "99",
+   "100",
+   "98",
+   "96"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 99.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-2100",
+  "categoria": "Ciencia",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el número atómico del elemento fermio?",
+  "opciones": [
+   "103",
+   "101",
+   "100",
+   "98"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 100.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-3001",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la fórmula química del agua?",
+  "opciones": [
+   "H2O",
+   "Hielo",
+   "Oxígeno",
+   "El olfato"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es H2O.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-3002",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué se convierte el agua al congelarse?",
+  "opciones": [
+   "Hielo",
+   "Científico",
+   "El Sol",
+   "Oxígeno"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Hielo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-3003",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Qué gas inhalamos principalmente para que el cuerpo funcione?",
+  "opciones": [
+   "El olfato",
+   "Oxígeno",
+   "Hierro",
+   "Científico"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Oxígeno.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-3004",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Qué atrae un imán?",
+  "opciones": [
+   "El olfato",
+   "El Sol",
+   "Hierro",
+   "Gravedad"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Hierro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-3005",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llama la persona que investiga en un laboratorio?",
+  "opciones": [
+   "H2O",
+   "El olfato",
+   "Hielo",
+   "Científico"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Científico.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-3006",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿A cuántos grados Celsius se congela el agua pura al nivel del mar?",
+  "opciones": [
+   "0",
+   "3",
+   "1",
+   "2"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 0.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-3007",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Qué astro nos da luz y calor?",
+  "opciones": [
+   "Oxígeno",
+   "Hierro",
+   "El olfato",
+   "El Sol"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es El Sol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-3008",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Qué sentido usamos para oler?",
+  "opciones": [
+   "El olfato",
+   "Científico",
+   "Gravedad",
+   "Oxígeno"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es El olfato.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-3009",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuántos sentidos se enseñan tradicionalmente?",
+  "opciones": [
+   "5",
+   "6",
+   "3",
+   "4"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 5.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIE-3010",
+  "categoria": "Ciencia",
+  "dificultad": "facil",
+  "pregunta": "¿Qué fuerza hace que las cosas caigan?",
+  "opciones": [
+   "Gravedad",
+   "El olfato",
+   "Científico",
+   "H2O"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Gravedad.",
+  "imagen": null,
+  "fuente": ""
+ }
+]

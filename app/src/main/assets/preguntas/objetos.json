@@ -1,0 +1,3394 @@
+[
+ {
+  "id": "OBJ-0001",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se utiliza normalmente para medir la temperatura?",
+  "opciones": [
+   "Barómetro",
+   "Termómetro",
+   "Brújula",
+   "Cronómetro"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "El termómetro mide la temperatura.",
+  "imagen": null,
+  "fuente": "NIST"
+ },
+ {
+  "id": "OBJ-0002",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué herramienta sirve para apretar o aflojar tornillos con ranura en cruz?",
+  "opciones": [
+   "Alicate",
+   "Destornillador Phillips",
+   "Llave inglesa",
+   "Serrucho"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "El destornillador Phillips encaja en tornillos de cruz.",
+  "imagen": null,
+  "fuente": "Manual de herramientas"
+ },
+ {
+  "id": "OBJ-0003",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué instrumento permite observar objetos muy pequeños ampliando su imagen?",
+  "opciones": [
+   "Telescopio",
+   "Microscopio",
+   "Periscopio",
+   "Binoculares"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "El microscopio permite observar estructuras demasiado pequeñas para el ojo desnudo.",
+  "imagen": null,
+  "fuente": "Smithsonian"
+ },
+ {
+  "id": "OBJ-5001",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué instrumento señala el norte magnético?",
+  "opciones": [
+   "Barómetro",
+   "Termómetro",
+   "Brújula",
+   "Cronómetro"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "Respuesta: Brújula.",
+  "imagen": null,
+  "fuente": null
+ },
+ {
+  "id": "OBJ-5002",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué herramienta se usa para clavar clavos?",
+  "opciones": [
+   "Sierra",
+   "Lima",
+   "Alicate",
+   "Martillo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "Respuesta: Martillo.",
+  "imagen": null,
+  "fuente": null
+ },
+ {
+  "id": "OBJ-1002",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para apretar tornillos?",
+  "opciones": [
+   "destornillador",
+   "abrelatas",
+   "transportador",
+   "mapa"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es destornillador.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1003",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para cortar madera con dientes?",
+  "opciones": [
+   "cronómetro",
+   "rallador",
+   "sierra",
+   "reloj"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es sierra.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1004",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para sujetar y doblar alambres?",
+  "opciones": [
+   "alicate",
+   "tostadora",
+   "calendario",
+   "tijera"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es alicate.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1005",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para apretar tuercas de distintos tamaños?",
+  "opciones": [
+   "tostadora",
+   "llave inglesa",
+   "espumadera",
+   "sierra"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es llave inglesa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1006",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para hacer agujeros?",
+  "opciones": [
+   "taladro",
+   "nivel de burbuja",
+   "rastrillo",
+   "paraguas"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es taladro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1007",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para desgastar y alisar metal?",
+  "opciones": [
+   "lima",
+   "radiador",
+   "rastrillo",
+   "sierra"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es lima.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1008",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para tallar piedra golpeándolo?",
+  "opciones": [
+   "fósforo",
+   "serrucho",
+   "balanza",
+   "cincel"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es cincel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1009",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para mover tierra o arena?",
+  "opciones": [
+   "muleta",
+   "plumero",
+   "pala",
+   "tijera"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es pala.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1010",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para romper terreno duro?",
+  "opciones": [
+   "rastrillo",
+   "pico",
+   "navaja",
+   "grapadora"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es pico.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1011",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para recoger hojas secas?",
+  "opciones": [
+   "colador",
+   "plumero",
+   "rastrillo",
+   "recogedor"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es rastrillo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1012",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para cortar caña o maleza?",
+  "opciones": [
+   "mapa",
+   "aguja",
+   "machete",
+   "gato hidráulico"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es machete.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1013",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para partir leña?",
+  "opciones": [
+   "hacha",
+   "escoba",
+   "olla de presión",
+   "recogedor"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es hacha.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1014",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para cortar papel o tela con dos hojas?",
+  "opciones": [
+   "reloj",
+   "tijera",
+   "silbato",
+   "sacapuntas"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es tijera.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1015",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para coser con hilo?",
+  "opciones": [
+   "colador",
+   "aguja",
+   "brújula",
+   "telescopio"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es aguja.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1016",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para proteger el dedo al coser?",
+  "opciones": [
+   "lima",
+   "dedal",
+   "embrague",
+   "grapadora"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es dedal.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1017",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para alisar la ropa con calor?",
+  "opciones": [
+   "refrigerador",
+   "pala",
+   "goma de borrar",
+   "plancha"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es plancha.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1018",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para barrer el piso?",
+  "opciones": [
+   "telescopio",
+   "candado",
+   "refrigerador",
+   "escoba"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es escoba.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1019",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para fregar el piso?",
+  "opciones": [
+   "hamaca",
+   "estetoscopio",
+   "destornillador",
+   "trapeador"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es trapeador.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1020",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para levantar la basura barrida?",
+  "opciones": [
+   "termómetro",
+   "embudo",
+   "ventilador",
+   "recogedor"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es recogedor.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1021",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para quitar el polvo?",
+  "opciones": [
+   "plumero",
+   "alicate",
+   "metrónomo",
+   "lupa"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es plumero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1022",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para transportar agua con un asa?",
+  "opciones": [
+   "cincel",
+   "cubo",
+   "carretilla",
+   "balanza"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es cubo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1023",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para verter líquidos en bocas estrechas?",
+  "opciones": [
+   "salvavidas",
+   "plancha",
+   "embudo",
+   "escoba"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es embudo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1024",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para separar sólidos de líquidos?",
+  "opciones": [
+   "linterna",
+   "escuadra",
+   "ancla",
+   "colador"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es colador.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1025",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para desmenuzar queso frotándolo?",
+  "opciones": [
+   "embudo",
+   "rallador",
+   "extintor",
+   "machete"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es rallador.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1026",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para mezclar ingredientes a gran velocidad?",
+  "opciones": [
+   "audífono",
+   "martillo",
+   "batidora",
+   "embudo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es batidora.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1027",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para freír alimentos?",
+  "opciones": [
+   "peine",
+   "sartén",
+   "ábaco",
+   "binoculares"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es sartén.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1028",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para cocinar rápido atrapando el vapor?",
+  "opciones": [
+   "sacacorchos",
+   "reloj",
+   "cepillo de dientes",
+   "olla de presión"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es olla de presión.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1029",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para servir sopa?",
+  "opciones": [
+   "espumadera",
+   "embrague",
+   "cucharón",
+   "plomada"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es cucharón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1030",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para sacar alimentos fritos dejando escurrir?",
+  "opciones": [
+   "llave",
+   "extintor",
+   "espumadera",
+   "radiador"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es espumadera.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1031",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para abrir conservas?",
+  "opciones": [
+   "abrelatas",
+   "metrónomo",
+   "cucharón",
+   "lima"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es abrelatas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1032",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para extraer corchos de botellas?",
+  "opciones": [
+   "brocha",
+   "navaja",
+   "sacacorchos",
+   "metrónomo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es sacacorchos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1033",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para dorar rebanadas de pan?",
+  "opciones": [
+   "plumero",
+   "tostadora",
+   "navaja",
+   "rodillo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es tostadora.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1034",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para conservar alimentos en frío?",
+  "opciones": [
+   "mapa",
+   "brújula",
+   "refrigerador",
+   "carretilla"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es refrigerador.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1035",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué objeto se usa para mover el aire para refrescar?",
+  "opciones": [
+   "candado",
+   "regla",
+   "cubo",
+   "ventilador"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es ventilador.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1036",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué objeto se usa para protegerse de la lluvia?",
+  "opciones": [
+   "paracaídas",
+   "rastrillo",
+   "dedal",
+   "paraguas"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es paraguas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1037",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué objeto se usa para alumbrar en la oscuridad con pilas?",
+  "opciones": [
+   "embudo",
+   "recogedor",
+   "tostadora",
+   "linterna"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es linterna.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1038",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué objeto se usa para alumbrar quemando cera?",
+  "opciones": [
+   "vela",
+   "olla de presión",
+   "ancla",
+   "bujía"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es vela.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1039",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué objeto se usa para encender fuego al frotarlo?",
+  "opciones": [
+   "cepillo de dientes",
+   "goma de borrar",
+   "fósforo",
+   "escuadra"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es fósforo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1040",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué objeto se usa para señalar el norte?",
+  "opciones": [
+   "brújula",
+   "transportador",
+   "navaja",
+   "cubo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es brújula.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1041",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué objeto se usa para representar un territorio en plano?",
+  "opciones": [
+   "mapa",
+   "almohada",
+   "machete",
+   "tostadora"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es mapa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1042",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué objeto se usa para medir la hora?",
+  "opciones": [
+   "ventilador",
+   "reloj",
+   "velocímetro",
+   "rastrillo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es reloj.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1043",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué objeto se usa para medir con precisión cuánto dura algo?",
+  "opciones": [
+   "cronómetro",
+   "extintor",
+   "calculadora",
+   "goma de borrar"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es cronómetro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1044",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué objeto se usa para organizar días y meses?",
+  "opciones": [
+   "binoculares",
+   "abrelatas",
+   "compás",
+   "calendario"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es calendario.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1045",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué objeto se usa para medir la temperatura?",
+  "opciones": [
+   "escuadra",
+   "cubo",
+   "reloj",
+   "termómetro"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es termómetro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1046",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué objeto se usa para medir la presión atmosférica?",
+  "opciones": [
+   "plancha",
+   "barómetro",
+   "silbato",
+   "audífono"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es barómetro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1047",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué objeto se usa para medir la masa de objetos?",
+  "opciones": [
+   "dedal",
+   "telescopio",
+   "paracaídas",
+   "balanza"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es balanza.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1048",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué objeto se usa para medir longitudes con una banda flexible?",
+  "opciones": [
+   "dedal",
+   "calculadora",
+   "cinta métrica",
+   "vela"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es cinta métrica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1049",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué objeto se usa para trazar líneas rectas y medir en un pupitre?",
+  "opciones": [
+   "regla",
+   "sacacorchos",
+   "compás",
+   "odómetro"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es regla.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1050",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué objeto se usa para dibujar circunferencias?",
+  "opciones": [
+   "compás",
+   "rallador",
+   "almohada",
+   "binoculares"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es compás.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1051",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué objeto se usa para medir ángulos en papel?",
+  "opciones": [
+   "alicate",
+   "transportador",
+   "megáfono",
+   "casco"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es transportador.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1052",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué objeto se usa para trazar ángulos rectos?",
+  "opciones": [
+   "refrigerador",
+   "sartén",
+   "escuadra",
+   "embudo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es escuadra.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1053",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué objeto se usa para comprobar que algo está horizontal?",
+  "opciones": [
+   "trapeador",
+   "mosquitero",
+   "nivel de burbuja",
+   "batidora"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es nivel de burbuja.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1054",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué objeto se usa para comprobar que algo está vertical?",
+  "opciones": [
+   "brújula",
+   "remo",
+   "plomada",
+   "serrucho"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es plomada.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1055",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué objeto se usa para ampliar detalles pequeños con la mano?",
+  "opciones": [
+   "goma de borrar",
+   "periscopio",
+   "lupa",
+   "cubo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es lupa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1056",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué objeto se usa para observar células?",
+  "opciones": [
+   "audífono",
+   "microscopio",
+   "plomada",
+   "dedal"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es microscopio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1057",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué objeto se usa para observar astros?",
+  "opciones": [
+   "timón",
+   "compás",
+   "telescopio",
+   "sartén"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es telescopio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1058",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué objeto se usa para ver a distancia con los dos ojos?",
+  "opciones": [
+   "binoculares",
+   "tijera",
+   "alicate",
+   "dedal"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es binoculares.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1059",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué objeto se usa para mirar por encima de un obstáculo desde un submarino?",
+  "opciones": [
+   "mosquitero",
+   "periscopio",
+   "vela",
+   "sacapuntas"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es periscopio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1060",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué objeto se usa para escuchar el corazón de un paciente?",
+  "opciones": [
+   "pico",
+   "peine",
+   "estetoscopio",
+   "cinta métrica"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es estetoscopio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1061",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué objeto se usa para inyectar medicamentos?",
+  "opciones": [
+   "microscopio",
+   "peine",
+   "jeringa",
+   "sacapuntas"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es jeringa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1062",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué objeto se usa para apoyarse al caminar con una pierna lesionada?",
+  "opciones": [
+   "muleta",
+   "brocha",
+   "almohada",
+   "reloj"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es muleta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1063",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué objeto se usa para corregir la visión?",
+  "opciones": [
+   "dedal",
+   "telescopio",
+   "embrague",
+   "gafas"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es gafas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1064",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué objeto se usa para ayudar a oír a personas con pérdida auditiva?",
+  "opciones": [
+   "termómetro",
+   "brújula",
+   "mosquitero",
+   "audífono"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es audífono.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1065",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué objeto se usa para limpiar la dentadura?",
+  "opciones": [
+   "calendario",
+   "radiador",
+   "goma de borrar",
+   "cepillo de dientes"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es cepillo de dientes.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1066",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué objeto se usa para ordenar el cabello?",
+  "opciones": [
+   "aguja",
+   "metrónomo",
+   "regla",
+   "peine"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es peine.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1067",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué objeto se usa para afeitar o cortar con hoja plegable?",
+  "opciones": [
+   "sartén",
+   "llave",
+   "navaja",
+   "martillo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es navaja.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1068",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué objeto se usa para secarse el cuerpo?",
+  "opciones": [
+   "diapasón",
+   "toalla",
+   "paracaídas",
+   "bujía"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es toalla.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1069",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué objeto se usa para apoyar la cabeza al dormir?",
+  "opciones": [
+   "estetoscopio",
+   "paracaídas",
+   "navaja",
+   "almohada"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es almohada.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1070",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué objeto se usa para descansar colgado entre dos puntos?",
+  "opciones": [
+   "odómetro",
+   "hamaca",
+   "embrague",
+   "brújula"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es hamaca.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1071",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué objeto se usa para protegerse de insectos al dormir?",
+  "opciones": [
+   "binoculares",
+   "mosquitero",
+   "silbato",
+   "grapadora"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es mosquitero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1072",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué objeto se usa para asegurar con un cierre portátil?",
+  "opciones": [
+   "balanza",
+   "toalla",
+   "martillo",
+   "candado"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es candado.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1073",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué objeto se usa para abrir una cerradura?",
+  "opciones": [
+   "remo",
+   "lupa",
+   "llave",
+   "escuadra"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es llave.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1074",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué objeto se usa para fijar un barco?",
+  "opciones": [
+   "ancla",
+   "silbato",
+   "remo",
+   "radiador"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es ancla.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1075",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué objeto se usa para dirigir el rumbo de un barco?",
+  "opciones": [
+   "audífono",
+   "odómetro",
+   "timón",
+   "sacacorchos"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es timón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1076",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué objeto se usa para impulsar un bote a mano?",
+  "opciones": [
+   "megáfono",
+   "remo",
+   "sierra",
+   "nivel de burbuja"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es remo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1077",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué objeto se usa para flotar en caso de naufragio?",
+  "opciones": [
+   "diapasón",
+   "salvavidas",
+   "transportador",
+   "ventilador"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es salvavidas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1078",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué objeto se usa para frenar una caída desde un avión?",
+  "opciones": [
+   "paracaídas",
+   "rodillo",
+   "pico",
+   "casco"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es paracaídas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1079",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué objeto se usa para proteger la cabeza?",
+  "opciones": [
+   "termómetro",
+   "refrigerador",
+   "gato hidráulico",
+   "casco"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es casco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1080",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué objeto se usa para apagar fuegos pequeños?",
+  "opciones": [
+   "goma de borrar",
+   "extintor",
+   "hamaca",
+   "fósforo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es extintor.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1081",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué objeto se usa para emitir un pitido soplando?",
+  "opciones": [
+   "estetoscopio",
+   "silbato",
+   "refrigerador",
+   "gafas"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es silbato.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1082",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué objeto se usa para amplificar la voz a mano?",
+  "opciones": [
+   "estetoscopio",
+   "peine",
+   "megáfono",
+   "taladro"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es megáfono.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1083",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué objeto se usa para dar una nota de referencia para afinar?",
+  "opciones": [
+   "peine",
+   "hacha",
+   "odómetro",
+   "diapasón"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es diapasón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1084",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué objeto se usa para marcar el compás al estudiar música?",
+  "opciones": [
+   "pala",
+   "barómetro",
+   "calculadora",
+   "metrónomo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es metrónomo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1086",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué objeto se usa para hacer operaciones con teclas?",
+  "opciones": [
+   "carretilla",
+   "machete",
+   "calculadora",
+   "escuadra"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es calculadora.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1087",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué objeto se usa para unir hojas con metal?",
+  "opciones": [
+   "paracaídas",
+   "grapadora",
+   "fósforo",
+   "sartén"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es grapadora.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1088",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué objeto se usa para afilar lápices?",
+  "opciones": [
+   "sacapuntas",
+   "abrelatas",
+   "cronómetro",
+   "ventilador"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es sacapuntas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1089",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué objeto se usa para eliminar trazos de lápiz?",
+  "opciones": [
+   "pico",
+   "polea",
+   "goma de borrar",
+   "navaja"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es goma de borrar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1090",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué objeto se usa para transportar carga sobre una rueda?",
+  "opciones": [
+   "carretilla",
+   "estetoscopio",
+   "peine",
+   "candado"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es carretilla.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1091",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué objeto se usa para subir pesos con una cuerda y una rueda?",
+  "opciones": [
+   "cubo",
+   "fósforo",
+   "polea",
+   "metrónomo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es polea.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1092",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué objeto se usa para levantar un automóvil?",
+  "opciones": [
+   "barómetro",
+   "gato hidráulico",
+   "casco",
+   "velocímetro"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es gato hidráulico.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1093",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué objeto se usa para desconectar el motor de la caja de cambios?",
+  "opciones": [
+   "transportador",
+   "embrague",
+   "candado",
+   "escuadra"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es embrague.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1094",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué objeto se usa para producir la chispa en un motor de gasolina?",
+  "opciones": [
+   "muleta",
+   "refrigerador",
+   "bujía",
+   "casco"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es bujía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1095",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué objeto se usa para enfriar el motor de un vehículo?",
+  "opciones": [
+   "gato hidráulico",
+   "radiador",
+   "cucharón",
+   "refrigerador"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es radiador.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1096",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué objeto se usa para indicar la velocidad de un vehículo?",
+  "opciones": [
+   "ábaco",
+   "alicate",
+   "extintor",
+   "velocímetro"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es velocímetro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1097",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué objeto se usa para registrar los kilómetros recorridos?",
+  "opciones": [
+   "mapa",
+   "odómetro",
+   "microscopio",
+   "brocha"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es odómetro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1098",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué objeto se usa para cortar tablas con una hoja sujeta por un solo mango?",
+  "opciones": [
+   "ventilador",
+   "serrucho",
+   "rallador",
+   "pico"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es serrucho.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1099",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué objeto se usa para aplicar pintura con cerdas?",
+  "opciones": [
+   "timón",
+   "brocha",
+   "telescopio",
+   "bujía"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es brocha.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-1100",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué objeto se usa para pintar paredes rápidamente girando?",
+  "opciones": [
+   "paracaídas",
+   "rodillo",
+   "refrigerador",
+   "periscopio"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es rodillo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2001",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para escribir con tinta mediante una bolita?",
+  "opciones": [
+   "bisagra",
+   "cinturón",
+   "bolígrafo",
+   "arandela"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es bolígrafo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2002",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para escribir con tinta y plumín?",
+  "opciones": [
+   "pluma estilográfica",
+   "multímetro",
+   "microondas",
+   "cantimplora"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es pluma estilográfica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2003",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para escribir con grafito en madera?",
+  "opciones": [
+   "cafetera",
+   "lámpara",
+   "lápiz",
+   "nevera portátil"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es lápiz.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2004",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para resaltar texto con color brillante?",
+  "opciones": [
+   "marcador",
+   "pinzas",
+   "tetera",
+   "reloj de sol"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es marcador.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2005",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para escribir en la pizarra?",
+  "opciones": [
+   "pinzas",
+   "tiza",
+   "fusible",
+   "lápiz"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es tiza.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2006",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para limpiar lo escrito con tiza?",
+  "opciones": [
+   "borrador de pizarra",
+   "fogón",
+   "monedero",
+   "lavadora"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es borrador de pizarra.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2007",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para tomar apuntes en hojas unidas?",
+  "opciones": [
+   "cuaderno",
+   "pisapapeles",
+   "monedero",
+   "lápiz"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es cuaderno.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2008",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para cargar libros en la espalda?",
+  "opciones": [
+   "cortaúñas",
+   "escalera de mano",
+   "mochila",
+   "manguera"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es mochila.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2009",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para llevar ropa de viaje?",
+  "opciones": [
+   "maleta",
+   "trompo",
+   "cuna",
+   "percha"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es maleta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2010",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para guardar billetes en el bolsillo?",
+  "opciones": [
+   "cometa",
+   "llana",
+   "cartera",
+   "manguera"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es cartera.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2011",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para guardar monedas?",
+  "opciones": [
+   "cartera",
+   "monedero",
+   "canicas",
+   "mirilla"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es monedero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2012",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para mantener juntas las llaves?",
+  "opciones": [
+   "cajonera",
+   "llavero",
+   "llana",
+   "percha"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es llavero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2013",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para medir un intervalo con granos que caen?",
+  "opciones": [
+   "reloj de arena",
+   "guataca",
+   "nevera portátil",
+   "cantimplora"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es reloj de arena.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2014",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para saber la hora por la sombra?",
+  "opciones": [
+   "clip",
+   "canicas",
+   "reloj de sol",
+   "yugo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es reloj de sol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2015",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para despertar a una hora fijada?",
+  "opciones": [
+   "despertador",
+   "persiana",
+   "enchufe",
+   "felpudo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es despertador.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2016",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para ver el propio reflejo?",
+  "opciones": [
+   "llana",
+   "espejo",
+   "nevera portátil",
+   "guataca"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es espejo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2017",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para tapar la luz de una ventana?",
+  "opciones": [
+   "cajonera",
+   "cortina",
+   "termo",
+   "cuchara"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es cortina.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2018",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para regular la luz con láminas o enrollable?",
+  "opciones": [
+   "cuaderno",
+   "persiana",
+   "perforadora",
+   "mirilla"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es persiana.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2019",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para cubrir y abrigar el suelo?",
+  "opciones": [
+   "presilla de ropa",
+   "llana",
+   "maleta",
+   "alfombra"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es alfombra.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2020",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para limpiarse los zapatos al entrar?",
+  "opciones": [
+   "azada",
+   "cuchara",
+   "felpudo",
+   "gorra"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es felpudo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2021",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para colgar camisas en el armario?",
+  "opciones": [
+   "sombrilla",
+   "cuchillo",
+   "herradura",
+   "percha"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es percha.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2022",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para guardar la ropa?",
+  "opciones": [
+   "pluma estilográfica",
+   "horno",
+   "armario",
+   "montura"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es armario.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2023",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para colocar libros en la pared?",
+  "opciones": [
+   "estante",
+   "armario",
+   "tendedero",
+   "columpio"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es estante.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2024",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para guardar cosas en compartimentos deslizantes?",
+  "opciones": [
+   "cajonera",
+   "manguera",
+   "arandela",
+   "servilleta"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es cajonera.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2025",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para iluminar una habitación?",
+  "opciones": [
+   "mochila",
+   "lámpara",
+   "sello postal",
+   "tabla de cortar"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es lámpara.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2026",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para producir luz al enroscarlo en un portalámparas?",
+  "opciones": [
+   "botón",
+   "cortina",
+   "bombillo",
+   "persiana"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es bombillo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2027",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para abrir o cerrar un circuito de luz?",
+  "opciones": [
+   "yugo",
+   "secador de pelo",
+   "horno",
+   "interruptor"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es interruptor.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2028",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para conectar un aparato a la corriente?",
+  "opciones": [
+   "estante",
+   "enchufe",
+   "pegamento",
+   "llavero"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es enchufe.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2029",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para llevar la corriente más lejos?",
+  "opciones": [
+   "columpio",
+   "bolígrafo",
+   "extensión eléctrica",
+   "estante"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es extensión eléctrica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2030",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para cortar el circuito fundiéndose ante un exceso?",
+  "opciones": [
+   "cometa",
+   "fusible",
+   "bisagra",
+   "cuchillo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es fusible.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2031",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para medir tensión y resistencia?",
+  "opciones": [
+   "soldador eléctrico",
+   "nevera portátil",
+   "trompo",
+   "multímetro"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es multímetro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2032",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para unir cables derritiendo estaño?",
+  "opciones": [
+   "extensión eléctrica",
+   "perforadora",
+   "soldador eléctrico",
+   "mantel"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es soldador eléctrico.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2033",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para sujetar objetos diminutos?",
+  "opciones": [
+   "guantes",
+   "pegamento",
+   "pinzas",
+   "pisapapeles"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es pinzas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2034",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cosa sirve para sujetar prendas en el tendedero?",
+  "opciones": [
+   "presilla de ropa",
+   "arandela",
+   "extensión eléctrica",
+   "cuaderno"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es presilla de ropa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2035",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué cosa sirve para secar la ropa al aire?",
+  "opciones": [
+   "andamio",
+   "canicas",
+   "tendedero",
+   "arandela"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es tendedero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2036",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué cosa sirve para lavar la ropa automáticamente?",
+  "opciones": [
+   "percha",
+   "lavadora",
+   "canicas",
+   "hormigonera"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es lavadora.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2037",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué cosa sirve para secar el cabello con aire caliente?",
+  "opciones": [
+   "cantimplora",
+   "termo",
+   "secador de pelo",
+   "sello postal"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es secador de pelo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2038",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué cosa sirve para rapar o recortar el cabello?",
+  "opciones": [
+   "herradura",
+   "maquinilla de cortar pelo",
+   "gorra",
+   "exprimidor"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es maquinilla de cortar pelo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2039",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué cosa sirve para recortar las uñas?",
+  "opciones": [
+   "cortaúñas",
+   "sobre",
+   "abrecartas",
+   "chupete"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es cortaúñas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2040",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué cosa sirve para mantener caliente una bebida?",
+  "opciones": [
+   "espejo",
+   "cinta adhesiva",
+   "canicas",
+   "termo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es termo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2041",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué cosa sirve para llevar agua en una excursión?",
+  "opciones": [
+   "estante",
+   "felpudo",
+   "pinzas",
+   "cantimplora"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es cantimplora.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2042",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué cosa sirve para mantener fríos los alimentos en la playa?",
+  "opciones": [
+   "nevera portátil",
+   "enchufe",
+   "bufanda",
+   "archivador"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es nevera portátil.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2043",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué cosa sirve para preparar café?",
+  "opciones": [
+   "trompo",
+   "buzón",
+   "cafetera",
+   "horno"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es cafetera.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2044",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué cosa sirve para hervir agua para infusiones?",
+  "opciones": [
+   "microondas",
+   "tetera",
+   "canicas",
+   "herradura"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es tetera.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2045",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué cosa sirve para machacar ajo y especias?",
+  "opciones": [
+   "mortero",
+   "sombrilla",
+   "pisapapeles",
+   "borrador de pizarra"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es mortero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2046",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué cosa sirve para estirar la masa?",
+  "opciones": [
+   "rodillo de cocina",
+   "azada",
+   "pinzas",
+   "tornillo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es rodillo de cocina.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2047",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué cosa sirve para apoyar lo que se va a picar?",
+  "opciones": [
+   "tendedero",
+   "tabla de cortar",
+   "abrecartas",
+   "monedero"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es tabla de cortar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2048",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué cosa sirve para quitar la piel de tubérculos?",
+  "opciones": [
+   "pelapapas",
+   "llana",
+   "pegamento",
+   "montura"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es pelapapas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2049",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué cosa sirve para sacar jugo de cítricos?",
+  "opciones": [
+   "cuchillo",
+   "herradura",
+   "multímetro",
+   "exprimidor"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es exprimidor.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2050",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué cosa sirve para convertir frutas en bebida?",
+  "opciones": [
+   "regadera",
+   "licuadora",
+   "cuchara",
+   "horno"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es licuadora.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2052",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué cosa sirve para asar y hornear?",
+  "opciones": [
+   "enchufe",
+   "espejo",
+   "cuchara",
+   "horno"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es horno.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2053",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué cosa sirve para cocinar sobre hornillas?",
+  "opciones": [
+   "espejo",
+   "cerrojo",
+   "fogón",
+   "maquinilla de cortar pelo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es fogón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2054",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué cosa sirve para cubrir la mesa al comer?",
+  "opciones": [
+   "mantel",
+   "soldador eléctrico",
+   "exprimidor",
+   "atril"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es mantel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2055",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué cosa sirve para limpiarse la boca en la mesa?",
+  "opciones": [
+   "servilleta",
+   "lámpara",
+   "patineta",
+   "cuchillo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es servilleta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2056",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué cosa sirve para pinchar la comida?",
+  "opciones": [
+   "marcador",
+   "tenedor",
+   "tornillo",
+   "cinta adhesiva"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es tenedor.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2057",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué cosa sirve para tomar líquidos al comer?",
+  "opciones": [
+   "yugo",
+   "cuchara",
+   "presilla de ropa",
+   "interruptor"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es cuchara.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2058",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué cosa sirve para cortar alimentos en el plato?",
+  "opciones": [
+   "secador de pelo",
+   "cuchillo",
+   "alfombra",
+   "sombrilla"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es cuchillo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2059",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué cosa sirve para tomar comida con dos varillas?",
+  "opciones": [
+   "tendedero",
+   "termo",
+   "palillos chinos",
+   "cremallera"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es palillos chinos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2060",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué cosa sirve para alimentar a un bebé con leche?",
+  "opciones": [
+   "yugo",
+   "biberón",
+   "buzón",
+   "cuchillo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es biberón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2061",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué cosa sirve para calmar a un bebé al succionar?",
+  "opciones": [
+   "sombrilla",
+   "rodillo de cocina",
+   "columpio",
+   "chupete"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es chupete.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2062",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué cosa sirve para acostar a un recién nacido?",
+  "opciones": [
+   "espejo",
+   "hormigonera",
+   "interruptor",
+   "cuna"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es cuna.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2063",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué cosa sirve para pasear a un niño pequeño?",
+  "opciones": [
+   "coche de bebé",
+   "interruptor",
+   "secador de pelo",
+   "azada"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es coche de bebé.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2064",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué cosa sirve para mecerse colgado en un parque?",
+  "opciones": [
+   "columpio",
+   "azada",
+   "marcador",
+   "espejo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es columpio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2065",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué cosa sirve para jugar haciéndolo girar con una cuerda?",
+  "opciones": [
+   "sombrilla",
+   "trompo",
+   "maquinilla de cortar pelo",
+   "timbre"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es trompo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2066",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué cosa sirve para volar sujeta por un hilo?",
+  "opciones": [
+   "cartera",
+   "trompo",
+   "cometa",
+   "pelapapas"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es cometa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2067",
+  "categoria": "Objetos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué cosa sirve para jugar con bolitas de vidrio?",
+  "opciones": [
+   "tenedor",
+   "trompo",
+   "canicas",
+   "timbre"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es canicas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2068",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cosa sirve para subir y bajar un disco enrollado?",
+  "opciones": [
+   "yoyo",
+   "andamio",
+   "patineta",
+   "nevera portátil"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es yoyo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2069",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cosa sirve para deslizarse sobre una tabla con ruedas?",
+  "opciones": [
+   "espejo",
+   "cuchara",
+   "perforadora",
+   "patineta"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es patineta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2070",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cosa sirve para desplazarse pedaleando?",
+  "opciones": [
+   "mortero",
+   "termo",
+   "sombrilla",
+   "bicicleta"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es bicicleta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2071",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cosa sirve para dar sombra en la playa?",
+  "opciones": [
+   "tetera",
+   "cuchara de albañil",
+   "pisapapeles",
+   "sombrilla"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es sombrilla.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2072",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cosa sirve para proteger los ojos del sol con visera?",
+  "opciones": [
+   "despertador",
+   "arandela",
+   "exprimidor",
+   "gorra"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es gorra.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2073",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cosa sirve para abrigar o proteger las manos?",
+  "opciones": [
+   "interruptor",
+   "gorra",
+   "guantes",
+   "bolígrafo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es guantes.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2074",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cosa sirve para abrigar el cuello?",
+  "opciones": [
+   "tuerca",
+   "bufanda",
+   "imperdible",
+   "archivador"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es bufanda.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2075",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cosa sirve para ajustar el pantalón?",
+  "opciones": [
+   "biberón",
+   "imperdible",
+   "yugo",
+   "cinturón"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es cinturón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2076",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cosa sirve para cerrar prendas con dientes engranados?",
+  "opciones": [
+   "atril",
+   "cremallera",
+   "perforadora",
+   "termo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es cremallera.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2077",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cosa sirve para abrochar la camisa en un ojal?",
+  "opciones": [
+   "cuchillo",
+   "botón",
+   "clavo",
+   "mirilla"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es botón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2078",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cosa sirve para unir tela con un alfiler que cierra?",
+  "opciones": [
+   "tabla de cortar",
+   "yoyo",
+   "bolígrafo",
+   "imperdible"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es imperdible.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2079",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cosa sirve para pegar provisionalmente con una tira?",
+  "opciones": [
+   "cinturón",
+   "servilleta",
+   "cinta adhesiva",
+   "horno"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es cinta adhesiva.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2080",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cosa sirve para unir piezas al secarse?",
+  "opciones": [
+   "pegamento",
+   "clavo",
+   "cinturón",
+   "pisapapeles"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es pegamento.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2081",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cosa sirve para fijar maderas a golpes?",
+  "opciones": [
+   "columpio",
+   "atril",
+   "clavo",
+   "soldador eléctrico"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es clavo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2082",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cosa sirve para fijar piezas girando su rosca?",
+  "opciones": [
+   "clavo",
+   "tornillo",
+   "lápiz",
+   "fogón"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es tornillo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2083",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cosa sirve para roscar en el extremo de un perno?",
+  "opciones": [
+   "tornillo",
+   "llana",
+   "tuerca",
+   "microondas"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es tuerca.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2084",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cosa sirve para repartir la presión bajo una tuerca?",
+  "opciones": [
+   "arandela",
+   "herradura",
+   "estante",
+   "hormigonera"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es arandela.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2085",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cosa sirve para permitir que una puerta gire?",
+  "opciones": [
+   "bisagra",
+   "arado",
+   "llana",
+   "imperdible"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es bisagra.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2086",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cosa sirve para trancar una puerta desde dentro?",
+  "opciones": [
+   "mortero",
+   "presilla de ropa",
+   "regadera",
+   "cerrojo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es cerrojo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2087",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cosa sirve para ver quién llama sin abrir?",
+  "opciones": [
+   "buzón",
+   "mirilla",
+   "bicicleta",
+   "cortaúñas"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es mirilla.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2088",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cosa sirve para avisar que hay alguien en la puerta?",
+  "opciones": [
+   "biberón",
+   "yugo",
+   "presilla de ropa",
+   "timbre"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es timbre.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2089",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cosa sirve para recibir cartas?",
+  "opciones": [
+   "buzón",
+   "armario",
+   "biberón",
+   "cometa"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es buzón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2090",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cosa sirve para pagar el envío de una carta?",
+  "opciones": [
+   "tendedero",
+   "cometa",
+   "reloj de arena",
+   "sello postal"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es sello postal.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2091",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cosa sirve para meter una carta?",
+  "opciones": [
+   "maleta",
+   "rodillo de cocina",
+   "bisagra",
+   "sobre"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es sobre.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2092",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cosa sirve para sujetar papeles sin perforarlos?",
+  "opciones": [
+   "lápiz",
+   "clip",
+   "armario",
+   "trompo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es clip.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2093",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cosa sirve para hacer agujeros en hojas para archivar?",
+  "opciones": [
+   "buzón",
+   "llavero",
+   "perforadora",
+   "horno"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es perforadora.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2094",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cosa sirve para ordenar documentos?",
+  "opciones": [
+   "imperdible",
+   "archivador",
+   "cortaúñas",
+   "interruptor"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es archivador.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2095",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cosa sirve para evitar que el viento lleve las hojas?",
+  "opciones": [
+   "pisapapeles",
+   "multímetro",
+   "cafetera",
+   "tendedero"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es pisapapeles.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2096",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cosa sirve para rasgar sobres limpiamente?",
+  "opciones": [
+   "cartera",
+   "sello postal",
+   "abrecartas",
+   "yugo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es abrecartas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2097",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cosa sirve para sostener una partitura o un discurso?",
+  "opciones": [
+   "atril",
+   "biberón",
+   "cometa",
+   "gorra"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es atril.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2098",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cosa sirve para alcanzar lugares altos?",
+  "opciones": [
+   "armario",
+   "cortaúñas",
+   "escalera de mano",
+   "arandela"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es escalera de mano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2099",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cosa sirve para trabajar en altura en una obra?",
+  "opciones": [
+   "rodillo de cocina",
+   "andamio",
+   "cinta adhesiva",
+   "pisapapeles"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es andamio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-2100",
+  "categoria": "Objetos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cosa sirve para mezclar cemento?",
+  "opciones": [
+   "microondas",
+   "hormigonera",
+   "gorra",
+   "horno"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es hormigonera.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-3001",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para sentarse y tiene respaldo?",
+  "opciones": [
+   "Taza",
+   "Llave",
+   "Silla",
+   "Paraguas"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Silla.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-3002",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿En qué mueble se duerme?",
+  "opciones": [
+   "Cama",
+   "Zapatos",
+   "Peine",
+   "Lápiz"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Cama.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-3003",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se abre cuando llueve?",
+  "opciones": [
+   "Paraguas",
+   "Llave",
+   "Reloj de pulsera",
+   "Taza"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Paraguas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-3004",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué se usa para escribir en una libreta?",
+  "opciones": [
+   "Lápiz",
+   "Paraguas",
+   "Taza",
+   "Reloj de pulsera"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Lápiz.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-3005",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto muestra la hora en la muñeca?",
+  "opciones": [
+   "Taza",
+   "Cama",
+   "Reloj de pulsera",
+   "Lápiz"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Reloj de pulsera.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-3006",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué se calza en los pies para caminar?",
+  "opciones": [
+   "Paraguas",
+   "Zapatos",
+   "Llave",
+   "Peine"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Zapatos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-3007",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿En qué recipiente se suele tomar café?",
+  "opciones": [
+   "Silla",
+   "Reloj de pulsera",
+   "Toalla",
+   "Taza"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Taza.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-3008",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué objeto se usa para peinarse?",
+  "opciones": [
+   "Lápiz",
+   "Peine",
+   "Reloj de pulsera",
+   "Silla"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Peine.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-3009",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué abre una cerradura?",
+  "opciones": [
+   "Cama",
+   "Llave",
+   "Taza",
+   "Silla"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Llave.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "OBJ-3010",
+  "categoria": "Objetos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué se usa para secarse después del baño?",
+  "opciones": [
+   "Zapatos",
+   "Toalla",
+   "Cama",
+   "Silla"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Toalla.",
+  "imagen": null,
+  "fuente": ""
+ }
+]

@@ -1,0 +1,3442 @@
+[
+ {
+  "id": "DEP-0001",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Cuántos jugadores de un equipo de fútbol están normalmente en el terreno de juego?",
+  "opciones": [
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "Un equipo juega con once futbolistas.",
+  "imagen": null,
+  "fuente": "Reglas de juego IFAB"
+ },
+ {
+  "id": "DEP-0002",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte se utiliza un bate y se recorren bases?",
+  "opciones": [
+   "Baloncesto",
+   "Béisbol",
+   "Natación",
+   "Tenis"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "El béisbol se juega con bate, pelota y bases.",
+  "imagen": null,
+  "fuente": "Reglas oficiales del béisbol"
+ },
+ {
+  "id": "DEP-0003",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuántos anillos aparecen en el símbolo olímpico?",
+  "opciones": [
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "El símbolo olímpico está formado por cinco anillos entrelazados.",
+  "imagen": null,
+  "fuente": "Comité Olímpico Internacional"
+ },
+ {
+  "id": "DEP-5001",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Cuántos jugadores por equipo hay en el campo en el fútbol?",
+  "opciones": [
+   "11",
+   "9",
+   "10",
+   "12"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "Respuesta: 11.",
+  "imagen": null,
+  "fuente": null
+ },
+ {
+  "id": "DEP-5002",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Cada cuántos años se celebran los Juegos Olímpicos de verano?",
+  "opciones": [
+   "2",
+   "4",
+   "3",
+   "5"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "Respuesta: 4.",
+  "imagen": null,
+  "fuente": null
+ },
+ {
+  "id": "DEP-1001",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca Pelé?",
+  "opciones": [
+   "Surf",
+   "Fútbol",
+   "Ajedrez",
+   "Golf"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Fútbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1002",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca Usain Bolt?",
+  "opciones": [
+   "Críquet",
+   "Atletismo",
+   "Boxeo",
+   "Surf"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Atletismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1003",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca Muhammad Ali?",
+  "opciones": [
+   "Boxeo",
+   "Hockey sobre hielo",
+   "Surf",
+   "Balonmano"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Boxeo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1004",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca Michael Jordan?",
+  "opciones": [
+   "Ciclismo",
+   "Voleibol",
+   "Esquí alpino",
+   "Baloncesto"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Baloncesto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1005",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca Babe Ruth?",
+  "opciones": [
+   "Béisbol",
+   "Baloncesto",
+   "Levantamiento de pesas",
+   "Patinaje artístico"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Béisbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1006",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca Roger Federer?",
+  "opciones": [
+   "Tenis",
+   "Voleibol",
+   "Boxeo",
+   "Snowboard"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Tenis.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1007",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca Michael Phelps?",
+  "opciones": [
+   "Patinaje artístico",
+   "Natación",
+   "Motociclismo",
+   "Atletismo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Natación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1008",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca José Raúl Capablanca?",
+  "opciones": [
+   "Esquí alpino",
+   "Fútbol",
+   "Gimnasia",
+   "Ajedrez"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Ajedrez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1009",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca Eddy Merckx?",
+  "opciones": [
+   "Automovilismo",
+   "Ciclismo",
+   "Tenis de mesa",
+   "Golf"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Ciclismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1010",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca Michael Schumacher?",
+  "opciones": [
+   "Balonmano",
+   "Béisbol",
+   "Automovilismo",
+   "Snowboard"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Automovilismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1011",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca Nadia Comăneci?",
+  "opciones": [
+   "Esquí alpino",
+   "Snowboard",
+   "Patinaje artístico",
+   "Gimnasia"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Gimnasia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1012",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca Idalys Ortiz?",
+  "opciones": [
+   "Surf",
+   "Judo",
+   "Críquet",
+   "Golf"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Judo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1013",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca Mijaín López?",
+  "opciones": [
+   "Hockey sobre hielo",
+   "Lucha",
+   "Voleibol",
+   "Críquet"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Lucha.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1014",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca Mireya Luis?",
+  "opciones": [
+   "Motociclismo",
+   "Voleibol",
+   "Ciclismo",
+   "Judo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Voleibol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1015",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca Tiger Woods?",
+  "opciones": [
+   "Golf",
+   "Ciclismo",
+   "Levantamiento de pesas",
+   "Tenis"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Golf.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1016",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca Ramón Fonst?",
+  "opciones": [
+   "Tenis de mesa",
+   "Esgrima",
+   "Judo",
+   "Gimnasia"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Esgrima.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1017",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca Valentino Rossi?",
+  "opciones": [
+   "Ciclismo",
+   "Judo",
+   "Motociclismo",
+   "Lucha"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Motociclismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1018",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca Kelly Slater?",
+  "opciones": [
+   "Levantamiento de pesas",
+   "Surf",
+   "Golf",
+   "Fútbol"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Surf.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1019",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca Shaun White?",
+  "opciones": [
+   "Béisbol",
+   "Snowboard",
+   "Ciclismo",
+   "Ajedrez"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Snowboard.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1020",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca Naim Süleymanoğlu?",
+  "opciones": [
+   "Boxeo",
+   "Levantamiento de pesas",
+   "Críquet",
+   "Snowboard"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Levantamiento de pesas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1021",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca Nikola Karabatić?",
+  "opciones": [
+   "Surf",
+   "Balonmano",
+   "Voleibol",
+   "Hockey sobre hielo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Balonmano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1022",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca Katarina Witt?",
+  "opciones": [
+   "Snowboard",
+   "Béisbol",
+   "Surf",
+   "Patinaje artístico"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Patinaje artístico.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1023",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca Tom Brady?",
+  "opciones": [
+   "Fútbol americano",
+   "Lucha",
+   "Hockey sobre hielo",
+   "Natación"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Fútbol americano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1024",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca Wayne Gretzky?",
+  "opciones": [
+   "Hockey sobre hielo",
+   "Balonmano",
+   "Boxeo",
+   "Béisbol"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Hockey sobre hielo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1025",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca Ma Long?",
+  "opciones": [
+   "Fútbol",
+   "Hockey sobre hielo",
+   "Lucha",
+   "Tenis de mesa"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Tenis de mesa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1026",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca Mikaela Shiffrin?",
+  "opciones": [
+   "Voleibol",
+   "Esquí alpino",
+   "Patinaje artístico",
+   "Béisbol"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Esquí alpino.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1027",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca Sachin Tendulkar?",
+  "opciones": [
+   "Patinaje artístico",
+   "Críquet",
+   "Surf",
+   "Boxeo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Críquet.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1028",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca Diego Maradona?",
+  "opciones": [
+   "Voleibol",
+   "Fútbol",
+   "Tenis",
+   "Gimnasia"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Fútbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1029",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca Javier Sotomayor?",
+  "opciones": [
+   "Fútbol americano",
+   "Tenis de mesa",
+   "Atletismo",
+   "Voleibol"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Atletismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1030",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca Teófilo Stevenson?",
+  "opciones": [
+   "Tenis de mesa",
+   "Natación",
+   "Boxeo",
+   "Ciclismo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Boxeo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1031",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca LeBron James?",
+  "opciones": [
+   "Hockey sobre hielo",
+   "Tenis",
+   "Lucha",
+   "Baloncesto"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Baloncesto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1032",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca Omar Linares?",
+  "opciones": [
+   "Snowboard",
+   "Gimnasia",
+   "Béisbol",
+   "Boxeo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Béisbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1033",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca Rafael Nadal?",
+  "opciones": [
+   "Tenis",
+   "Ajedrez",
+   "Hockey sobre hielo",
+   "Esgrima"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Tenis.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1034",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte destacó o destaca Mark Spitz?",
+  "opciones": [
+   "Natación",
+   "Gimnasia",
+   "Críquet",
+   "Balonmano"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Natación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1035",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte destacó o destaca Garri Kaspárov?",
+  "opciones": [
+   "Balonmano",
+   "Lucha",
+   "Esquí alpino",
+   "Ajedrez"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Ajedrez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1036",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte destacó o destaca Miguel Induráin?",
+  "opciones": [
+   "Ciclismo",
+   "Automovilismo",
+   "Balonmano",
+   "Atletismo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Ciclismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1037",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte destacó o destaca Ayrton Senna?",
+  "opciones": [
+   "Críquet",
+   "Automovilismo",
+   "Judo",
+   "Tenis"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Automovilismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1038",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte destacó o destaca Simone Biles?",
+  "opciones": [
+   "Patinaje artístico",
+   "Gimnasia",
+   "Baloncesto",
+   "Golf"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Gimnasia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1039",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte destacó o destaca Driulis González?",
+  "opciones": [
+   "Tenis de mesa",
+   "Natación",
+   "Surf",
+   "Judo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Judo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1040",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte destacó o destaca Regla Torres?",
+  "opciones": [
+   "Baloncesto",
+   "Hockey sobre hielo",
+   "Natación",
+   "Voleibol"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Voleibol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1041",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte destacó o destaca Jack Nicklaus?",
+  "opciones": [
+   "Fútbol americano",
+   "Surf",
+   "Golf",
+   "Béisbol"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Golf.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1042",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte destacó o destaca Marc Márquez?",
+  "opciones": [
+   "Motociclismo",
+   "Tenis de mesa",
+   "Fútbol",
+   "Hockey sobre hielo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Motociclismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1043",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte destacó o destaca Lionel Messi?",
+  "opciones": [
+   "Críquet",
+   "Ajedrez",
+   "Esquí alpino",
+   "Fútbol"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Fútbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1044",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte destacó o destaca Carl Lewis?",
+  "opciones": [
+   "Fútbol americano",
+   "Atletismo",
+   "Motociclismo",
+   "Snowboard"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Atletismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1045",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte destacó o destaca Félix Savón?",
+  "opciones": [
+   "Automovilismo",
+   "Boxeo",
+   "Atletismo",
+   "Patinaje artístico"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Boxeo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1046",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte destacó o destaca Kobe Bryant?",
+  "opciones": [
+   "Fútbol americano",
+   "Baloncesto",
+   "Snowboard",
+   "Surf"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Baloncesto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1047",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte destacó o destaca Martín Dihigo?",
+  "opciones": [
+   "Golf",
+   "Automovilismo",
+   "Esquí alpino",
+   "Béisbol"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Béisbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1048",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte destacó o destaca Novak Djokovic?",
+  "opciones": [
+   "Tenis",
+   "Voleibol",
+   "Automovilismo",
+   "Motociclismo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Tenis.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1049",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte destacó o destaca Katie Ledecky?",
+  "opciones": [
+   "Natación",
+   "Fútbol americano",
+   "Béisbol",
+   "Tenis"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Natación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1050",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte destacó o destaca Bobby Fischer?",
+  "opciones": [
+   "Esgrima",
+   "Esquí alpino",
+   "Atletismo",
+   "Ajedrez"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Ajedrez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1051",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte destacó o destaca Tadej Pogačar?",
+  "opciones": [
+   "Natación",
+   "Voleibol",
+   "Ciclismo",
+   "Tenis de mesa"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Ciclismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1052",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte destacó o destaca Lewis Hamilton?",
+  "opciones": [
+   "Automovilismo",
+   "Ajedrez",
+   "Baloncesto",
+   "Boxeo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Automovilismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1053",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte destacó o destaca Larisa Latýnina?",
+  "opciones": [
+   "Golf",
+   "Gimnasia",
+   "Esgrima",
+   "Natación"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Gimnasia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1054",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte destacó o destaca Teddy Riner?",
+  "opciones": [
+   "Balonmano",
+   "Surf",
+   "Natación",
+   "Judo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Judo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1055",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte destacó o destaca Severiano Ballesteros?",
+  "opciones": [
+   "Surf",
+   "Golf",
+   "Judo",
+   "Natación"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Golf.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1056",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte destacó o destaca Cristiano Ronaldo?",
+  "opciones": [
+   "Fútbol",
+   "Lucha",
+   "Fútbol americano",
+   "Levantamiento de pesas"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Fútbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1057",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte destacó o destaca Jesse Owens?",
+  "opciones": [
+   "Atletismo",
+   "Judo",
+   "Boxeo",
+   "Esgrima"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Atletismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1058",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte destacó o destaca Mike Tyson?",
+  "opciones": [
+   "Balonmano",
+   "Natación",
+   "Boxeo",
+   "Tenis"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Boxeo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1059",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte destacó o destaca Magic Johnson?",
+  "opciones": [
+   "Baloncesto",
+   "Motociclismo",
+   "Atletismo",
+   "Levantamiento de pesas"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Baloncesto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1060",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte destacó o destaca Orestes Kindelán?",
+  "opciones": [
+   "Levantamiento de pesas",
+   "Voleibol",
+   "Boxeo",
+   "Béisbol"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Béisbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1061",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte destacó o destaca Serena Williams?",
+  "opciones": [
+   "Críquet",
+   "Surf",
+   "Tenis",
+   "Levantamiento de pesas"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Tenis.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1062",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte destacó o destaca Ian Thorpe?",
+  "opciones": [
+   "Voleibol",
+   "Automovilismo",
+   "Lucha",
+   "Natación"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Natación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1063",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte destacó o destaca Magnus Carlsen?",
+  "opciones": [
+   "Ajedrez",
+   "Atletismo",
+   "Snowboard",
+   "Motociclismo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Ajedrez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1064",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte destacó o destaca Bernard Hinault?",
+  "opciones": [
+   "Golf",
+   "Gimnasia",
+   "Ciclismo",
+   "Levantamiento de pesas"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Ciclismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1065",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte destacó o destaca Fernando Alonso?",
+  "opciones": [
+   "Críquet",
+   "Béisbol",
+   "Automovilismo",
+   "Balonmano"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Automovilismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1066",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte destacó o destaca Johan Cruyff?",
+  "opciones": [
+   "Baloncesto",
+   "Balonmano",
+   "Fútbol",
+   "Críquet"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Fútbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1067",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿En qué deporte destacó o destaca Ana Fidelia Quirot?",
+  "opciones": [
+   "Atletismo",
+   "Golf",
+   "Voleibol",
+   "Surf"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Atletismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1068",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué deporte destacó o destaca Kid Chocolate?",
+  "opciones": [
+   "Boxeo",
+   "Levantamiento de pesas",
+   "Béisbol",
+   "Atletismo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Boxeo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1069",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué deporte destacó o destaca Shaquille O'Neal?",
+  "opciones": [
+   "Baloncesto",
+   "Béisbol",
+   "Judo",
+   "Lucha"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Baloncesto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1070",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué deporte destacó o destaca Derek Jeter?",
+  "opciones": [
+   "Béisbol",
+   "Patinaje artístico",
+   "Lucha",
+   "Levantamiento de pesas"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Béisbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1071",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué deporte destacó o destaca Björn Borg?",
+  "opciones": [
+   "Motociclismo",
+   "Patinaje artístico",
+   "Boxeo",
+   "Tenis"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Tenis.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1072",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué deporte destacó o destaca Anatoli Kárpov?",
+  "opciones": [
+   "Ajedrez",
+   "Judo",
+   "Surf",
+   "Críquet"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Ajedrez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1073",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué deporte destacó o destaca Juan Manuel Fangio?",
+  "opciones": [
+   "Tenis",
+   "Automovilismo",
+   "Judo",
+   "Lucha"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Automovilismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1074",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué deporte destacó o destaca Zinedine Zidane?",
+  "opciones": [
+   "Tenis",
+   "Levantamiento de pesas",
+   "Béisbol",
+   "Fútbol"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Fútbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1075",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué deporte destacó o destaca Alberto Juantorena?",
+  "opciones": [
+   "Judo",
+   "Surf",
+   "Atletismo",
+   "Golf"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Atletismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1076",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué deporte destacó o destaca Joe Frazier?",
+  "opciones": [
+   "Judo",
+   "Automovilismo",
+   "Boxeo",
+   "Balonmano"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Boxeo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1077",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué deporte destacó o destaca Stephen Curry?",
+  "opciones": [
+   "Atletismo",
+   "Baloncesto",
+   "Hockey sobre hielo",
+   "Boxeo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Baloncesto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1078",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué deporte destacó o destaca Hank Aaron?",
+  "opciones": [
+   "Críquet",
+   "Automovilismo",
+   "Esquí alpino",
+   "Béisbol"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Béisbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1079",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué deporte destacó o destaca Martina Navratilova?",
+  "opciones": [
+   "Tenis",
+   "Snowboard",
+   "Gimnasia",
+   "Levantamiento de pesas"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Tenis.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1080",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué deporte destacó o destaca Max Verstappen?",
+  "opciones": [
+   "Boxeo",
+   "Hockey sobre hielo",
+   "Automovilismo",
+   "Tenis"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Automovilismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1081",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué deporte destacó o destaca Ronaldinho?",
+  "opciones": [
+   "Golf",
+   "Baloncesto",
+   "Fútbol",
+   "Tenis"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Fútbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1082",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué deporte destacó o destaca Dayron Robles?",
+  "opciones": [
+   "Snowboard",
+   "Tenis de mesa",
+   "Atletismo",
+   "Patinaje artístico"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Atletismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1083",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué deporte destacó o destaca Julio César La Cruz?",
+  "opciones": [
+   "Ciclismo",
+   "Ajedrez",
+   "Boxeo",
+   "Béisbol"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Boxeo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1084",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué deporte destacó o destaca Larry Bird?",
+  "opciones": [
+   "Tenis de mesa",
+   "Motociclismo",
+   "Baloncesto",
+   "Atletismo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Baloncesto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1085",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué deporte destacó o destaca Jackie Robinson?",
+  "opciones": [
+   "Béisbol",
+   "Críquet",
+   "Ajedrez",
+   "Snowboard"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Béisbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1086",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué deporte destacó o destaca Carlos Alcaraz?",
+  "opciones": [
+   "Snowboard",
+   "Tenis",
+   "Judo",
+   "Gimnasia"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Tenis.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1087",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué deporte destacó o destaca Alfredo Di Stéfano?",
+  "opciones": [
+   "Fútbol",
+   "Boxeo",
+   "Esgrima",
+   "Lucha"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Fútbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1088",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué deporte destacó o destaca Yelena Isinbáyeva?",
+  "opciones": [
+   "Fútbol",
+   "Atletismo",
+   "Judo",
+   "Golf"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Atletismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1089",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué deporte destacó o destaca Manny Pacquiao?",
+  "opciones": [
+   "Snowboard",
+   "Atletismo",
+   "Hockey sobre hielo",
+   "Boxeo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Boxeo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1090",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué deporte destacó o destaca Pau Gasol?",
+  "opciones": [
+   "Baloncesto",
+   "Natación",
+   "Ajedrez",
+   "Ciclismo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Baloncesto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1091",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué deporte destacó o destaca Antonio Pacheco?",
+  "opciones": [
+   "Béisbol",
+   "Levantamiento de pesas",
+   "Tenis",
+   "Surf"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Béisbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1092",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué deporte destacó o destaca Steffi Graf?",
+  "opciones": [
+   "Tenis de mesa",
+   "Tenis",
+   "Automovilismo",
+   "Esgrima"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Tenis.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1093",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué deporte destacó o destaca Franz Beckenbauer?",
+  "opciones": [
+   "Críquet",
+   "Boxeo",
+   "Lucha",
+   "Fútbol"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Fútbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1094",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué deporte destacó o destaca Florence Griffith-Joyner?",
+  "opciones": [
+   "Judo",
+   "Balonmano",
+   "Atletismo",
+   "Tenis de mesa"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Atletismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1095",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué deporte destacó o destaca Floyd Mayweather?",
+  "opciones": [
+   "Boxeo",
+   "Ciclismo",
+   "Patinaje artístico",
+   "Fútbol"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Boxeo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1096",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué deporte destacó o destaca Shohei Ohtani?",
+  "opciones": [
+   "Motociclismo",
+   "Atletismo",
+   "Béisbol",
+   "Natación"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Béisbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1097",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué deporte destacó o destaca Neymar?",
+  "opciones": [
+   "Snowboard",
+   "Fútbol",
+   "Boxeo",
+   "Atletismo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Fútbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1098",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué deporte destacó o destaca Eliud Kipchoge?",
+  "opciones": [
+   "Esquí alpino",
+   "Atletismo",
+   "Baloncesto",
+   "Surf"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Atletismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1099",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué deporte destacó o destaca Mondo Duplantis?",
+  "opciones": [
+   "Boxeo",
+   "Atletismo",
+   "Surf",
+   "Ajedrez"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Atletismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-1100",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué deporte destacó o destaca Iván Pedroso?",
+  "opciones": [
+   "Esgrima",
+   "Gimnasia",
+   "Ciclismo",
+   "Atletismo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Atletismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2001",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: doble drible?",
+  "opciones": [
+   "bádminton",
+   "halterofilia",
+   "baloncesto",
+   "béisbol"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es baloncesto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2002",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: bogey?",
+  "opciones": [
+   "surf",
+   "golf",
+   "bádminton",
+   "boxeo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es golf.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2003",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: tres segundos en la zona?",
+  "opciones": [
+   "bádminton",
+   "atletismo",
+   "baloncesto",
+   "lucha"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es baloncesto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2004",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: birdie?",
+  "opciones": [
+   "atletismo",
+   "billar",
+   "esgrima",
+   "golf"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es golf.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2005",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: saque de esquina?",
+  "opciones": [
+   "críquet",
+   "lucha",
+   "fútbol",
+   "hockey sobre hielo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es fútbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2006",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: melé?",
+  "opciones": [
+   "rugby",
+   "taekwondo",
+   "softbol",
+   "halterofilia"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es rugby.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2007",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: uppercut?",
+  "opciones": [
+   "polo",
+   "boxeo",
+   "tiro con arco",
+   "béisbol"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es boxeo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2008",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: penalti?",
+  "opciones": [
+   "tiro con arco",
+   "billar",
+   "fútbol",
+   "lucha"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es fútbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2009",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: enroque?",
+  "opciones": [
+   "natación",
+   "ajedrez",
+   "béisbol",
+   "tenis"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es ajedrez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2010",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: jab?",
+  "opciones": [
+   "boxeo",
+   "fútbol americano",
+   "rugby",
+   "taekwondo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es boxeo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2011",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: field goal?",
+  "opciones": [
+   "balonmano",
+   "surf",
+   "fútbol americano",
+   "polo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es fútbol americano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2012",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: pit stop?",
+  "opciones": [
+   "automovilismo",
+   "bolos",
+   "tiro con arco",
+   "baloncesto"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es automovilismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2013",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: tarjeta roja?",
+  "opciones": [
+   "gimnasia",
+   "fútbol",
+   "balonmano",
+   "fútbol americano"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es fútbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2014",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: estilo mariposa?",
+  "opciones": [
+   "natación",
+   "atletismo",
+   "judo",
+   "curling"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es natación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2015",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: sacrificio de fly?",
+  "opciones": [
+   "automovilismo",
+   "béisbol",
+   "judo",
+   "voleibol"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es béisbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2016",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: envión?",
+  "opciones": [
+   "halterofilia",
+   "automovilismo",
+   "tenis",
+   "béisbol"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es halterofilia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2017",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: pelotón?",
+  "opciones": [
+   "ciclismo",
+   "voleibol",
+   "boxeo",
+   "ajedrez"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es ciclismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2018",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: patada al peto electrónico?",
+  "opciones": [
+   "gimnasia",
+   "tiro con arco",
+   "taekwondo",
+   "hockey sobre hielo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es taekwondo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2019",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: tubo de la ola?",
+  "opciones": [
+   "surf",
+   "rugby",
+   "críquet",
+   "golf"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es surf.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2020",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: peso mosca sobre el ring?",
+  "opciones": [
+   "béisbol",
+   "boxeo",
+   "tenis de mesa",
+   "críquet"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es boxeo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2021",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: sable?",
+  "opciones": [
+   "esgrima",
+   "fútbol americano",
+   "judo",
+   "atletismo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es esgrima.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2022",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: lanzamiento de siete metros?",
+  "opciones": [
+   "polo",
+   "tiro con arco",
+   "balonmano",
+   "automovilismo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es balonmano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2023",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: power play sobre patines?",
+  "opciones": [
+   "hockey sobre hielo",
+   "natación",
+   "atletismo",
+   "tenis de mesa"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es hockey sobre hielo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2024",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: clavada?",
+  "opciones": [
+   "lucha",
+   "bádminton",
+   "baloncesto",
+   "tenis de mesa"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es baloncesto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2025",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: montículo de lanzar?",
+  "opciones": [
+   "béisbol",
+   "balonmano",
+   "gimnasia",
+   "natación"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es béisbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2026",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: Grand Slam de Wimbledon?",
+  "opciones": [
+   "polo",
+   "tenis",
+   "automovilismo",
+   "ciclismo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es tenis.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2027",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: salto triple?",
+  "opciones": [
+   "atletismo",
+   "surf",
+   "bolos",
+   "tenis"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es atletismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2028",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: gorros numerados y portería en la piscina?",
+  "opciones": [
+   "hockey sobre hielo",
+   "waterpolo",
+   "tenis",
+   "lucha"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es waterpolo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2029",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: green?",
+  "opciones": [
+   "golf",
+   "tenis de mesa",
+   "automovilismo",
+   "críquet"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es golf.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2030",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: caballo con arzones?",
+  "opciones": [
+   "críquet",
+   "polo",
+   "gimnasia",
+   "golf"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es gimnasia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2031",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: decatlón?",
+  "opciones": [
+   "atletismo",
+   "softbol",
+   "natación",
+   "béisbol"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es atletismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2032",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: toque de bola?",
+  "opciones": [
+   "halterofilia",
+   "esgrima",
+   "béisbol",
+   "lucha"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es béisbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2033",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: velódromo?",
+  "opciones": [
+   "críquet",
+   "ciclismo",
+   "waterpolo",
+   "halterofilia"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es ciclismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2034",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué deporte se asocia esto: diana y flechas?",
+  "opciones": [
+   "tiro con arco",
+   "curling",
+   "softbol",
+   "tenis de mesa"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es tiro con arco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2035",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Con qué deporte se asocia esto: base robada?",
+  "opciones": [
+   "béisbol",
+   "halterofilia",
+   "atletismo",
+   "waterpolo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es béisbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2036",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Con qué deporte se asocia esto: chicane?",
+  "opciones": [
+   "automovilismo",
+   "baloncesto",
+   "béisbol",
+   "curling"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es automovilismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2037",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Con qué deporte se asocia esto: tatami con judogi y cinturones?",
+  "opciones": [
+   "remo",
+   "golf",
+   "bolos",
+   "judo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es judo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2038",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Con qué deporte se asocia esto: waza-ari?",
+  "opciones": [
+   "tenis",
+   "críquet",
+   "bádminton",
+   "judo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es judo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2039",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Con qué deporte se asocia esto: remate sobre la red con tres toques?",
+  "opciones": [
+   "remo",
+   "rugby",
+   "fútbol americano",
+   "voleibol"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es voleibol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2040",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Con qué deporte se asocia esto: tie-break a siete puntos?",
+  "opciones": [
+   "fútbol",
+   "tenis",
+   "baloncesto",
+   "automovilismo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es tenis.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2041",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Con qué deporte se asocia esto: espada con careta?",
+  "opciones": [
+   "polo",
+   "voleibol",
+   "esgrima",
+   "atletismo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es esgrima.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2042",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Con qué deporte se asocia esto: rebote?",
+  "opciones": [
+   "lucha",
+   "hockey sobre hielo",
+   "baloncesto",
+   "automovilismo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es baloncesto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2043",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Con qué deporte se asocia esto: rotación de seis posiciones?",
+  "opciones": [
+   "halterofilia",
+   "automovilismo",
+   "voleibol",
+   "fútbol"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es voleibol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2044",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Con qué deporte se asocia esto: florete?",
+  "opciones": [
+   "esgrima",
+   "bolos",
+   "voleibol",
+   "tenis"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es esgrima.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2045",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Con qué deporte se asocia esto: lanzamiento del martillo?",
+  "opciones": [
+   "bolos",
+   "bádminton",
+   "atletismo",
+   "curling"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es atletismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2046",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Con qué deporte se asocia esto: líbero?",
+  "opciones": [
+   "atletismo",
+   "voleibol",
+   "tiro con arco",
+   "softbol"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es voleibol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2047",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Con qué deporte se asocia esto: tiro libre indirecto?",
+  "opciones": [
+   "fútbol",
+   "halterofilia",
+   "boxeo",
+   "judo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es fútbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2048",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Con qué deporte se asocia esto: jaque mate?",
+  "opciones": [
+   "polo",
+   "taekwondo",
+   "ajedrez",
+   "billar"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es ajedrez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2049",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Con qué deporte se asocia esto: salida desde tacos?",
+  "opciones": [
+   "automovilismo",
+   "atletismo",
+   "golf",
+   "lucha"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es atletismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2050",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Con qué deporte se asocia esto: poyete de salida?",
+  "opciones": [
+   "curling",
+   "natación",
+   "taekwondo",
+   "tenis de mesa"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es natación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2051",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Con qué deporte se asocia esto: quarterback?",
+  "opciones": [
+   "automovilismo",
+   "hockey sobre hielo",
+   "fútbol americano",
+   "judo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es fútbol americano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2052",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Con qué deporte se asocia esto: rey ahogado?",
+  "opciones": [
+   "hockey sobre hielo",
+   "remo",
+   "ajedrez",
+   "lucha"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es ajedrez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2053",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Con qué deporte se asocia esto: putt?",
+  "opciones": [
+   "billar",
+   "surf",
+   "bolos",
+   "golf"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es golf.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2054",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Con qué deporte se asocia esto: contrarreloj sobre dos ruedas?",
+  "opciones": [
+   "tenis de mesa",
+   "automovilismo",
+   "ciclismo",
+   "billar"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es ciclismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2055",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Con qué deporte se asocia esto: deuce?",
+  "opciones": [
+   "natación",
+   "béisbol",
+   "baloncesto",
+   "tenis"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es tenis.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2056",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Con qué deporte se asocia esto: googly?",
+  "opciones": [
+   "críquet",
+   "bádminton",
+   "fútbol americano",
+   "golf"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es críquet.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2057",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Con qué deporte se asocia esto: triple?",
+  "opciones": [
+   "taekwondo",
+   "remo",
+   "baloncesto",
+   "curling"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es baloncesto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2058",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Con qué deporte se asocia esto: captura al paso?",
+  "opciones": [
+   "ajedrez",
+   "halterofilia",
+   "automovilismo",
+   "tenis"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es ajedrez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2059",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Con qué deporte se asocia esto: barras asimétricas?",
+  "opciones": [
+   "remo",
+   "tenis de mesa",
+   "esgrima",
+   "gimnasia"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es gimnasia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2060",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Con qué deporte se asocia esto: jonrón?",
+  "opciones": [
+   "baloncesto",
+   "béisbol",
+   "hockey sobre hielo",
+   "bolos"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es béisbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2061",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Con qué deporte se asocia esto: piedra deslizada y barrido del hielo?",
+  "opciones": [
+   "curling",
+   "ciclismo",
+   "tiro con arco",
+   "balonmano"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es curling.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2062",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Con qué deporte se asocia esto: arranque?",
+  "opciones": [
+   "halterofilia",
+   "ciclismo",
+   "taekwondo",
+   "curling"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es halterofilia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2063",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Con qué deporte se asocia esto: relevo combinado en piscina?",
+  "opciones": [
+   "polo",
+   "natación",
+   "esgrima",
+   "bolos"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es natación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2064",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Con qué deporte se asocia esto: pala y pelota de celuloide o plástico de 40 mm?",
+  "opciones": [
+   "tenis de mesa",
+   "fútbol",
+   "taekwondo",
+   "polo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es tenis de mesa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2065",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Con qué deporte se asocia esto: touchdown?",
+  "opciones": [
+   "fútbol americano",
+   "hockey sobre hielo",
+   "tenis de mesa",
+   "remo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es fútbol americano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2066",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Con qué deporte se asocia esto: wicket?",
+  "opciones": [
+   "críquet",
+   "rugby",
+   "curling",
+   "ajedrez"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es críquet.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2067",
+  "categoria": "Deportes",
+  "dificultad": "medio",
+  "pregunta": "¿Con qué deporte se asocia esto: coronación del peón?",
+  "opciones": [
+   "ajedrez",
+   "lucha",
+   "fútbol",
+   "hockey sobre hielo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es ajedrez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2068",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Con qué deporte se asocia esto: over de seis lanzamientos?",
+  "opciones": [
+   "golf",
+   "waterpolo",
+   "críquet",
+   "remo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es críquet.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2069",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Con qué deporte se asocia esto: ensayo?",
+  "opciones": [
+   "bádminton",
+   "ciclismo",
+   "rugby",
+   "béisbol"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es rugby.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2070",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Con qué deporte se asocia esto: carcaj?",
+  "opciones": [
+   "softbol",
+   "tiro con arco",
+   "polo",
+   "bádminton"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es tiro con arco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2071",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Con qué deporte se asocia esto: pase solo hacia atrás con balón ovalado?",
+  "opciones": [
+   "tenis de mesa",
+   "curling",
+   "surf",
+   "rugby"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es rugby.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2072",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Con qué deporte se asocia esto: portería a cero?",
+  "opciones": [
+   "atletismo",
+   "críquet",
+   "fútbol",
+   "halterofilia"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es fútbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2073",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Con qué deporte se asocia esto: viga de equilibrio?",
+  "opciones": [
+   "tenis",
+   "ciclismo",
+   "gimnasia",
+   "ajedrez"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es gimnasia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2074",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Con qué deporte se asocia esto: volante con plumas?",
+  "opciones": [
+   "tiro con arco",
+   "béisbol",
+   "bádminton",
+   "hockey sobre hielo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es bádminton.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2075",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Con qué deporte se asocia esto: fuera de juego?",
+  "opciones": [
+   "tenis",
+   "voleibol",
+   "fútbol",
+   "curling"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es fútbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2076",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Con qué deporte se asocia esto: pívot?",
+  "opciones": [
+   "remo",
+   "baloncesto",
+   "golf",
+   "halterofilia"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es baloncesto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2077",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Con qué deporte se asocia esto: chuza?",
+  "opciones": [
+   "bolos",
+   "hockey sobre hielo",
+   "esgrima",
+   "taekwondo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es bolos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2078",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Con qué deporte se asocia esto: bullpen?",
+  "opciones": [
+   "surf",
+   "béisbol",
+   "bolos",
+   "hockey sobre hielo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es béisbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2079",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Con qué deporte se asocia esto: brazada de espalda?",
+  "opciones": [
+   "natación",
+   "remo",
+   "tenis de mesa",
+   "surf"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es natación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2080",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Con qué deporte se asocia esto: disco o puck?",
+  "opciones": [
+   "hockey sobre hielo",
+   "boxeo",
+   "béisbol",
+   "rugby"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es hockey sobre hielo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2081",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Con qué deporte se asocia esto: doble falta?",
+  "opciones": [
+   "tenis de mesa",
+   "tenis",
+   "curling",
+   "bádminton"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es tenis.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2082",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Con qué deporte se asocia esto: strike zone?",
+  "opciones": [
+   "natación",
+   "boxeo",
+   "hockey sobre hielo",
+   "béisbol"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es béisbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2083",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Con qué deporte se asocia esto: chilena?",
+  "opciones": [
+   "béisbol",
+   "waterpolo",
+   "surf",
+   "fútbol"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es fútbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2084",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Con qué deporte se asocia esto: ace con raqueta?",
+  "opciones": [
+   "voleibol",
+   "ciclismo",
+   "tenis",
+   "esgrima"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es tenis.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2085",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Con qué deporte se asocia esto: tablero y aro?",
+  "opciones": [
+   "halterofilia",
+   "voleibol",
+   "baloncesto",
+   "billar"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es baloncesto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2086",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Con qué deporte se asocia esto: bloqueo en la red sin contar toque?",
+  "opciones": [
+   "ajedrez",
+   "voleibol",
+   "polo",
+   "waterpolo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es voleibol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2087",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Con qué deporte se asocia esto: lanzamiento de molino por debajo del brazo?",
+  "opciones": [
+   "softbol",
+   "remo",
+   "golf",
+   "atletismo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es softbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2088",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Con qué deporte se asocia esto: ponche?",
+  "opciones": [
+   "béisbol",
+   "críquet",
+   "softbol",
+   "tenis"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es béisbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2089",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Con qué deporte se asocia esto: doble play?",
+  "opciones": [
+   "rugby",
+   "béisbol",
+   "tiro con arco",
+   "ciclismo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es béisbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2090",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Con qué deporte se asocia esto: relevo con testigo?",
+  "opciones": [
+   "fútbol americano",
+   "atletismo",
+   "automovilismo",
+   "bolos"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es atletismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2091",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Con qué deporte se asocia esto: albatros?",
+  "opciones": [
+   "golf",
+   "esgrima",
+   "polo",
+   "tenis de mesa"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es golf.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2092",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Con qué deporte se asocia esto: ocho con timonel?",
+  "opciones": [
+   "surf",
+   "críquet",
+   "remo",
+   "natación"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es remo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2093",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Con qué deporte se asocia esto: semipleno o spare?",
+  "opciones": [
+   "baloncesto",
+   "automovilismo",
+   "taekwondo",
+   "bolos"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es bolos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2094",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Con qué deporte se asocia esto: saque en salto flotante?",
+  "opciones": [
+   "voleibol",
+   "lucha",
+   "esgrima",
+   "tenis"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es voleibol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2095",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Con qué deporte se asocia esto: estilo braza?",
+  "opciones": [
+   "ciclismo",
+   "polo",
+   "balonmano",
+   "natación"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es natación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2096",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Con qué deporte se asocia esto: gambito?",
+  "opciones": [
+   "atletismo",
+   "bádminton",
+   "ajedrez",
+   "tenis de mesa"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es ajedrez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2097",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Con qué deporte se asocia esto: lanzamiento de jabalina?",
+  "opciones": [
+   "billar",
+   "atletismo",
+   "fútbol americano",
+   "natación"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es atletismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2098",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Con qué deporte se asocia esto: gancho al mentón?",
+  "opciones": [
+   "golf",
+   "remo",
+   "fútbol",
+   "boxeo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es boxeo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2099",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Con qué deporte se asocia esto: anillas?",
+  "opciones": [
+   "surf",
+   "gimnasia",
+   "tenis de mesa",
+   "judo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es gimnasia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-2100",
+  "categoria": "Deportes",
+  "dificultad": "dificil",
+  "pregunta": "¿Con qué deporte se asocia esto: salto con garrocha?",
+  "opciones": [
+   "fútbol americano",
+   "boxeo",
+   "fútbol",
+   "atletismo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es atletismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-3001",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿De qué color es la tarjeta de amonestación en el fútbol?",
+  "opciones": [
+   "Amarilla",
+   "En el agua",
+   "Caballo",
+   "La cabeza"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Amarilla.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-3002",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Qué deporte se juega con raqueta y pelota amarilla sobre una cancha con red?",
+  "opciones": [
+   "Amarilla",
+   "La cabeza",
+   "Tenis",
+   "Pinos"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Tenis.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-3003",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Cuántas bases tiene un diamante de béisbol, contando el home?",
+  "opciones": [
+   "4",
+   "7",
+   "2",
+   "3"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 4.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-3004",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué parte del cuerpo se golpea el balón en un cabezazo?",
+  "opciones": [
+   "La cabeza",
+   "Amarilla",
+   "En el agua",
+   "Pinos"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es La cabeza.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-3005",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué deporte se usan guantes y se pelea en un cuadrilátero?",
+  "opciones": [
+   "Caballo",
+   "Amarilla",
+   "Oro",
+   "Boxeo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Boxeo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-3006",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Qué medalla recibe el ganador de una final olímpica?",
+  "opciones": [
+   "Amarilla",
+   "Oro",
+   "La cabeza",
+   "Tenis"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Oro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-3007",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿En qué se practica la natación?",
+  "opciones": [
+   "En el agua",
+   "Pinos",
+   "Tenis",
+   "Oro"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es En el agua.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-3008",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal montan los jinetes en la equitación?",
+  "opciones": [
+   "Caballo",
+   "Oro",
+   "Tenis",
+   "La cabeza"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Caballo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-3009",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Cuántos puntos vale un tiro libre anotado en baloncesto?",
+  "opciones": [
+   "2",
+   "1",
+   "0",
+   "3"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 1.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "DEP-3010",
+  "categoria": "Deportes",
+  "dificultad": "facil",
+  "pregunta": "¿Qué se intenta derribar en los bolos?",
+  "opciones": [
+   "Pinos",
+   "Caballo",
+   "En el agua",
+   "Boxeo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Pinos.",
+  "imagen": null,
+  "fuente": ""
+ }
+]

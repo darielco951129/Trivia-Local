@@ -1,0 +1,3426 @@
+[
+ {
+  "id": "INV-0001",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿A quién se atribuye tradicionalmente la invención de la imprenta europea de tipos móviles en el siglo XV?",
+  "opciones": [
+   "Johannes Gutenberg",
+   "Isaac Newton",
+   "James Watt",
+   "Alexander Fleming"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "Gutenberg desarrolló un sistema de impresión de tipos móviles en Europa.",
+  "imagen": null,
+  "fuente": "British Library"
+ },
+ {
+  "id": "INV-0002",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién descubrió la penicilina en 1928?",
+  "opciones": [
+   "Marie Curie",
+   "Alexander Fleming",
+   "Louis Pasteur",
+   "Gregor Mendel"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "Fleming observó el efecto antibacteriano del moho Penicillium.",
+  "imagen": null,
+  "fuente": "Nobel Prize"
+ },
+ {
+  "id": "INV-0003",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento permitió transmitir voz a distancia y se asocia históricamente con Alexander Graham Bell?",
+  "opciones": [
+   "Telégrafo óptico",
+   "Teléfono",
+   "Radio FM",
+   "Fonógrafo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "Bell obtuvo una patente influyente para el teléfono en 1876.",
+  "imagen": null,
+  "fuente": "Library of Congress"
+ },
+ {
+  "id": "INV-5001",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién impulsó la imprenta de tipos móviles en Europa?",
+  "opciones": [
+   "Edison",
+   "Newton",
+   "Galileo",
+   "Gutenberg"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "Respuesta: Gutenberg.",
+  "imagen": null,
+  "fuente": null
+ },
+ {
+  "id": "INV-1001",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién obtuvo en 1876 la patente del teléfono?",
+  "opciones": [
+   "Alan Turing",
+   "Alexander Graham Bell",
+   "Louis Pasteur",
+   "los hermanos Wright"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Alexander Graham Bell.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1002",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién creó el fonógrafo?",
+  "opciones": [
+   "Johannes Kepler",
+   "Daniel Fahrenheit",
+   "Thomas Edison",
+   "Johannes Gutenberg"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Thomas Edison.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1003",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue pionero de la telegrafía sin hilos?",
+  "opciones": [
+   "Ada Lovelace",
+   "Johannes Kepler",
+   "Guillermo Marconi",
+   "Josephine Cochrane"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Guillermo Marconi.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1004",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién lograron en 1903 el primer vuelo a motor controlado?",
+  "opciones": [
+   "Hans Christian Ørsted",
+   "Alan Turing",
+   "los hermanos Wright",
+   "Francis Crick y James Watson"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es los hermanos Wright.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1005",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién perfeccionó la máquina de vapor con un condensador separado?",
+  "opciones": [
+   "Linus Torvalds",
+   "Robert Hooke",
+   "Arquímedes",
+   "James Watt"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es James Watt.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1006",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién construyó la locomotora Rocket?",
+  "opciones": [
+   "Albert Sabin",
+   "Christiaan Barnard",
+   "Elias Howe",
+   "George Stephenson"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es George Stephenson.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1007",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién patentó en 1886 un automóvil de gasolina?",
+  "opciones": [
+   "Karl Benz",
+   "Christiaan Barnard",
+   "Tim Berners-Lee",
+   "Benjamin Franklin"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Karl Benz.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1008",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién inventó el motor de encendido por compresión?",
+  "opciones": [
+   "Johannes Gutenberg",
+   "Rudolf Diesel",
+   "Jonas Salk",
+   "Carlos J. Finlay"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Rudolf Diesel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1009",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién implantó la cadena de montaje móvil del automóvil?",
+  "opciones": [
+   "Heinrich Hertz",
+   "los hermanos Wright",
+   "Henry Ford",
+   "Alfred Nobel"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Henry Ford.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1010",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién hizo las primeras demostraciones de televisión mecánica?",
+  "opciones": [
+   "John Logie Baird",
+   "Carlos J. Finlay",
+   "Charles Goodyear",
+   "Arquímedes"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es John Logie Baird.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1011",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién inventó la pila eléctrica?",
+  "opciones": [
+   "Charles Babbage",
+   "Alessandro Volta",
+   "George Eastman",
+   "William Morton"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Alessandro Volta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1012",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién descubrió la inducción electromagnética?",
+  "opciones": [
+   "Michael Faraday",
+   "Alexander Graham Bell",
+   "Benjamin Franklin",
+   "Tim Berners-Lee"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Michael Faraday.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1013",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién inventó el pararrayos?",
+  "opciones": [
+   "Leo Baekeland",
+   "Albert Sabin",
+   "George de Mestral",
+   "Benjamin Franklin"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Benjamin Franklin.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1014",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién impulsó el telégrafo que usa puntos y rayas?",
+  "opciones": [
+   "Samuel Morse",
+   "William Harvey",
+   "Karl Benz",
+   "George Eastman"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Samuel Morse.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1015",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién inventó la dinamita?",
+  "opciones": [
+   "Hans Christian Ørsted",
+   "Leo Baekeland",
+   "Werner von Siemens",
+   "Alfred Nobel"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Alfred Nobel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1016",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién creó un sistema de lectura para ciegos?",
+  "opciones": [
+   "Nikola Tesla",
+   "Hans Christian Ørsted",
+   "Louis Braille",
+   "Louis Daguerre"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Louis Braille.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1017",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién presentó el daguerrotipo?",
+  "opciones": [
+   "Wilhelm Schickard",
+   "Dmitri Mendeléyev",
+   "Henri Becquerel",
+   "Louis Daguerre"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Louis Daguerre.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1018",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién desarrolló la imprenta de tipos móviles en Europa?",
+  "opciones": [
+   "Zacharias Janssen",
+   "Johannes Gutenberg",
+   "Frederick Banting",
+   "Karl Benz"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Johannes Gutenberg.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1019",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién desarrolló la vacuna contra la viruela?",
+  "opciones": [
+   "Werner von Siemens",
+   "los hermanos Lumière",
+   "Michael Faraday",
+   "Edward Jenner"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Edward Jenner.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1020",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién desarrolló la pasteurización?",
+  "opciones": [
+   "Louis Braille",
+   "Nikola Tesla",
+   "Louis Pasteur",
+   "Douglas Engelbart"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Louis Pasteur.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1021",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién señaló al mosquito como transmisor de la fiebre amarilla?",
+  "opciones": [
+   "Wilhelm Schickard",
+   "Josephine Cochrane",
+   "King C. Gillette",
+   "Carlos J. Finlay"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Carlos J. Finlay.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1022",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién descubrió el polonio y el radio junto a su esposo?",
+  "opciones": [
+   "Marie Curie",
+   "Alfred Nobel",
+   "Igor Sikorsky",
+   "Charles Goodyear"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Marie Curie.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1023",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién descubrió los rayos X?",
+  "opciones": [
+   "Louis Pasteur",
+   "Wilhelm Röntgen",
+   "Christiaan Huygens",
+   "Frank Whittle"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Wilhelm Röntgen.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1024",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién descubrió la radiactividad?",
+  "opciones": [
+   "Marie Curie",
+   "Willis Carrier",
+   "Nicolás Copérnico",
+   "Henri Becquerel"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Henri Becquerel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1025",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién identificó el bacilo de la tuberculosis?",
+  "opciones": [
+   "William Herschel",
+   "George de Mestral",
+   "Antoine Lavoisier",
+   "Robert Koch"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Robert Koch.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1026",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién introdujo la cirugía antiséptica?",
+  "opciones": [
+   "los hermanos Montgolfier",
+   "Ladislao Biro",
+   "Joseph Lister",
+   "Albert Sabin"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Joseph Lister.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1027",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién inventó el estetoscopio?",
+  "opciones": [
+   "Elias Howe",
+   "Samuel Morse",
+   "René Laënnec",
+   "Thomas Edison"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es René Laënnec.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1028",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién creó la primera vacuna inyectable contra la polio?",
+  "opciones": [
+   "Frederick Banting",
+   "Albert Einstein",
+   "Rudolf Diesel",
+   "Jonas Salk"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Jonas Salk.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1029",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién creó la vacuna oral contra la polio?",
+  "opciones": [
+   "J. J. Thomson",
+   "Albert Sabin",
+   "Edwin Hubble",
+   "Benjamin Franklin"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Albert Sabin.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1030",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién formuló las leyes de la herencia?",
+  "opciones": [
+   "Josephine Cochrane",
+   "Gregor Mendel",
+   "Dmitri Mendeléyev",
+   "Albert Einstein"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Gregor Mendel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1031",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién propuso la evolución por selección natural?",
+  "opciones": [
+   "Ada Lovelace",
+   "Edward Jenner",
+   "Charles Darwin",
+   "Louis Daguerre"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Charles Darwin.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1032",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién formuló la ley de la gravitación universal?",
+  "opciones": [
+   "Isaac Newton",
+   "Robert Koch",
+   "Ada Lovelace",
+   "Wallace Carothers"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Isaac Newton.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1033",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién descubrió las cuatro mayores lunas de Júpiter?",
+  "opciones": [
+   "George de Mestral",
+   "Galileo Galilei",
+   "Igor Sikorsky",
+   "Josephine Cochrane"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Galileo Galilei.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1034",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Quién propuso un modelo con el Sol en el centro?",
+  "opciones": [
+   "Ada Lovelace",
+   "Albert Einstein",
+   "Dmitri Mendeléyev",
+   "Nicolás Copérnico"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Nicolás Copérnico.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1035",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién formuló las leyes del movimiento planetario?",
+  "opciones": [
+   "Karl Landsteiner",
+   "Ernest Rutherford",
+   "Albert Einstein",
+   "Johannes Kepler"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Johannes Kepler.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1036",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién planteó la teoría de la relatividad?",
+  "opciones": [
+   "Jonas Salk",
+   "King C. Gillette",
+   "Daniel Fahrenheit",
+   "Albert Einstein"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Albert Einstein.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1037",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién publicó la tabla periódica en 1869?",
+  "opciones": [
+   "Charles Darwin",
+   "Dmitri Mendeléyev",
+   "Antonie van Leeuwenhoek",
+   "Wilhelm Röntgen"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Dmitri Mendeléyev.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1038",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién explicó la combustión mediante el oxígeno?",
+  "opciones": [
+   "Hans Christian Ørsted",
+   "Peter Durand",
+   "Francis Crick y James Watson",
+   "Antoine Lavoisier"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Antoine Lavoisier.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1039",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién propuso una teoría atómica moderna?",
+  "opciones": [
+   "George de Mestral",
+   "Louis Pasteur",
+   "John Dalton",
+   "Rudolf Diesel"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es John Dalton.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1040",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién descubrió el electrón?",
+  "opciones": [
+   "Percy Spencer",
+   "J. J. Thomson",
+   "Francis Crick y James Watson",
+   "Johannes Gutenberg"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es J. J. Thomson.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1041",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién descubrió el núcleo atómico?",
+  "opciones": [
+   "James Chadwick",
+   "Robert Goddard",
+   "King C. Gillette",
+   "Ernest Rutherford"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Ernest Rutherford.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1042",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién descubrió el neutrón?",
+  "opciones": [
+   "Robert Hooke",
+   "James Chadwick",
+   "Louis Braille",
+   "Louis Daguerre"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es James Chadwick.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1043",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién propuso un modelo del átomo con niveles de energía?",
+  "opciones": [
+   "Niels Bohr",
+   "Karl Landsteiner",
+   "Galileo Galilei",
+   "Albert Sabin"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Niels Bohr.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1044",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién usó por primera vez el término célula?",
+  "opciones": [
+   "Robert Hooke",
+   "los hermanos Montgolfier",
+   "George de Mestral",
+   "Karl Landsteiner"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Robert Hooke.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1045",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién observó por primera vez bacterias?",
+  "opciones": [
+   "Antonie van Leeuwenhoek",
+   "Stephanie Kwolek",
+   "Wilhelm Röntgen",
+   "Wilhelm Schickard"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Antonie van Leeuwenhoek.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1046",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién describió la circulación de la sangre?",
+  "opciones": [
+   "Albert Sabin",
+   "Stephanie Kwolek",
+   "William Harvey",
+   "Joseph Lister"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es William Harvey.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1047",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién creó una célebre proyección cartográfica?",
+  "opciones": [
+   "Gerardus Mercator",
+   "Tim Berners-Lee",
+   "James Chadwick",
+   "Alexander Graham Bell"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Gerardus Mercator.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1048",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién propuso la escala centígrada?",
+  "opciones": [
+   "Anders Celsius",
+   "J. J. Thomson",
+   "Frank Whittle",
+   "Albert Sabin"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Anders Celsius.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1049",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fabricó el termómetro de mercurio y su escala?",
+  "opciones": [
+   "William Herschel",
+   "Albert Sabin",
+   "Daniel Fahrenheit",
+   "Albert Einstein"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Daniel Fahrenheit.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1050",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién inventó el barómetro?",
+  "opciones": [
+   "Johannes Kepler",
+   "Elisha Otis",
+   "William Morton",
+   "Evangelista Torricelli"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Evangelista Torricelli.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1051",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién inventó el reloj de péndulo?",
+  "opciones": [
+   "Guillermo Marconi",
+   "Louis Braille",
+   "Christiaan Huygens",
+   "Niels Bohr"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Christiaan Huygens.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1052",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién construyó la calculadora mecánica llamada Pascalina?",
+  "opciones": [
+   "Johannes Gutenberg",
+   "Blaise Pascal",
+   "Alfred Nobel",
+   "Galileo Galilei"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Blaise Pascal.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1053",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién diseñó la máquina analítica?",
+  "opciones": [
+   "Wilhelm Schickard",
+   "John Walker",
+   "Charles Babbage",
+   "George Stephenson"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Charles Babbage.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1054",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién escribió un primer algoritmo para la máquina analítica?",
+  "opciones": [
+   "Ada Lovelace",
+   "John Logie Baird",
+   "Michael Faraday",
+   "William Morton"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Ada Lovelace.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1055",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién describió la máquina universal de computación?",
+  "opciones": [
+   "John Dalton",
+   "Ernest Rutherford",
+   "Alan Turing",
+   "Isaac Newton"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Alan Turing.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1056",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién creó la World Wide Web?",
+  "opciones": [
+   "Tim Berners-Lee",
+   "Percy Spencer",
+   "Karl Benz",
+   "Gerardus Mercator"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Tim Berners-Lee.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1057",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién inició el núcleo Linux?",
+  "opciones": [
+   "Alessandro Volta",
+   "Johannes Gutenberg",
+   "Linus Torvalds",
+   "Blaise Pascal"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Linus Torvalds.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1058",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién creó el lenguaje Python?",
+  "opciones": [
+   "William Morton",
+   "Guido van Rossum",
+   "los hermanos Montgolfier",
+   "Francis Crick y James Watson"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Guido van Rossum.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1059",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién inventó el ratón de computadora?",
+  "opciones": [
+   "Benjamin Franklin",
+   "Werner von Siemens",
+   "Douglas Engelbart",
+   "Niels Bohr"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Douglas Engelbart.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1060",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién hizo en 1973 la primera llamada con un móvil de mano?",
+  "opciones": [
+   "Martin Cooper",
+   "Thomas Edison",
+   "Josephine Cochrane",
+   "James Chadwick"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Martin Cooper.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1061",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién creó el primer circuito integrado en Texas Instruments?",
+  "opciones": [
+   "William Harvey",
+   "Jack Kilby",
+   "Zacharias Janssen",
+   "los hermanos Lumière"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Jack Kilby.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1062",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién patentó un neumático inflable práctico?",
+  "opciones": [
+   "John Boyd Dunlop",
+   "Igor Sikorsky",
+   "Johannes Kepler",
+   "Blaise Pascal"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es John Boyd Dunlop.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1063",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién descubrió la vulcanización del caucho?",
+  "opciones": [
+   "Werner von Siemens",
+   "John Walker",
+   "Robert Goddard",
+   "Charles Goodyear"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Charles Goodyear.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1064",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién patentó una máquina de coser de pespunte?",
+  "opciones": [
+   "Stephanie Kwolek",
+   "Ada Lovelace",
+   "George de Mestral",
+   "Elias Howe"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Elias Howe.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1065",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién popularizó la cuchilla de afeitar desechable?",
+  "opciones": [
+   "John Dalton",
+   "Albert Sabin",
+   "King C. Gillette",
+   "Robert Fulton"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es King C. Gillette.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1066",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién patentó un limpiaparabrisas?",
+  "opciones": [
+   "Mary Anderson",
+   "Leo Baekeland",
+   "Johannes Gutenberg",
+   "Karl Benz"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Mary Anderson.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1067",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Quién inventó un lavavajillas comercial?",
+  "opciones": [
+   "Wilhelm Röntgen",
+   "Charles Darwin",
+   "Jonas Salk",
+   "Josephine Cochrane"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Josephine Cochrane.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1068",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién inventó el aire acondicionado moderno?",
+  "opciones": [
+   "Albert Einstein",
+   "Ladislao Biro",
+   "Willis Carrier",
+   "Guillermo Marconi"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Willis Carrier.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1069",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dio origen al horno de microondas?",
+  "opciones": [
+   "George de Mestral",
+   "Johannes Kepler",
+   "Percy Spencer",
+   "Willis Carrier"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Percy Spencer.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1070",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién inventó el velcro?",
+  "opciones": [
+   "George de Mestral",
+   "Jack Kilby",
+   "Louis Daguerre",
+   "Blaise Pascal"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es George de Mestral.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1071",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién inventó el bolígrafo moderno?",
+  "opciones": [
+   "William Herschel",
+   "Anders Celsius",
+   "Ladislao Biro",
+   "Henry Ford"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Ladislao Biro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1072",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién creó la baquelita?",
+  "opciones": [
+   "Leo Baekeland",
+   "George de Mestral",
+   "Wallace Carothers",
+   "William Morton"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Leo Baekeland.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1073",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién lideró la creación del nailon?",
+  "opciones": [
+   "Robert Goddard",
+   "Wallace Carothers",
+   "J. J. Thomson",
+   "Guido van Rossum"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Wallace Carothers.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1074",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién creó la fibra Kevlar?",
+  "opciones": [
+   "Louis Pasteur",
+   "Stephanie Kwolek",
+   "John Logie Baird",
+   "Peter Durand"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Stephanie Kwolek.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1075",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién inventó los fósforos de fricción?",
+  "opciones": [
+   "Werner von Siemens",
+   "Jonas Salk",
+   "John Walker",
+   "John Boyd Dunlop"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es John Walker.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1076",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién patentó el envase de hojalata para alimentos?",
+  "opciones": [
+   "Gerardus Mercator",
+   "Peter Durand",
+   "Antoine Lavoisier",
+   "Carlos J. Finlay"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Peter Durand.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1077",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién patentó el cemento Portland?",
+  "opciones": [
+   "Zacharias Janssen",
+   "Daniel Fahrenheit",
+   "Linus Torvalds",
+   "Joseph Aspdin"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Joseph Aspdin.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1078",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién creó el freno de seguridad del ascensor?",
+  "opciones": [
+   "Louis Braille",
+   "Joseph Aspdin",
+   "Elisha Otis",
+   "Edward Jenner"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Elisha Otis.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1079",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién desarrolló helicópteros prácticos?",
+  "opciones": [
+   "Igor Sikorsky",
+   "Antoine Lavoisier",
+   "Nikola Tesla",
+   "Wilhelm Schickard"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Igor Sikorsky.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1080",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién patentó un motor turborreactor?",
+  "opciones": [
+   "Percy Spencer",
+   "Frank Whittle",
+   "Thomas Edison",
+   "los hermanos Lumière"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Frank Whittle.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1081",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién lanzó el primer cohete de combustible líquido?",
+  "opciones": [
+   "Robert Goddard",
+   "Daniel Fahrenheit",
+   "William Herschel",
+   "Leo Baekeland"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Robert Goddard.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1082",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién hizo viable comercialmente el barco de vapor?",
+  "opciones": [
+   "Douglas Engelbart",
+   "los hermanos Wright",
+   "Arquímedes",
+   "Robert Fulton"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Robert Fulton.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1083",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién elevaron los primeros globos de aire caliente?",
+  "opciones": [
+   "Joseph Aspdin",
+   "Werner von Siemens",
+   "los hermanos Montgolfier",
+   "Alan Turing"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es los hermanos Montgolfier.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1084",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién crearon el cinematógrafo?",
+  "opciones": [
+   "Anders Celsius",
+   "Charles Babbage",
+   "Blaise Pascal",
+   "los hermanos Lumière"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es los hermanos Lumière.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1085",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién popularizó la cámara Kodak de rollo?",
+  "opciones": [
+   "George Eastman",
+   "Karl Benz",
+   "Benjamin Franklin",
+   "Jack Kilby"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es George Eastman.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1086",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién desarrolló en Inglaterra una lámpara incandescente?",
+  "opciones": [
+   "Joseph Swan",
+   "los hermanos Montgolfier",
+   "Frederick Banting",
+   "Karl Landsteiner"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Joseph Swan.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1087",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién desarrolló el motor de inducción de corriente alterna?",
+  "opciones": [
+   "George Stephenson",
+   "Nikola Tesla",
+   "Alfred Nobel",
+   "Peter Durand"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Nikola Tesla.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1088",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién presentó una de las primeras locomotoras eléctricas?",
+  "opciones": [
+   "Willis Carrier",
+   "Mary Anderson",
+   "Werner von Siemens",
+   "Edwin Hubble"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Werner von Siemens.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1089",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién diseñó en 1623 una temprana calculadora mecánica?",
+  "opciones": [
+   "Ladislao Biro",
+   "Johannes Kepler",
+   "Wilhelm Schickard",
+   "John Napier"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Wilhelm Schickard.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1090",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién propusieron la doble hélice del ADN?",
+  "opciones": [
+   "Jack Kilby",
+   "Francis Crick y James Watson",
+   "Karl Landsteiner",
+   "Isaac Newton"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Francis Crick y James Watson.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1091",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién descubrió los grupos sanguíneos?",
+  "opciones": [
+   "Samuel Morse",
+   "Karl Landsteiner",
+   "Leo Baekeland",
+   "William Harvey"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Karl Landsteiner.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1092",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién codescubrió la insulina?",
+  "opciones": [
+   "Alfred Nobel",
+   "Arquímedes",
+   "Frederick Banting",
+   "George Stephenson"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Frederick Banting.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1093",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién realizó el primer trasplante de corazón humano?",
+  "opciones": [
+   "Alan Turing",
+   "Heinrich Hertz",
+   "Christiaan Barnard",
+   "Antonie van Leeuwenhoek"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Christiaan Barnard.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1094",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién demostró en público la anestesia con éter?",
+  "opciones": [
+   "William Morton",
+   "George Eastman",
+   "Robert Goddard",
+   "Alfred Wegener"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es William Morton.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1095",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién demostró la existencia de las ondas electromagnéticas?",
+  "opciones": [
+   "Igor Sikorsky",
+   "Tim Berners-Lee",
+   "Ada Lovelace",
+   "Heinrich Hertz"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Heinrich Hertz.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1096",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién descubrió que la corriente desvía una brújula?",
+  "opciones": [
+   "William Harvey",
+   "Antoine Lavoisier",
+   "Hans Christian Ørsted",
+   "Clyde Tombaugh"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Hans Christian Ørsted.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1097",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién descubrió el planeta Urano?",
+  "opciones": [
+   "Linus Torvalds",
+   "William Herschel",
+   "Francis Crick y James Watson",
+   "Charles Darwin"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es William Herschel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1098",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién descubrió Plutón?",
+  "opciones": [
+   "Clyde Tombaugh",
+   "Rudolf Diesel",
+   "Robert Hooke",
+   "Nikola Tesla"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Clyde Tombaugh.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1099",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién mostró que el universo se expande?",
+  "opciones": [
+   "Mary Anderson",
+   "Wilhelm Röntgen",
+   "George de Mestral",
+   "Edwin Hubble"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Edwin Hubble.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-1100",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién propuso la deriva de los continentes?",
+  "opciones": [
+   "Alfred Wegener",
+   "Robert Hooke",
+   "William Herschel",
+   "Karl Landsteiner"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Alfred Wegener.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2001",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió transmitir la voz a distancia en tiempo real?",
+  "opciones": [
+   "teléfono",
+   "anteojos",
+   "cajero automático",
+   "astrolabio"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es teléfono.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2002",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió grabar y reproducir sonido en cilindros?",
+  "opciones": [
+   "resonancia magnética",
+   "pasteurización",
+   "fonógrafo",
+   "vacuna"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es fonógrafo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2003",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió recibir emisiones sonoras por ondas?",
+  "opciones": [
+   "radio",
+   "cajero automático",
+   "pila de combustible",
+   "semáforo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es radio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2004",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió enviar mensajes en código por cable?",
+  "opciones": [
+   "rueda",
+   "teléfono",
+   "telégrafo",
+   "marcapasos"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es telégrafo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2005",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió transmitir imágenes en movimiento a hogares?",
+  "opciones": [
+   "aspiradora",
+   "microprocesador",
+   "televisión",
+   "impresora 3D"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es televisión.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2006",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió proyectar imágenes en movimiento ante un público?",
+  "opciones": [
+   "calculadora electrónica",
+   "braille",
+   "cinematógrafo",
+   "horno de microondas"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es cinematógrafo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2007",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió fijar imágenes sobre una placa de plata?",
+  "opciones": [
+   "marcapasos",
+   "lavavajillas",
+   "automóvil",
+   "daguerrotipo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es daguerrotipo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2008",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió reproducir libros con letras móviles?",
+  "opciones": [
+   "radiografía",
+   "imprenta",
+   "dirigible",
+   "pasteurización"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es imprenta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2009",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió escribir en caracteres impresos pulsando teclas?",
+  "opciones": [
+   "radio",
+   "satélite artificial",
+   "máquina de escribir",
+   "circuito integrado"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es máquina de escribir.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2010",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió sustituir pergaminos con fibras prensadas?",
+  "opciones": [
+   "helicóptero",
+   "telescopio",
+   "papel",
+   "impresora 3D"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es papel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2011",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió propulsar proyectiles con una mezcla explosiva?",
+  "opciones": [
+   "antibióticos",
+   "circuito integrado",
+   "pólvora",
+   "plástico"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es pólvora.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2012",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió volar rocas con nitroglicerina estabilizada?",
+  "opciones": [
+   "anteojos",
+   "pasteurización",
+   "dinamita",
+   "limpiaparabrisas"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es dinamita.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2013",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió hacer rodar cargas en lugar de arrastrarlas?",
+  "opciones": [
+   "refrigeración mecánica",
+   "láser",
+   "fibra óptica",
+   "rueda"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es rueda.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2014",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió mover fábricas con agua hervida?",
+  "opciones": [
+   "pila eléctrica",
+   "molino de viento",
+   "cremallera",
+   "máquina de vapor"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es máquina de vapor.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2015",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió tirar de vagones sobre rieles?",
+  "opciones": [
+   "locomotora",
+   "molino de viento",
+   "comida enlatada",
+   "dinamita"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es locomotora.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2016",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió viajar por carretera con motor propio?",
+  "opciones": [
+   "helicóptero",
+   "automóvil",
+   "pararrayos",
+   "submarino"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es automóvil.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2017",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió volar siendo más pesado que el aire?",
+  "opciones": [
+   "bolígrafo",
+   "telégrafo",
+   "avión",
+   "máquina de vapor"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es avión.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2018",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió despegar en vertical con rotores?",
+  "opciones": [
+   "helicóptero",
+   "submarino",
+   "horno de microondas",
+   "fibra óptica"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es helicóptero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2019",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió elevarse con aire caliente?",
+  "opciones": [
+   "vacuna",
+   "globo aerostático",
+   "tarjeta de crédito",
+   "arado"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es globo aerostático.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2020",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió navegar por el aire con gas y motores?",
+  "opciones": [
+   "dirigible",
+   "teléfono",
+   "dinamita",
+   "comida enlatada"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es dirigible.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2021",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió navegar bajo el agua?",
+  "opciones": [
+   "acero",
+   "pila eléctrica",
+   "hormigón armado",
+   "submarino"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es submarino.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2022",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió remontar ríos sin velas ni remos?",
+  "opciones": [
+   "barco de vapor",
+   "microscopio electrónico",
+   "daguerrotipo",
+   "tarjeta de crédito"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es barco de vapor.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2023",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió impulsarse en el vacío expulsando gases?",
+  "opciones": [
+   "anteojos",
+   "acero",
+   "cinturón de seguridad",
+   "cohete"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es cohete.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2024",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió orbitar el planeta para observar o comunicar?",
+  "opciones": [
+   "semáforo",
+   "anteojos",
+   "satélite artificial",
+   "automóvil"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es satélite artificial.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2025",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió descender suavemente desde las alturas?",
+  "opciones": [
+   "bolsa de aire",
+   "computadora personal",
+   "cohete",
+   "paracaídas"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es paracaídas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2026",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió subir pisos en una cabina?",
+  "opciones": [
+   "bicicleta",
+   "ascensor",
+   "daguerrotipo",
+   "impresora 3D"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es ascensor.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2027",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió subir de planta sobre peldaños móviles?",
+  "opciones": [
+   "cinturón de seguridad",
+   "código de barras",
+   "dinamita",
+   "escalera mecánica"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es escalera mecánica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2028",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió conducir las descargas del cielo a tierra?",
+  "opciones": [
+   "automóvil",
+   "semáforo",
+   "pararrayos",
+   "lavadora automática"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es pararrayos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2029",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió obtener corriente continua por química?",
+  "opciones": [
+   "bolsa de aire",
+   "plástico",
+   "velcro",
+   "pila eléctrica"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es pila eléctrica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2030",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió generar electricidad al girar?",
+  "opciones": [
+   "dinamo",
+   "locomotora",
+   "termómetro",
+   "horno de microondas"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es dinamo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2031",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió alumbrar con un filamento caliente?",
+  "opciones": [
+   "dirigible",
+   "bombilla incandescente",
+   "marcapasos",
+   "barómetro"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es bombilla incandescente.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2032",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió cambiar el voltaje de una corriente alterna?",
+  "opciones": [
+   "barco de vapor",
+   "vulcanización",
+   "transistor",
+   "transformador"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es transformador.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2033",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió convertir electricidad en movimiento?",
+  "opciones": [
+   "braille",
+   "hormigón armado",
+   "internet",
+   "motor eléctrico"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es motor eléctrico.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2034",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento o avance permitió amplificar señales sustituyendo a las válvulas?",
+  "opciones": [
+   "calculadora electrónica",
+   "vidrio",
+   "transistor",
+   "pararrayos"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es transistor.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2035",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué invento o avance permitió reunir muchos componentes en un chip?",
+  "opciones": [
+   "cremallera",
+   "máquina de vapor",
+   "circuito integrado",
+   "fonógrafo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es circuito integrado.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2036",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué invento o avance permitió concentrar una CPU en una pastilla?",
+  "opciones": [
+   "bicicleta",
+   "circuito integrado",
+   "imprenta",
+   "microprocesador"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es microprocesador.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2037",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué invento o avance permitió llevar el cálculo programable al hogar?",
+  "opciones": [
+   "teléfono móvil",
+   "computadora personal",
+   "panel fotovoltaico",
+   "rueda"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es computadora personal.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2038",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué invento o avance permitió interconectar redes de todo el mundo?",
+  "opciones": [
+   "plástico",
+   "internet",
+   "microprocesador",
+   "circuito integrado"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es internet.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2039",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué invento o avance permitió enviar cartas digitales al instante?",
+  "opciones": [
+   "antibióticos",
+   "globo aerostático",
+   "correo electrónico",
+   "avión"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es correo electrónico.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2040",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué invento o avance permitió llamar sin cable desde casi cualquier lugar?",
+  "opciones": [
+   "teléfono móvil",
+   "paracaídas",
+   "antibióticos",
+   "brújula"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es teléfono móvil.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2041",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué invento o avance permitió conocer la posición mediante satélites?",
+  "opciones": [
+   "hormigón armado",
+   "GPS",
+   "termómetro",
+   "plástico"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es GPS.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2042",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué invento o avance permitió detectar aviones con ondas reflejadas?",
+  "opciones": [
+   "antibióticos",
+   "circuito integrado",
+   "microprocesador",
+   "radar"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es radar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2043",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué invento o avance permitió localizar objetos bajo el agua con sonido?",
+  "opciones": [
+   "neumático",
+   "teléfono móvil",
+   "circuito integrado",
+   "sonar"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es sonar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2044",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué invento o avance permitió producir un haz de luz coherente?",
+  "opciones": [
+   "pararrayos",
+   "velcro",
+   "resonancia magnética",
+   "láser"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es láser.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2045",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué invento o avance permitió registrar imágenes tridimensionales?",
+  "opciones": [
+   "bombilla incandescente",
+   "holografía",
+   "láser",
+   "cohete"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es holografía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2046",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué invento o avance permitió ver virus usando haces de electrones?",
+  "opciones": [
+   "anteojos",
+   "reloj mecánico",
+   "limpiaparabrisas",
+   "microscopio electrónico"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es microscopio electrónico.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2047",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué invento o avance permitió ver huesos sin abrir el cuerpo?",
+  "opciones": [
+   "hormigón armado",
+   "dirigible",
+   "radiografía",
+   "imprenta"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es radiografía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2048",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué invento o avance permitió ver un feto mediante ultrasonido?",
+  "opciones": [
+   "cemento",
+   "ecografía",
+   "limpiaparabrisas",
+   "helicóptero"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es ecografía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2049",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué invento o avance permitió obtener imágenes internas con imanes potentes?",
+  "opciones": [
+   "GPS",
+   "sismógrafo",
+   "velcro",
+   "resonancia magnética"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es resonancia magnética.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2050",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué invento o avance permitió registrar la actividad del corazón?",
+  "opciones": [
+   "sonar",
+   "electrocardiógrafo",
+   "automóvil",
+   "avión"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es electrocardiógrafo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2051",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué invento o avance permitió regular el latido con impulsos?",
+  "opciones": [
+   "marcapasos",
+   "neumático",
+   "motor eléctrico",
+   "pila eléctrica"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es marcapasos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2052",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué invento o avance permitió operar sin que el paciente sienta dolor?",
+  "opciones": [
+   "anestesia",
+   "calculadora electrónica",
+   "hormigón armado",
+   "neumático"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es anestesia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2053",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué invento o avance permitió prevenir enfermedades entrenando las defensas?",
+  "opciones": [
+   "vacuna",
+   "astrolabio",
+   "cohete",
+   "bolsa de aire"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es vacuna.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2054",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué invento o avance permitió curar infecciones bacterianas?",
+  "opciones": [
+   "pila eléctrica",
+   "astrolabio",
+   "antibióticos",
+   "ascensor"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es antibióticos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2055",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué invento o avance permitió matar microbios de la leche con calor moderado?",
+  "opciones": [
+   "pasteurización",
+   "comida enlatada",
+   "radar",
+   "teléfono"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es pasteurización.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2056",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué invento o avance permitió conservar alimentos en envases sellados y esterilizados?",
+  "opciones": [
+   "comida enlatada",
+   "teléfono móvil",
+   "barómetro",
+   "pila eléctrica"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es comida enlatada.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2057",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué invento o avance permitió producir frío con un compresor?",
+  "opciones": [
+   "braille",
+   "pila eléctrica",
+   "refrigeración mecánica",
+   "microprocesador"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es refrigeración mecánica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2058",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué invento o avance permitió enfriar y secar el ambiente interior?",
+  "opciones": [
+   "circuito integrado",
+   "microscopio óptico",
+   "arado",
+   "aire acondicionado"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es aire acondicionado.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2059",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué invento o avance permitió lavar prendas sin frotar a mano?",
+  "opciones": [
+   "radio",
+   "automóvil",
+   "lavadora automática",
+   "sonar"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es lavadora automática.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2060",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué invento o avance permitió fregar platos con chorros de agua?",
+  "opciones": [
+   "helicóptero",
+   "lavavajillas",
+   "locomotora",
+   "motor eléctrico"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es lavavajillas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2061",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué invento o avance permitió recoger polvo por succión?",
+  "opciones": [
+   "bolsa de aire",
+   "sextante",
+   "aspiradora",
+   "cinematógrafo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es aspiradora.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2062",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué invento o avance permitió ablandar alimentos en menos tiempo?",
+  "opciones": [
+   "olla de presión",
+   "papel",
+   "dinamita",
+   "arado"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es olla de presión.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2063",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué invento o avance permitió calentar al agitar moléculas de agua?",
+  "opciones": [
+   "correo electrónico",
+   "GPS",
+   "horno de microondas",
+   "transformador"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es horno de microondas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2064",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué invento o avance permitió cerrar tela deslizando un cursor?",
+  "opciones": [
+   "cremallera",
+   "cemento",
+   "daguerrotipo",
+   "radiografía"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es cremallera.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2065",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué invento o avance permitió cerrar con ganchos y bucles?",
+  "opciones": [
+   "pólvora",
+   "helicóptero",
+   "velcro",
+   "anestesia"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es velcro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2066",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué invento o avance permitió fabricar medias con una fibra sintética?",
+  "opciones": [
+   "arado",
+   "nailon",
+   "calculadora electrónica",
+   "limpiaparabrisas"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es nailon.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2067",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "medio",
+  "pregunta": "¿Qué invento o avance permitió moldear objetos con polímeros?",
+  "opciones": [
+   "rueda",
+   "cinturón de seguridad",
+   "plástico",
+   "sonar"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es plástico.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2068",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento o avance permitió dar resistencia al caucho con azufre?",
+  "opciones": [
+   "vulcanización",
+   "fonógrafo",
+   "nailon",
+   "radar"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es vulcanización.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2069",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento o avance permitió endurecer mezclas de construcción con agua?",
+  "opciones": [
+   "microscopio electrónico",
+   "cemento",
+   "código de barras",
+   "arado"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es cemento.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2070",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento o avance permitió reforzar con barras de acero?",
+  "opciones": [
+   "hormigón armado",
+   "termómetro",
+   "circuito integrado",
+   "anestesia"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es hormigón armado.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2071",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento o avance permitió fundir arena en un material transparente?",
+  "opciones": [
+   "cinturón de seguridad",
+   "sextante",
+   "sismógrafo",
+   "vidrio"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es vidrio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2072",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento o avance permitió endurecer el hierro controlando el carbono?",
+  "opciones": [
+   "astrolabio",
+   "antibióticos",
+   "cemento",
+   "acero"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es acero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2073",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento o avance permitió orientarse en alta mar con una aguja imantada?",
+  "opciones": [
+   "correo electrónico",
+   "pila eléctrica",
+   "brújula",
+   "ábaco"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es brújula.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2074",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento o avance permitió medir la altura de los astros para navegar?",
+  "opciones": [
+   "astrolabio",
+   "vidrio",
+   "helicóptero",
+   "daguerrotipo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es astrolabio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2075",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento o avance permitió fijar la latitud midiendo ángulos con espejos?",
+  "opciones": [
+   "cohete",
+   "bombilla incandescente",
+   "pararrayos",
+   "sextante"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es sextante.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2076",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento o avance permitió medir el tiempo con engranajes?",
+  "opciones": [
+   "microprocesador",
+   "hormigón armado",
+   "reloj mecánico",
+   "radio"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es reloj mecánico.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2077",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento o avance permitió acercar la imagen de los planetas?",
+  "opciones": [
+   "cemento",
+   "circuito integrado",
+   "telescopio",
+   "vulcanización"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es telescopio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2078",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento o avance permitió revelar las células con lentes?",
+  "opciones": [
+   "microscopio óptico",
+   "aspiradora",
+   "avión",
+   "anestesia"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es microscopio óptico.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2079",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento o avance permitió cuantificar la fiebre?",
+  "opciones": [
+   "braille",
+   "ecografía",
+   "termómetro",
+   "máquina de escribir"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es termómetro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2080",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento o avance permitió anticipar cambios de tiempo por la presión?",
+  "opciones": [
+   "barómetro",
+   "hormigón armado",
+   "acero",
+   "arado"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es barómetro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2081",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento o avance permitió registrar los terremotos?",
+  "opciones": [
+   "barómetro",
+   "sismógrafo",
+   "teléfono móvil",
+   "aire acondicionado"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es sismógrafo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2082",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento o avance permitió calcular en la Antigüedad con cuentas?",
+  "opciones": [
+   "dirigible",
+   "ábaco",
+   "papel",
+   "sextante"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es ábaco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2083",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento o avance permitió operar al instante en el bolsillo?",
+  "opciones": [
+   "cinturón de seguridad",
+   "pararrayos",
+   "calculadora electrónica",
+   "olla de presión"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es calculadora electrónica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2084",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento o avance permitió agilizar el cobro en tiendas?",
+  "opciones": [
+   "radiografía",
+   "código de barras",
+   "internet",
+   "submarino"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es código de barras.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2085",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento o avance permitió pagar sin efectivo y abonar después?",
+  "opciones": [
+   "tarjeta de crédito",
+   "resonancia magnética",
+   "refrigeración mecánica",
+   "anestesia"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es tarjeta de crédito.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2086",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento o avance permitió retirar dinero a cualquier hora?",
+  "opciones": [
+   "telescopio",
+   "globo aerostático",
+   "cajero automático",
+   "circuito integrado"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es cajero automático.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2087",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento o avance permitió regular el tráfico con luces?",
+  "opciones": [
+   "semáforo",
+   "cajero automático",
+   "bolsa de aire",
+   "ábaco"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es semáforo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2088",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento o avance permitió sujetar al pasajero en un choque?",
+  "opciones": [
+   "cemento",
+   "cinturón de seguridad",
+   "fonógrafo",
+   "calculadora electrónica"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es cinturón de seguridad.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2089",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento o avance permitió inflarse para amortiguar un impacto?",
+  "opciones": [
+   "bolsa de aire",
+   "resonancia magnética",
+   "braille",
+   "acero"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es bolsa de aire.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2090",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento o avance permitió despejar la lluvia del cristal del auto?",
+  "opciones": [
+   "lavadora automática",
+   "telégrafo",
+   "fibra óptica",
+   "limpiaparabrisas"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es limpiaparabrisas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2091",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento o avance permitió rodar sobre una cámara de aire?",
+  "opciones": [
+   "telescopio",
+   "semáforo",
+   "neumático",
+   "pasteurización"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es neumático.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2092",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento o avance permitió moverse a pedales sobre dos ruedas?",
+  "opciones": [
+   "ecografía",
+   "vacuna",
+   "anestesia",
+   "bicicleta"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es bicicleta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2093",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento o avance permitió moler grano aprovechando el aire?",
+  "opciones": [
+   "molino de viento",
+   "daguerrotipo",
+   "rueda",
+   "aspiradora"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es molino de viento.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2094",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento o avance permitió preparar la tierra para sembrar?",
+  "opciones": [
+   "arado",
+   "calculadora electrónica",
+   "neumático",
+   "limpiaparabrisas"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es arado.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2095",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento o avance permitió escribir con tinta de secado rápido?",
+  "opciones": [
+   "cinematógrafo",
+   "bolígrafo",
+   "locomotora",
+   "reloj mecánico"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es bolígrafo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2096",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento o avance permitió corregir la vista con dos lentes?",
+  "opciones": [
+   "vulcanización",
+   "nailon",
+   "anteojos",
+   "panel fotovoltaico"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es anteojos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2097",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento o avance permitió leer con las yemas de los dedos?",
+  "opciones": [
+   "vidrio",
+   "circuito integrado",
+   "braille",
+   "impresora 3D"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es braille.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2098",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento o avance permitió generar electricidad a partir de hidrógeno?",
+  "opciones": [
+   "aspiradora",
+   "pila de combustible",
+   "limpiaparabrisas",
+   "transformador"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es pila de combustible.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2099",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento o avance permitió producir corriente a partir de la luz?",
+  "opciones": [
+   "máquina de vapor",
+   "panel fotovoltaico",
+   "acero",
+   "microscopio electrónico"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es panel fotovoltaico.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-2100",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué invento o avance permitió generar calor mediante fisión controlada?",
+  "opciones": [
+   "locomotora",
+   "fibra óptica",
+   "reactor nuclear",
+   "cinematógrafo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es reactor nuclear.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-3001",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento permite ver programas en casa en una pantalla?",
+  "opciones": [
+   "La bicicleta",
+   "La bombilla",
+   "El televisor",
+   "La plancha"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es El televisor.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-3002",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento redondo facilitó el transporte?",
+  "opciones": [
+   "La rueda",
+   "El avión",
+   "El tren",
+   "La plancha"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es La rueda.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-3003",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué aparato conserva los alimentos fríos en casa?",
+  "opciones": [
+   "El ventilador",
+   "El televisor",
+   "El refrigerador",
+   "El barco"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es El refrigerador.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-3004",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento permite volar de un país a otro?",
+  "opciones": [
+   "La bombilla",
+   "La bicicleta",
+   "El avión",
+   "El refrigerador"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es El avión.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-3005",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué vehículo de dos ruedas avanza pedaleando?",
+  "opciones": [
+   "La bombilla",
+   "El avión",
+   "La rueda",
+   "La bicicleta"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es La bicicleta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-3006",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué invento da luz al accionar un interruptor?",
+  "opciones": [
+   "La bombilla",
+   "La rueda",
+   "El televisor",
+   "El ventilador"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es La bombilla.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-3007",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué aparato mueve el aire con aspas?",
+  "opciones": [
+   "El avión",
+   "El ventilador",
+   "La bombilla",
+   "El televisor"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es El ventilador.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-3008",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué vehículo circula sobre rieles?",
+  "opciones": [
+   "El ventilador",
+   "El tren",
+   "La plancha",
+   "El avión"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es El tren.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-3009",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué aparato quita las arrugas a la ropa?",
+  "opciones": [
+   "El refrigerador",
+   "La bombilla",
+   "La plancha",
+   "El televisor"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es La plancha.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "INV-3010",
+  "categoria": "Inventos y descubrimientos",
+  "dificultad": "facil",
+  "pregunta": "¿Qué medio de transporte flota y navega?",
+  "opciones": [
+   "El ventilador",
+   "La rueda",
+   "El barco",
+   "El televisor"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es El barco.",
+  "imagen": null,
+  "fuente": ""
+ }
+]

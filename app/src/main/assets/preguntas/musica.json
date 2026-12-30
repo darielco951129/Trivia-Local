@@ -1,0 +1,3426 @@
+[
+ {
+  "id": "MUS-0001",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Cuántas notas naturales distintas hay en la escala diatónica occidental?",
+  "opciones": [
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "Las notas naturales son do, re, mi, fa, sol, la y si.",
+  "imagen": null,
+  "fuente": "Teoría musical"
+ },
+ {
+  "id": "MUS-0002",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué instrumento tiene teclas blancas y negras y suele tener 88 teclas?",
+  "opciones": [
+   "Violín",
+   "Piano",
+   "Flauta",
+   "Arpa"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "El piano moderno estándar suele tener 88 teclas.",
+  "imagen": null,
+  "fuente": "Metropolitan Museum of Art"
+ },
+ {
+  "id": "MUS-0003",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Cómo se llama el conjunto de cinco líneas donde se escriben las notas musicales?",
+  "opciones": [
+   "Pentagrama",
+   "Compás",
+   "Clave",
+   "Escala"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "El pentagrama está formado por cinco líneas y cuatro espacios.",
+  "imagen": null,
+  "fuente": "Teoría musical"
+ },
+ {
+  "id": "MUS-5001",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Cuántas cuerdas tiene una guitarra clásica?",
+  "opciones": [
+   "6",
+   "4",
+   "5",
+   "7"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "Respuesta: 6.",
+  "imagen": null,
+  "fuente": null
+ },
+ {
+  "id": "MUS-5002",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Quién compuso la Novena Sinfonía «Coral»?",
+  "opciones": [
+   "Mozart",
+   "Beethoven",
+   "Bach",
+   "Haydn"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "Respuesta: Beethoven.",
+  "imagen": null,
+  "fuente": null
+ },
+ {
+  "id": "MUS-1001",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Para Elisa?",
+  "opciones": [
+   "Ludwig van Beethoven",
+   "Modest Músorgski",
+   "Adele",
+   "Manuel de Falla"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Ludwig van Beethoven.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1002",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: La flauta mágica?",
+  "opciones": [
+   "Michael Jackson",
+   "Silvio Rodríguez",
+   "Wolfgang Amadeus Mozart",
+   "Bob Marley"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Wolfgang Amadeus Mozart.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1003",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Las cuatro estaciones?",
+  "opciones": [
+   "Carl Orff",
+   "Antonio Vivaldi",
+   "Elvis Presley",
+   "Luis Fonsi"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Antonio Vivaldi.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1004",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: El lago de los cisnes?",
+  "opciones": [
+   "Johann Sebastian Bach",
+   "John Lennon",
+   "The Beatles",
+   "Piotr Chaikovski"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Piotr Chaikovski.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1005",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: La traviata?",
+  "opciones": [
+   "Giuseppe Verdi",
+   "Frédéric Chopin",
+   "Edvard Grieg",
+   "Claude Debussy"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Giuseppe Verdi.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1006",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: La bohème?",
+  "opciones": [
+   "Carlos Puebla",
+   "Giacomo Puccini",
+   "Manuel de Falla",
+   "Claude Debussy"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Giacomo Puccini.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1007",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Carmen?",
+  "opciones": [
+   "Juan Luis Guerra",
+   "Luis Fonsi",
+   "Georges Bizet",
+   "Bob Marley"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Georges Bizet.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1008",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: El Danubio azul?",
+  "opciones": [
+   "Consuelo Velázquez",
+   "George Gershwin",
+   "Johann Strauss (hijo)",
+   "The Rolling Stones"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Johann Strauss (hijo).",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1009",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: el Bolero para orquesta?",
+  "opciones": [
+   "Pablo Milanés",
+   "Queen",
+   "Madonna",
+   "Maurice Ravel"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Maurice Ravel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1010",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: los Conciertos de Brandeburgo?",
+  "opciones": [
+   "Elvis Presley",
+   "Johann Sebastian Bach",
+   "Pink Floyd",
+   "Gioachino Rossini"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Johann Sebastian Bach.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1011",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: el oratorio «El Mesías»?",
+  "opciones": [
+   "Franz Liszt",
+   "Led Zeppelin",
+   "Antonín Dvořák",
+   "Georg Friedrich Händel"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Georg Friedrich Händel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1012",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Tristán e Isolda?",
+  "opciones": [
+   "Carlos Puebla",
+   "Johann Sebastian Bach",
+   "Richard Wagner",
+   "Piotr Chaikovski"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Richard Wagner.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1013",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: El barbero de Sevilla?",
+  "opciones": [
+   "Compay Segundo",
+   "Gioachino Rossini",
+   "George Gershwin",
+   "Maurice Ravel"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Gioachino Rossini.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1014",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Hey Jude?",
+  "opciones": [
+   "Eagles",
+   "Bedřich Smetana",
+   "Pablo Milanés",
+   "The Beatles"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es The Beatles.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1015",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Bohemian Rhapsody?",
+  "opciones": [
+   "Pink Floyd",
+   "Queen",
+   "Johann Strauss (hijo)",
+   "Maurice Ravel"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Queen.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1016",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: el álbum «Thriller»?",
+  "opciones": [
+   "Michael Jackson",
+   "George Gershwin",
+   "John Lennon",
+   "Queen"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Michael Jackson.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1017",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Jailhouse Rock?",
+  "opciones": [
+   "Elvis Presley",
+   "Edvard Grieg",
+   "Carlos Puebla",
+   "Manuel de Falla"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Elvis Presley.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1018",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Imagine?",
+  "opciones": [
+   "John Lennon",
+   "Franz Schubert",
+   "Richard Wagner",
+   "Ígor Stravinski"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es John Lennon.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1019",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: No Woman, No Cry?",
+  "opciones": [
+   "Queen",
+   "Franz Schubert",
+   "Bob Marley",
+   "Gioachino Rossini"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Bob Marley.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1020",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Dancing Queen?",
+  "opciones": [
+   "ABBA",
+   "Ernesto Lecuona",
+   "Eagles",
+   "Ludwig van Beethoven"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es ABBA.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1021",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: (I Can't Get No) Satisfaction?",
+  "opciones": [
+   "Joaquín Rodrigo",
+   "The Rolling Stones",
+   "ABBA",
+   "Bedřich Smetana"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es The Rolling Stones.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1022",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Hotel California?",
+  "opciones": [
+   "Giacomo Puccini",
+   "Franz Liszt",
+   "Eagles",
+   "Queen"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Eagles.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1023",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: el álbum «The Dark Side of the Moon»?",
+  "opciones": [
+   "Ígor Stravinski",
+   "Edvard Grieg",
+   "Pink Floyd",
+   "The Police"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Pink Floyd.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1024",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Smells Like Teen Spirit?",
+  "opciones": [
+   "John Lennon",
+   "Claude Debussy",
+   "Gustav Holst",
+   "Nirvana"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Nirvana.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1025",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Like a Virgin?",
+  "opciones": [
+   "Wolfgang Amadeus Mozart",
+   "Johann Strauss (hijo)",
+   "Madonna",
+   "Eagles"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Madonna.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1026",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: el álbum «The Joshua Tree»?",
+  "opciones": [
+   "Maurice Ravel",
+   "U2",
+   "Johann Strauss (hijo)",
+   "Elvis Presley"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es U2.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1027",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Waka Waka?",
+  "opciones": [
+   "Ígor Stravinski",
+   "Franz Schubert",
+   "Shakira",
+   "Antonio Vivaldi"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Shakira.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1028",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Despacito?",
+  "opciones": [
+   "Luis Fonsi",
+   "Giuseppe Verdi",
+   "Giacomo Puccini",
+   "Gustav Holst"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Luis Fonsi.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1029",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Siboney?",
+  "opciones": [
+   "ABBA",
+   "The Rolling Stones",
+   "Ernesto Lecuona",
+   "Michael Jackson"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Ernesto Lecuona.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1030",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: El manisero?",
+  "opciones": [
+   "Moisés Simons",
+   "Compay Segundo",
+   "Piotr Chaikovski",
+   "Nirvana"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Moisés Simons.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1031",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Son de la loma?",
+  "opciones": [
+   "Giacomo Puccini",
+   "Maurice Ravel",
+   "Coldplay",
+   "Miguel Matamoros"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Miguel Matamoros.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1032",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Bésame mucho?",
+  "opciones": [
+   "Nirvana",
+   "Consuelo Velázquez",
+   "Coldplay",
+   "Gustav Holst"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Consuelo Velázquez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1033",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Yolanda?",
+  "opciones": [
+   "Georges Bizet",
+   "Ígor Stravinski",
+   "Pablo Milanés",
+   "Eagles"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Pablo Milanés.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1034",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Ojalá?",
+  "opciones": [
+   "Ludwig van Beethoven",
+   "Pablo Milanés",
+   "Silvio Rodríguez",
+   "Led Zeppelin"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Silvio Rodríguez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1035",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Chan Chan?",
+  "opciones": [
+   "Juan Luis Guerra",
+   "Compay Segundo",
+   "Johann Strauss (hijo)",
+   "Pink Floyd"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Compay Segundo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1036",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Hasta siempre, comandante?",
+  "opciones": [
+   "Claude Debussy",
+   "Coldplay",
+   "Carlos Puebla",
+   "The Police"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Carlos Puebla.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1037",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: la «Polonesa heroica»?",
+  "opciones": [
+   "U2",
+   "Giacomo Puccini",
+   "Ígor Stravinski",
+   "Frédéric Chopin"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Frédéric Chopin.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1038",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: la «Sinfonía inacabada»?",
+  "opciones": [
+   "Frédéric Chopin",
+   "Shakira",
+   "Compay Segundo",
+   "Franz Schubert"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Franz Schubert.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1039",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: la «Sinfonía del Nuevo Mundo»?",
+  "opciones": [
+   "ABBA",
+   "Adele",
+   "Antonín Dvořák",
+   "Queen"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Antonín Dvořák.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1040",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: el «Claro de luna» de la «Suite bergamasque»?",
+  "opciones": [
+   "Claude Debussy",
+   "Carlos Puebla",
+   "Maurice Ravel",
+   "Piotr Chaikovski"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Claude Debussy.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1041",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: el poema sinfónico «El Moldava»?",
+  "opciones": [
+   "Richard Wagner",
+   "Michael Jackson",
+   "The Beatles",
+   "Bedřich Smetana"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Bedřich Smetana.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1042",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: la música de «Peer Gynt»?",
+  "opciones": [
+   "John Lennon",
+   "Compay Segundo",
+   "Edvard Grieg",
+   "Wolfgang Amadeus Mozart"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Edvard Grieg.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1043",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: El carnaval de los animales?",
+  "opciones": [
+   "Compay Segundo",
+   "John Lennon",
+   "Camille Saint-Saëns",
+   "Juan Luis Guerra"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Camille Saint-Saëns.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1044",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Pedro y el lobo?",
+  "opciones": [
+   "Serguéi Prokófiev",
+   "Miguel Matamoros",
+   "Maurice Ravel",
+   "U2"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Serguéi Prokófiev.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1045",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: La consagración de la primavera?",
+  "opciones": [
+   "Franz Liszt",
+   "Nirvana",
+   "Ígor Stravinski",
+   "Giuseppe Verdi"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Ígor Stravinski.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1046",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Rhapsody in Blue?",
+  "opciones": [
+   "George Gershwin",
+   "Compay Segundo",
+   "Carlos Puebla",
+   "Bee Gees"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es George Gershwin.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1047",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Carmina Burana?",
+  "opciones": [
+   "Claude Debussy",
+   "Carl Orff",
+   "ABBA",
+   "Ernesto Lecuona"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Carl Orff.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1048",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Los planetas?",
+  "opciones": [
+   "Johann Sebastian Bach",
+   "Gustav Holst",
+   "Giuseppe Verdi",
+   "Ed Sheeran"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Gustav Holst.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1049",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: las «Rapsodias húngaras»?",
+  "opciones": [
+   "Serguéi Prokófiev",
+   "Franz Liszt",
+   "Led Zeppelin",
+   "Joaquín Rodrigo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Franz Liszt.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1050",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Cuadros de una exposición?",
+  "opciones": [
+   "Miguel Matamoros",
+   "Manuel de Falla",
+   "Modest Músorgski",
+   "Felix Mendelssohn"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Modest Músorgski.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1051",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: El vuelo del moscardón?",
+  "opciones": [
+   "Nirvana",
+   "Nikolái Rimski-Kórsakov",
+   "Led Zeppelin",
+   "Bob Marley"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Nikolái Rimski-Kórsakov.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1052",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: el famoso «Canon en re»?",
+  "opciones": [
+   "Johann Sebastian Bach",
+   "Bee Gees",
+   "Nikolái Rimski-Kórsakov",
+   "Johann Pachelbel"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Johann Pachelbel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1053",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: la música de «El sueño de una noche de verano»?",
+  "opciones": [
+   "Felix Mendelssohn",
+   "Manuel de Falla",
+   "Ernesto Lecuona",
+   "U2"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Felix Mendelssohn.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1054",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: el «Concierto de Aranjuez»?",
+  "opciones": [
+   "Antonín Dvořák",
+   "Johann Sebastian Bach",
+   "Joaquín Rodrigo",
+   "John Lennon"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Joaquín Rodrigo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1055",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: El amor brujo?",
+  "opciones": [
+   "Manuel de Falla",
+   "Camille Saint-Saëns",
+   "Serguéi Prokófiev",
+   "Johann Pachelbel"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Manuel de Falla.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1056",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Stayin' Alive?",
+  "opciones": [
+   "Compay Segundo",
+   "Bee Gees",
+   "Juan Luis Guerra",
+   "Ludwig van Beethoven"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Bee Gees.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1057",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Every Breath You Take?",
+  "opciones": [
+   "The Police",
+   "Madonna",
+   "Gustav Holst",
+   "Carlos Puebla"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es The Police.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1058",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Stairway to Heaven?",
+  "opciones": [
+   "Moisés Simons",
+   "Wolfgang Amadeus Mozart",
+   "Modest Músorgski",
+   "Led Zeppelin"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Led Zeppelin.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1059",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Someone Like You?",
+  "opciones": [
+   "Antonín Dvořák",
+   "Serguéi Prokófiev",
+   "Adele",
+   "Luis Fonsi"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Adele.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1060",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Shape of You?",
+  "opciones": [
+   "Coldplay",
+   "Nirvana",
+   "Shakira",
+   "Ed Sheeran"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Ed Sheeran.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1061",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Viva la Vida?",
+  "opciones": [
+   "Coldplay",
+   "Antonín Dvořák",
+   "Moisés Simons",
+   "Piotr Chaikovski"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Coldplay.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1062",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Ojalá que llueva café?",
+  "opciones": [
+   "Juan Luis Guerra",
+   "Miguel Matamoros",
+   "Modest Músorgski",
+   "Antonio Vivaldi"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Juan Luis Guerra.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1063",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: la sonata «Claro de luna»?",
+  "opciones": [
+   "Ludwig van Beethoven",
+   "Felix Mendelssohn",
+   "Piotr Chaikovski",
+   "Manuel de Falla"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Ludwig van Beethoven.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1064",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Las bodas de Fígaro?",
+  "opciones": [
+   "Antonín Dvořák",
+   "Johann Sebastian Bach",
+   "Wolfgang Amadeus Mozart",
+   "Compay Segundo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Wolfgang Amadeus Mozart.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1065",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: El cascanueces?",
+  "opciones": [
+   "Frédéric Chopin",
+   "Bob Marley",
+   "Piotr Chaikovski",
+   "Johann Pachelbel"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Piotr Chaikovski.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1066",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Aida?",
+  "opciones": [
+   "Felix Mendelssohn",
+   "Giuseppe Verdi",
+   "Consuelo Velázquez",
+   "Joaquín Rodrigo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Giuseppe Verdi.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1067",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Tosca?",
+  "opciones": [
+   "Coldplay",
+   "Giacomo Puccini",
+   "Felix Mendelssohn",
+   "Bedřich Smetana"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Giacomo Puccini.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1068",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: El clave bien temperado?",
+  "opciones": [
+   "Georges Bizet",
+   "Frédéric Chopin",
+   "Johann Sebastian Bach",
+   "Juan Luis Guerra"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Johann Sebastian Bach.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1069",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: El anillo del nibelungo?",
+  "opciones": [
+   "Richard Wagner",
+   "The Police",
+   "Georg Friedrich Händel",
+   "Johann Strauss (hijo)"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Richard Wagner.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1070",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Guillermo Tell?",
+  "opciones": [
+   "Ed Sheeran",
+   "Carl Orff",
+   "Eagles",
+   "Gioachino Rossini"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Gioachino Rossini.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1071",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Let It Be?",
+  "opciones": [
+   "Led Zeppelin",
+   "Gustav Holst",
+   "The Beatles",
+   "Nirvana"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es The Beatles.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1072",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: We Will Rock You?",
+  "opciones": [
+   "Queen",
+   "Serguéi Prokófiev",
+   "Edvard Grieg",
+   "Adele"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Queen.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1073",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Billie Jean?",
+  "opciones": [
+   "Bedřich Smetana",
+   "Ernesto Lecuona",
+   "Luis Fonsi",
+   "Michael Jackson"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Michael Jackson.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1074",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: One Love?",
+  "opciones": [
+   "Nirvana",
+   "ABBA",
+   "Bob Marley",
+   "Modest Músorgski"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Bob Marley.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1075",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Mamma Mia?",
+  "opciones": [
+   "Moisés Simons",
+   "ABBA",
+   "Felix Mendelssohn",
+   "George Gershwin"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es ABBA.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1076",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Paint It Black?",
+  "opciones": [
+   "Edvard Grieg",
+   "The Rolling Stones",
+   "Bedřich Smetana",
+   "Compay Segundo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es The Rolling Stones.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1077",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: el álbum «The Wall»?",
+  "opciones": [
+   "Pink Floyd",
+   "Piotr Chaikovski",
+   "Eagles",
+   "Ígor Stravinski"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Pink Floyd.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1078",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Vogue?",
+  "opciones": [
+   "Adele",
+   "Silvio Rodríguez",
+   "Richard Wagner",
+   "Madonna"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Madonna.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1079",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Hips Don't Lie?",
+  "opciones": [
+   "Shakira",
+   "Adele",
+   "Eagles",
+   "Modest Músorgski"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Shakira.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1080",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Malagueña?",
+  "opciones": [
+   "Antonín Dvořák",
+   "Ernesto Lecuona",
+   "Wolfgang Amadeus Mozart",
+   "Consuelo Velázquez"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Ernesto Lecuona.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1081",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Lágrimas negras?",
+  "opciones": [
+   "Madonna",
+   "Miguel Matamoros",
+   "Edvard Grieg",
+   "Manuel de Falla"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Miguel Matamoros.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1082",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Unicornio?",
+  "opciones": [
+   "Silvio Rodríguez",
+   "U2",
+   "Carl Orff",
+   "Queen"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Silvio Rodríguez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1083",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: el «Vals del minuto»?",
+  "opciones": [
+   "Michael Jackson",
+   "Frédéric Chopin",
+   "Eagles",
+   "Serguéi Prokófiev"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Frédéric Chopin.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1084",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: El pájaro de fuego?",
+  "opciones": [
+   "Johann Pachelbel",
+   "Serguéi Prokófiev",
+   "Moisés Simons",
+   "Ígor Stravinski"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Ígor Stravinski.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1085",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: la suite «Sherezade»?",
+  "opciones": [
+   "Nirvana",
+   "Nikolái Rimski-Kórsakov",
+   "Consuelo Velázquez",
+   "Edvard Grieg"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Nikolái Rimski-Kórsakov.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1086",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Rolling in the Deep?",
+  "opciones": [
+   "Adele",
+   "Luis Fonsi",
+   "Ernesto Lecuona",
+   "U2"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Adele.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1087",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Burbujas de amor?",
+  "opciones": [
+   "Frédéric Chopin",
+   "Consuelo Velázquez",
+   "Juan Luis Guerra",
+   "Ed Sheeran"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Juan Luis Guerra.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1088",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: la ópera «Fidelio»?",
+  "opciones": [
+   "Ludwig van Beethoven",
+   "Manuel de Falla",
+   "Johann Sebastian Bach",
+   "Georg Friedrich Händel"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Ludwig van Beethoven.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1089",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Don Giovanni?",
+  "opciones": [
+   "Wolfgang Amadeus Mozart",
+   "U2",
+   "Luis Fonsi",
+   "Johann Strauss (hijo)"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Wolfgang Amadeus Mozart.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1090",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: La bella durmiente?",
+  "opciones": [
+   "Camille Saint-Saëns",
+   "Piotr Chaikovski",
+   "Giacomo Puccini",
+   "Juan Luis Guerra"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Piotr Chaikovski.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1091",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Rigoletto?",
+  "opciones": [
+   "Miguel Matamoros",
+   "Nikolái Rimski-Kórsakov",
+   "Giuseppe Verdi",
+   "U2"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Giuseppe Verdi.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1092",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Madama Butterfly?",
+  "opciones": [
+   "Giacomo Puccini",
+   "Ed Sheeran",
+   "Georg Friedrich Händel",
+   "Compay Segundo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Giacomo Puccini.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1093",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Yellow Submarine?",
+  "opciones": [
+   "Juan Luis Guerra",
+   "John Lennon",
+   "Wolfgang Amadeus Mozart",
+   "The Beatles"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es The Beatles.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1094",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Don't Stop Me Now?",
+  "opciones": [
+   "Shakira",
+   "Queen",
+   "Felix Mendelssohn",
+   "Edvard Grieg"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Queen.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1095",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Chiquitita?",
+  "opciones": [
+   "ABBA",
+   "Carlos Puebla",
+   "George Gershwin",
+   "Shakira"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es ABBA.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1096",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: la sinfonía «Pastoral»?",
+  "opciones": [
+   "Carlos Puebla",
+   "Felix Mendelssohn",
+   "Elvis Presley",
+   "Ludwig van Beethoven"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Ludwig van Beethoven.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1097",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Pequeña serenata nocturna?",
+  "opciones": [
+   "Ed Sheeran",
+   "Wolfgang Amadeus Mozart",
+   "Richard Wagner",
+   "Serguéi Prokófiev"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Wolfgang Amadeus Mozart.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1098",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Nabucco?",
+  "opciones": [
+   "Giuseppe Verdi",
+   "Pink Floyd",
+   "Serguéi Prokófiev",
+   "Elvis Presley"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Giuseppe Verdi.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1099",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: Turandot?",
+  "opciones": [
+   "Nikolái Rimski-Kórsakov",
+   "Giacomo Puccini",
+   "Carlos Puebla",
+   "Coldplay"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Giacomo Puccini.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-1100",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué compositor, intérprete o grupo es autor de: el álbum «Abbey Road»?",
+  "opciones": [
+   "The Beatles",
+   "Richard Wagner",
+   "U2",
+   "Antonín Dvořák"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es The Beatles.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2002",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: signo que sitúa la nota sol en la segunda línea?",
+  "opciones": [
+   "arpegio",
+   "trombón",
+   "clave de sol",
+   "armonía"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es clave de sol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2003",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: división del tiempo musical en partes iguales?",
+  "opciones": [
+   "diminuendo",
+   "acorde",
+   "afinación",
+   "compás"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es compás.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2004",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: velocidad de una pieza?",
+  "opciones": [
+   "tenor",
+   "tempo",
+   "bachata",
+   "staccato"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es tempo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2005",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: indicación de tempo lento?",
+  "opciones": [
+   "adagio",
+   "andante",
+   "crescendo",
+   "violín"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es adagio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2006",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: indicación de tempo rápido y animado?",
+  "opciones": [
+   "allegro",
+   "claves",
+   "ritmo",
+   "saxofón"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es allegro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2007",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: tempo a paso de caminar?",
+  "opciones": [
+   "bachata",
+   "trompeta",
+   "samba",
+   "andante"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es andante.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2008",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: indicación de tempo muy rápido?",
+  "opciones": [
+   "presto",
+   "barítono",
+   "acordeón",
+   "cuarteto"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es presto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2009",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: aumento gradual del volumen?",
+  "opciones": [
+   "crescendo",
+   "violonchelo",
+   "oboe",
+   "negra"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es crescendo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2010",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: disminución gradual del volumen?",
+  "opciones": [
+   "timbre",
+   "libreto",
+   "afinación",
+   "diminuendo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es diminuendo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2011",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: indicación de tocar fuerte?",
+  "opciones": [
+   "mambo",
+   "forte",
+   "sonata",
+   "claves"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es forte.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2012",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: indicación de tocar suave?",
+  "opciones": [
+   "afinación",
+   "partitura",
+   "quinteto",
+   "piano (matiz)"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es piano (matiz).",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2013",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: tocar las notas ligadas sin cortes?",
+  "opciones": [
+   "flamenco",
+   "legato",
+   "blues",
+   "obertura"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es legato.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2014",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: tocar las notas cortas y separadas?",
+  "opciones": [
+   "mambo",
+   "trombón",
+   "staccato",
+   "dúo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es staccato.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2015",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: varias notas que suenan a la vez?",
+  "opciones": [
+   "bachata",
+   "acorde",
+   "vals",
+   "arpegio"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es acorde.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2016",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: notas de un acorde tocadas una tras otra?",
+  "opciones": [
+   "arpegio",
+   "forte",
+   "allegro",
+   "clave de sol"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es arpegio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2017",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: sucesión ordenada de notas por grados?",
+  "opciones": [
+   "punto guajiro",
+   "contralto",
+   "escala",
+   "obertura"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es escala.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2018",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: intervalo entre un do y el siguiente do?",
+  "opciones": [
+   "melodía",
+   "octava",
+   "libreto",
+   "redonda"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es octava.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2019",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: alteración que sube medio tono?",
+  "opciones": [
+   "tempo",
+   "sostenido",
+   "clave de sol",
+   "obertura"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es sostenido.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2020",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: alteración que baja medio tono?",
+  "opciones": [
+   "flauta travesera",
+   "mariachi",
+   "presto",
+   "bemol"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es bemol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2021",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: signo que anula una alteración?",
+  "opciones": [
+   "solista",
+   "escala",
+   "forte",
+   "becuadro"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es becuadro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2022",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: figura que vale cuatro tiempos en compás de 4/4?",
+  "opciones": [
+   "redonda",
+   "bandoneón",
+   "a capela",
+   "clave de sol"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es redonda.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2023",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: figura que vale dos tiempos en 4/4?",
+  "opciones": [
+   "bossa nova",
+   "blanca",
+   "presto",
+   "samba"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es blanca.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2024",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: figura que vale un tiempo en 4/4?",
+  "opciones": [
+   "negra",
+   "allegro",
+   "cuarteto",
+   "cencerro"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es negra.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2025",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: figura que vale medio tiempo en 4/4?",
+  "opciones": [
+   "corchea",
+   "rumba",
+   "piano (matiz)",
+   "silencio"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es corchea.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2026",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: signo que indica una pausa?",
+  "opciones": [
+   "bachata",
+   "tres",
+   "silencio",
+   "escala"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es silencio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2027",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: sucesión de sonidos que forma una frase reconocible?",
+  "opciones": [
+   "saxofón",
+   "corchea",
+   "acordeón",
+   "melodía"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es melodía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2028",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: combinación simultánea de sonidos en acordes?",
+  "opciones": [
+   "obertura",
+   "bajo (voz)",
+   "armonía",
+   "arpa"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es armonía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2029",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: organización de duraciones y acentos?",
+  "opciones": [
+   "dúo",
+   "ritmo",
+   "laúd",
+   "tres"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es ritmo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2030",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: cualidad que distingue dos instrumentos con la misma nota?",
+  "opciones": [
+   "director",
+   "timbre",
+   "presto",
+   "vals"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es timbre.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2031",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: ajuste de la altura de un instrumento?",
+  "opciones": [
+   "afinación",
+   "ópera",
+   "danzón",
+   "viola"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es afinación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2032",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: documento con la música escrita?",
+  "opciones": [
+   "zarzuela",
+   "partitura",
+   "flamenco",
+   "estribillo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es partitura.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2033",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: quien guía a la orquesta con gestos?",
+  "opciones": [
+   "director",
+   "trombón",
+   "bossa nova",
+   "danzón"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es director.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2034",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: intérprete que destaca solo?",
+  "opciones": [
+   "solista",
+   "trombón",
+   "trío",
+   "tumbadora"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es solista.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2035",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: conjunto de dos intérpretes?",
+  "opciones": [
+   "director",
+   "dúo",
+   "blanca",
+   "legato"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es dúo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2036",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: conjunto de tres intérpretes?",
+  "opciones": [
+   "trío",
+   "presto",
+   "melodía",
+   "danzón"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es trío.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2037",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: conjunto de cuatro intérpretes?",
+  "opciones": [
+   "andante",
+   "tres",
+   "piano (matiz)",
+   "cuarteto"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es cuarteto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2038",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: conjunto de cinco intérpretes?",
+  "opciones": [
+   "cumbia",
+   "concierto",
+   "quinteto",
+   "legato"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es quinteto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2039",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: conjunto de cantantes?",
+  "opciones": [
+   "coro",
+   "allegro",
+   "escala",
+   "bossa nova"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es coro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2040",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: canto sin acompañamiento instrumental?",
+  "opciones": [
+   "chachachá",
+   "flauta travesera",
+   "escala",
+   "a capela"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es a capela.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2041",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: la voz femenina más aguda?",
+  "opciones": [
+   "soprano",
+   "maracas",
+   "trompeta",
+   "mambo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es soprano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2042",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: la voz femenina más grave?",
+  "opciones": [
+   "contralto",
+   "bongó",
+   "samba",
+   "dúo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es contralto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2043",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: la voz masculina aguda habitual?",
+  "opciones": [
+   "director",
+   "contralto",
+   "tenor",
+   "forte"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es tenor.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2044",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: la voz masculina más grave?",
+  "opciones": [
+   "adagio",
+   "obertura",
+   "bajo (voz)",
+   "presto"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es bajo (voz).",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2045",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: voz masculina intermedia?",
+  "opciones": [
+   "soprano",
+   "bongó",
+   "barítono",
+   "escala"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es barítono.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2046",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: obra teatral cantada con orquesta?",
+  "opciones": [
+   "sonata",
+   "acorde",
+   "ópera",
+   "clarinete"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es ópera.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2047",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: género lírico español que alterna canto y diálogo?",
+  "opciones": [
+   "legato",
+   "zarzuela",
+   "danzón",
+   "partitura"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es zarzuela.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2048",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: gran obra para orquesta en varios movimientos?",
+  "opciones": [
+   "tenor",
+   "bajo (voz)",
+   "vallenato",
+   "sinfonía"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es sinfonía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2049",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: obra para solista y orquesta?",
+  "opciones": [
+   "blues",
+   "concierto",
+   "punto guajiro",
+   "staccato"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es concierto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2050",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: obra instrumental en movimientos para uno o dos instrumentos?",
+  "opciones": [
+   "sonata",
+   "bandoneón",
+   "mambo",
+   "samba"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es sonata.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2051",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: pieza que abre una ópera?",
+  "opciones": [
+   "quinteto",
+   "obertura",
+   "tumbadora",
+   "becuadro"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es obertura.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2052",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: pieza para voz solista en una ópera?",
+  "opciones": [
+   "sinfonía",
+   "sonata",
+   "aria",
+   "tango"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es aria.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2053",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: texto de una ópera?",
+  "opciones": [
+   "legato",
+   "libreto",
+   "estribillo",
+   "barítono"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es libreto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2054",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: parte que se repite entre las estrofas?",
+  "opciones": [
+   "jazz",
+   "crescendo",
+   "estribillo",
+   "allegro"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es estribillo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2055",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: género cubano considerado base de la salsa?",
+  "opciones": [
+   "bandoneón",
+   "bossa nova",
+   "soprano",
+   "son"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es son.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2056",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: baile nacional de Cuba?",
+  "opciones": [
+   "coro",
+   "soprano",
+   "danzón",
+   "ópera"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es danzón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2057",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: género cubano de tambores y canto de raíz africana?",
+  "opciones": [
+   "rumba",
+   "contralto",
+   "tumbadora",
+   "tango"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es rumba.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2058",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: ritmo creado por Enrique Jorrín?",
+  "opciones": [
+   "samba",
+   "arpegio",
+   "chachachá",
+   "bemol"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es chachachá.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2059",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: ritmo popularizado mundialmente por Pérez Prado?",
+  "opciones": [
+   "mambo",
+   "timbales sinfónicos",
+   "contralto",
+   "jazz"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es mambo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2060",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: canción lenta romántica nacida en Santiago de Cuba?",
+  "opciones": [
+   "chachachá",
+   "trío",
+   "punto guajiro",
+   "bolero"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es bolero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2061",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: género cubano rápido y picaresco?",
+  "opciones": [
+   "guaracha",
+   "zarzuela",
+   "bongó",
+   "concierto"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es guaracha.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2062",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: canción de autor acompañada de guitarra?",
+  "opciones": [
+   "trova",
+   "blues",
+   "presto",
+   "octava"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es trova.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2063",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: canto campesino cubano de décimas?",
+  "opciones": [
+   "samba",
+   "merengue",
+   "punto guajiro",
+   "jazz"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es punto guajiro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2064",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: baile nacional dominicano?",
+  "opciones": [
+   "partitura",
+   "fagot",
+   "merengue",
+   "jazz"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es merengue.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2065",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: género dominicano romántico de guitarras?",
+  "opciones": [
+   "zarzuela",
+   "laúd",
+   "sinfonía",
+   "bachata"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es bachata.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2066",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: ritmo tradicional colombiano muy extendido?",
+  "opciones": [
+   "a capela",
+   "bolero",
+   "cumbia",
+   "violín"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es cumbia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2067",
+  "categoria": "Música",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: género colombiano con acordeón?",
+  "opciones": [
+   "vallenato",
+   "bossa nova",
+   "bachata",
+   "redonda"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es vallenato.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2068",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: género rioplatense con bandoneón?",
+  "opciones": [
+   "sostenido",
+   "tango",
+   "director",
+   "saxofón"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es tango.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2069",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: ritmo emblemático del carnaval de Río?",
+  "opciones": [
+   "reggae",
+   "samba",
+   "octava",
+   "acorde"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es samba.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2070",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: estilo brasileño suave surgido a fines de los años cincuenta?",
+  "opciones": [
+   "bossa nova",
+   "güiro",
+   "libreto",
+   "timbales sinfónicos"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es bossa nova.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2071",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: conjunto típico mexicano con trompetas y guitarrón?",
+  "opciones": [
+   "legato",
+   "bossa nova",
+   "mariachi",
+   "saxofón"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es mariachi.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2072",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: arte andaluz de cante, toque y baile?",
+  "opciones": [
+   "trombón",
+   "staccato",
+   "flamenco",
+   "melodía"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es flamenco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2073",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: canción melancólica de Portugal?",
+  "opciones": [
+   "fado",
+   "crescendo",
+   "arpa",
+   "jazz"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es fado.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2074",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: género jamaicano de acento a contratiempo?",
+  "opciones": [
+   "diminuendo",
+   "reggae",
+   "armonía",
+   "laúd"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es reggae.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2075",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: género nacido en Nueva Orleans con mucha improvisación?",
+  "opciones": [
+   "cumbia",
+   "danzón",
+   "jazz",
+   "compás"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es jazz.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2076",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: género afroamericano de doce compases típicos?",
+  "opciones": [
+   "punto guajiro",
+   "blues",
+   "trompeta",
+   "cuarteto"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es blues.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2077",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: baile de salón en compás de tres por cuatro?",
+  "opciones": [
+   "silencio",
+   "vals",
+   "violín",
+   "merengue"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es vals.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2078",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: el instrumento de cuerda frotada más agudo de la orquesta?",
+  "opciones": [
+   "son",
+   "chachachá",
+   "violín",
+   "clarinete"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es violín.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2079",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: cuerda frotada algo mayor que el violín?",
+  "opciones": [
+   "viola",
+   "bossa nova",
+   "corchea",
+   "trova"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es viola.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2080",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: cuerda frotada que se toca sentado entre las piernas?",
+  "opciones": [
+   "violonchelo",
+   "director",
+   "libreto",
+   "silencio"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es violonchelo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2081",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: el mayor instrumento de cuerda frotada de la orquesta?",
+  "opciones": [
+   "tumbadora",
+   "samba",
+   "güiro",
+   "contrabajo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es contrabajo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2082",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: gran instrumento triangular de cuerdas pulsadas?",
+  "opciones": [
+   "cumbia",
+   "punto guajiro",
+   "diminuendo",
+   "arpa"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es arpa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2083",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: cordófono cubano de tres pares de cuerdas?",
+  "opciones": [
+   "viola",
+   "cumbia",
+   "jazz",
+   "tres"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es tres.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2084",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: cordófono usado en el punto cubano?",
+  "opciones": [
+   "laúd",
+   "allegro",
+   "ópera",
+   "mambo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es laúd.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2085",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: instrumento de fuelle típico del tango?",
+  "opciones": [
+   "bandoneón",
+   "corchea",
+   "coro",
+   "fagot"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es bandoneón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2086",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: instrumento de fuelle con teclado o botones colgado del pecho?",
+  "opciones": [
+   "bossa nova",
+   "arpegio",
+   "acordeón",
+   "coro"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es acordeón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2087",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: viento que se sostiene de lado?",
+  "opciones": [
+   "cencerro",
+   "bossa nova",
+   "flauta travesera",
+   "tres"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es flauta travesera.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2088",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: viento de madera de lengüeta simple y cuerpo recto?",
+  "opciones": [
+   "tango",
+   "libreto",
+   "bossa nova",
+   "clarinete"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es clarinete.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2089",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: instrumento de lengüeta con cuerpo metálico curvo?",
+  "opciones": [
+   "violín",
+   "contrabajo",
+   "saxofón",
+   "jazz"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es saxofón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2090",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: viento de doble lengüeta que da el la a la orquesta?",
+  "opciones": [
+   "chachachá",
+   "coro",
+   "escala",
+   "oboe"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es oboe.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2091",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: viento grave de doble lengüeta?",
+  "opciones": [
+   "blues",
+   "fagot",
+   "octava",
+   "mariachi"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es fagot.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2092",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: metal agudo de tres pistones?",
+  "opciones": [
+   "director",
+   "arpa",
+   "clave de sol",
+   "trompeta"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es trompeta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2093",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: metal de vara deslizante?",
+  "opciones": [
+   "trombón",
+   "bongó",
+   "bandoneón",
+   "fado"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es trombón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2094",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: el metal más grave de la orquesta?",
+  "opciones": [
+   "sinfonía",
+   "estribillo",
+   "tuba",
+   "aria"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es tuba.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2095",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: tambores afinables de caldera?",
+  "opciones": [
+   "timbales sinfónicos",
+   "bandoneón",
+   "claves",
+   "acordeón"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es timbales sinfónicos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2096",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: par de tambores pequeños unidos?",
+  "opciones": [
+   "piano (matiz)",
+   "pentagrama",
+   "bongó",
+   "sonata"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es bongó.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2097",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: tambor alto cubano que se toca con las manos?",
+  "opciones": [
+   "bolero",
+   "dúo",
+   "sinfonía",
+   "tumbadora"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es tumbadora.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2098",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: dos palitos que marcan el ritmo cubano?",
+  "opciones": [
+   "güiro",
+   "bajo (voz)",
+   "sonata",
+   "claves"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es claves.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2099",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: par de sonajeros con mango?",
+  "opciones": [
+   "acorde",
+   "maracas",
+   "trova",
+   "ópera"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es maracas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-2100",
+  "categoria": "Música",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término o instrumento musical corresponde a: calabaza rayada que se raspa?",
+  "opciones": [
+   "estribillo",
+   "güiro",
+   "sostenido",
+   "compás"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es güiro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-3001",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué instrumento tiene teclas blancas y negras y se apoya en el suelo?",
+  "opciones": [
+   "Orquesta",
+   "Gaita",
+   "Armónica",
+   "Piano"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Piano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-3002",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué instrumento de percusión se golpea con baquetas y tiene parche?",
+  "opciones": [
+   "Tambor",
+   "Orquesta",
+   "Armónica",
+   "Cantante"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Tambor.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-3003",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llama la persona que interpreta canciones con su voz?",
+  "opciones": [
+   "Cantante",
+   "La",
+   "Tambor",
+   "Do"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Cantante.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-3004",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la primera nota de la escala do, re, mi?",
+  "opciones": [
+   "Do",
+   "Orquesta",
+   "Micrófono",
+   "Armónica"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Do.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-3005",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nota sigue a sol?",
+  "opciones": [
+   "La",
+   "Armónica",
+   "Micrófono",
+   "Cantante"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es La.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-3006",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Cuántas notas naturales tiene la escala musical?",
+  "opciones": [
+   "7",
+   "8",
+   "10",
+   "5"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 7.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-3007",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué instrumento pequeño de viento se toca soplando y desplazándolo por los labios?",
+  "opciones": [
+   "La",
+   "Armónica",
+   "Micrófono",
+   "Tambor"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Armónica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-3008",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llama el grupo grande de músicos con instrumentos de cuerda, viento y percusión?",
+  "opciones": [
+   "La",
+   "Do",
+   "Orquesta",
+   "Tambor"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Orquesta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-3009",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué se usa para amplificar la voz de un cantante?",
+  "opciones": [
+   "Tambor",
+   "Armónica",
+   "Piano",
+   "Micrófono"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Micrófono.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MUS-3010",
+  "categoria": "Música",
+  "dificultad": "facil",
+  "pregunta": "¿Qué instrumento escocés tiene una bolsa de aire y tubos?",
+  "opciones": [
+   "Tambor",
+   "La",
+   "Gaita",
+   "Piano"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Gaita.",
+  "imagen": null,
+  "fuente": ""
+ }
+]

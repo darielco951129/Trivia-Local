@@ -1,0 +1,3442 @@
+[
+ {
+  "id": "ANI-0001",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es conocido por producir miel?",
+  "opciones": [
+   "Mariposa",
+   "Abeja",
+   "Hormiga",
+   "Libélula"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "Las abejas melíferas producen miel a partir del néctar.",
+  "imagen": null,
+  "fuente": "FAO"
+ },
+ {
+  "id": "ANI-0002",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el mamífero más grande que vive actualmente?",
+  "opciones": [
+   "Elefante africano",
+   "Ballena azul",
+   "Jirafa",
+   "Rinoceronte blanco"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La ballena azul es el animal más grande conocido que vive actualmente.",
+  "imagen": null,
+  "fuente": "NOAA Fisheries"
+ },
+ {
+  "id": "ANI-0003",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de vertebrados pertenecen las ranas?",
+  "opciones": [
+   "Reptiles",
+   "Anfibios",
+   "Aves",
+   "Peces"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "Las ranas son anfibios y suelen tener una fase larvaria acuática.",
+  "imagen": null,
+  "fuente": "Smithsonian National Zoo"
+ },
+ {
+  "id": "ANI-5001",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el animal más grande conocido en la actualidad?",
+  "opciones": [
+   "Ballena azul",
+   "Elefante africano",
+   "Jirafa",
+   "Tiburón ballena"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "Respuesta: Ballena azul.",
+  "imagen": null,
+  "fuente": null
+ },
+ {
+  "id": "ANI-5002",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Cuántas patas tiene una araña?",
+  "opciones": [
+   "6",
+   "8",
+   "10",
+   "12"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "Respuesta: 8.",
+  "imagen": null,
+  "fuente": null
+ },
+ {
+  "id": "ANI-1001",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: perro?",
+  "opciones": [
+   "insecto",
+   "mamífero",
+   "anfibio",
+   "arácnido"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es mamífero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1002",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: gallina?",
+  "opciones": [
+   "crustáceo",
+   "reptil",
+   "ave",
+   "molusco"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es ave.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1003",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: cocodrilo?",
+  "opciones": [
+   "reptil",
+   "pez",
+   "molusco",
+   "insecto"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es reptil.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1004",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: rana?",
+  "opciones": [
+   "reptil",
+   "pez",
+   "anfibio",
+   "molusco"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es anfibio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1005",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: tiburón?",
+  "opciones": [
+   "molusco",
+   "arácnido",
+   "pez",
+   "reptil"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es pez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1006",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: abeja?",
+  "opciones": [
+   "molusco",
+   "ave",
+   "insecto",
+   "anfibio"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es insecto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1007",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: araña?",
+  "opciones": [
+   "molusco",
+   "arácnido",
+   "ave",
+   "reptil"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es arácnido.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1008",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: cangrejo?",
+  "opciones": [
+   "reptil",
+   "insecto",
+   "pez",
+   "crustáceo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es crustáceo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1009",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: pulpo?",
+  "opciones": [
+   "reptil",
+   "mamífero",
+   "molusco",
+   "pez"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es molusco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1010",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: gato?",
+  "opciones": [
+   "anfibio",
+   "arácnido",
+   "mamífero",
+   "reptil"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es mamífero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1011",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: águila?",
+  "opciones": [
+   "ave",
+   "molusco",
+   "pez",
+   "anfibio"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es ave.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1012",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: iguana?",
+  "opciones": [
+   "anfibio",
+   "ave",
+   "reptil",
+   "arácnido"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es reptil.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1013",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: sapo?",
+  "opciones": [
+   "anfibio",
+   "pez",
+   "mamífero",
+   "arácnido"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es anfibio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1014",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: salmón?",
+  "opciones": [
+   "reptil",
+   "pez",
+   "arácnido",
+   "mamífero"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es pez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1015",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: hormiga?",
+  "opciones": [
+   "anfibio",
+   "pez",
+   "insecto",
+   "crustáceo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es insecto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1016",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: escorpión?",
+  "opciones": [
+   "arácnido",
+   "crustáceo",
+   "reptil",
+   "mamífero"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es arácnido.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1017",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: langosta?",
+  "opciones": [
+   "pez",
+   "crustáceo",
+   "arácnido",
+   "molusco"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es crustáceo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1018",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: calamar?",
+  "opciones": [
+   "ave",
+   "insecto",
+   "molusco",
+   "crustáceo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es molusco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1019",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: vaca?",
+  "opciones": [
+   "arácnido",
+   "anfibio",
+   "insecto",
+   "mamífero"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es mamífero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1020",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: pingüino?",
+  "opciones": [
+   "mamífero",
+   "molusco",
+   "ave",
+   "anfibio"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es ave.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1021",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: boa?",
+  "opciones": [
+   "anfibio",
+   "reptil",
+   "mamífero",
+   "molusco"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es reptil.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1022",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: salamandra?",
+  "opciones": [
+   "anfibio",
+   "mamífero",
+   "reptil",
+   "molusco"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es anfibio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1023",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: atún?",
+  "opciones": [
+   "ave",
+   "pez",
+   "reptil",
+   "crustáceo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es pez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1024",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: mariposa?",
+  "opciones": [
+   "pez",
+   "molusco",
+   "insecto",
+   "mamífero"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es insecto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1025",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: garrapata?",
+  "opciones": [
+   "mamífero",
+   "molusco",
+   "ave",
+   "arácnido"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es arácnido.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1026",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: camarón?",
+  "opciones": [
+   "insecto",
+   "crustáceo",
+   "molusco",
+   "arácnido"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es crustáceo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1027",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: caracol?",
+  "opciones": [
+   "ave",
+   "insecto",
+   "molusco",
+   "reptil"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es molusco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1028",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: caballo?",
+  "opciones": [
+   "mamífero",
+   "ave",
+   "insecto",
+   "anfibio"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es mamífero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1029",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: avestruz?",
+  "opciones": [
+   "arácnido",
+   "ave",
+   "crustáceo",
+   "molusco"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es ave.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1030",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: tortuga?",
+  "opciones": [
+   "insecto",
+   "pez",
+   "mamífero",
+   "reptil"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es reptil.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1031",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: tritón?",
+  "opciones": [
+   "crustáceo",
+   "insecto",
+   "anfibio",
+   "pez"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es anfibio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1032",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: caballito de mar?",
+  "opciones": [
+   "anfibio",
+   "pez",
+   "arácnido",
+   "reptil"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es pez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1033",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: mosca?",
+  "opciones": [
+   "insecto",
+   "mamífero",
+   "pez",
+   "crustáceo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es insecto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1034",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿A qué grupo de animales pertenece: ácaro?",
+  "opciones": [
+   "reptil",
+   "ave",
+   "crustáceo",
+   "arácnido"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es arácnido.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1035",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿A qué grupo de animales pertenece: percebe?",
+  "opciones": [
+   "pez",
+   "molusco",
+   "crustáceo",
+   "mamífero"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es crustáceo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1036",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿A qué grupo de animales pertenece: almeja?",
+  "opciones": [
+   "pez",
+   "crustáceo",
+   "reptil",
+   "molusco"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es molusco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1037",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿A qué grupo de animales pertenece: elefante?",
+  "opciones": [
+   "mamífero",
+   "anfibio",
+   "pez",
+   "arácnido"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es mamífero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1038",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿A qué grupo de animales pertenece: pato?",
+  "opciones": [
+   "arácnido",
+   "mamífero",
+   "ave",
+   "molusco"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es ave.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1039",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿A qué grupo de animales pertenece: camaleón?",
+  "opciones": [
+   "mamífero",
+   "insecto",
+   "anfibio",
+   "reptil"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es reptil.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1040",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿A qué grupo de animales pertenece: ajolote?",
+  "opciones": [
+   "reptil",
+   "anfibio",
+   "ave",
+   "mamífero"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es anfibio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1041",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿A qué grupo de animales pertenece: raya?",
+  "opciones": [
+   "anfibio",
+   "molusco",
+   "pez",
+   "reptil"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es pez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1042",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿A qué grupo de animales pertenece: mosquito?",
+  "opciones": [
+   "pez",
+   "ave",
+   "crustáceo",
+   "insecto"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es insecto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1043",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿A qué grupo de animales pertenece: tarántula?",
+  "opciones": [
+   "molusco",
+   "arácnido",
+   "anfibio",
+   "mamífero"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es arácnido.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1044",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿A qué grupo de animales pertenece: ostra?",
+  "opciones": [
+   "molusco",
+   "pez",
+   "reptil",
+   "insecto"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es molusco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1045",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿A qué grupo de animales pertenece: ballena?",
+  "opciones": [
+   "ave",
+   "mamífero",
+   "crustáceo",
+   "arácnido"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es mamífero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1046",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿A qué grupo de animales pertenece: paloma?",
+  "opciones": [
+   "ave",
+   "crustáceo",
+   "arácnido",
+   "insecto"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es ave.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1047",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿A qué grupo de animales pertenece: lagartija?",
+  "opciones": [
+   "molusco",
+   "mamífero",
+   "pez",
+   "reptil"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es reptil.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1048",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿A qué grupo de animales pertenece: cecilia?",
+  "opciones": [
+   "insecto",
+   "reptil",
+   "pez",
+   "anfibio"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es anfibio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1049",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿A qué grupo de animales pertenece: pez payaso?",
+  "opciones": [
+   "molusco",
+   "mamífero",
+   "crustáceo",
+   "pez"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es pez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1050",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿A qué grupo de animales pertenece: cucaracha?",
+  "opciones": [
+   "insecto",
+   "mamífero",
+   "arácnido",
+   "crustáceo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es insecto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1051",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿A qué grupo de animales pertenece: delfín?",
+  "opciones": [
+   "ave",
+   "mamífero",
+   "crustáceo",
+   "molusco"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es mamífero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1052",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿A qué grupo de animales pertenece: loro?",
+  "opciones": [
+   "arácnido",
+   "insecto",
+   "ave",
+   "anfibio"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es ave.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1053",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿A qué grupo de animales pertenece: caimán?",
+  "opciones": [
+   "molusco",
+   "reptil",
+   "crustáceo",
+   "arácnido"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es reptil.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1054",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿A qué grupo de animales pertenece: sardina?",
+  "opciones": [
+   "anfibio",
+   "mamífero",
+   "pez",
+   "insecto"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es pez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1055",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿A qué grupo de animales pertenece: libélula?",
+  "opciones": [
+   "reptil",
+   "mamífero",
+   "insecto",
+   "crustáceo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es insecto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1056",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿A qué grupo de animales pertenece: murciélago?",
+  "opciones": [
+   "crustáceo",
+   "arácnido",
+   "mamífero",
+   "anfibio"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es mamífero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1057",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿A qué grupo de animales pertenece: búho?",
+  "opciones": [
+   "mamífero",
+   "insecto",
+   "pez",
+   "ave"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es ave.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1058",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿A qué grupo de animales pertenece: cobra?",
+  "opciones": [
+   "crustáceo",
+   "anfibio",
+   "reptil",
+   "molusco"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es reptil.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1059",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿A qué grupo de animales pertenece: anguila?",
+  "opciones": [
+   "molusco",
+   "pez",
+   "crustáceo",
+   "arácnido"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es pez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1060",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿A qué grupo de animales pertenece: saltamontes?",
+  "opciones": [
+   "insecto",
+   "reptil",
+   "mamífero",
+   "molusco"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es insecto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1061",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿A qué grupo de animales pertenece: león?",
+  "opciones": [
+   "anfibio",
+   "insecto",
+   "arácnido",
+   "mamífero"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es mamífero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1062",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿A qué grupo de animales pertenece: colibrí?",
+  "opciones": [
+   "ave",
+   "arácnido",
+   "crustáceo",
+   "molusco"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es ave.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1063",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿A qué grupo de animales pertenece: pitón?",
+  "opciones": [
+   "mamífero",
+   "pez",
+   "ave",
+   "reptil"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es reptil.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1064",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿A qué grupo de animales pertenece: manjuarí?",
+  "opciones": [
+   "reptil",
+   "pez",
+   "anfibio",
+   "arácnido"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es pez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1065",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿A qué grupo de animales pertenece: escarabajo?",
+  "opciones": [
+   "ave",
+   "molusco",
+   "insecto",
+   "reptil"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es insecto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1066",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿A qué grupo de animales pertenece: tigre?",
+  "opciones": [
+   "pez",
+   "crustáceo",
+   "arácnido",
+   "mamífero"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es mamífero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1067",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿A qué grupo de animales pertenece: flamenco?",
+  "opciones": [
+   "molusco",
+   "ave",
+   "anfibio",
+   "pez"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es ave.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1068",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de animales pertenece: dragón de Komodo?",
+  "opciones": [
+   "reptil",
+   "crustáceo",
+   "pez",
+   "molusco"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es reptil.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1069",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de animales pertenece: pez espada?",
+  "opciones": [
+   "molusco",
+   "pez",
+   "reptil",
+   "ave"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es pez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1070",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de animales pertenece: mariquita?",
+  "opciones": [
+   "insecto",
+   "mamífero",
+   "anfibio",
+   "crustáceo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es insecto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1071",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de animales pertenece: oso?",
+  "opciones": [
+   "ave",
+   "mamífero",
+   "arácnido",
+   "molusco"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es mamífero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1072",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de animales pertenece: tocororo?",
+  "opciones": [
+   "molusco",
+   "crustáceo",
+   "ave",
+   "pez"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es ave.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1073",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de animales pertenece: majá de Santa María?",
+  "opciones": [
+   "reptil",
+   "anfibio",
+   "ave",
+   "insecto"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es reptil.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1074",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de animales pertenece: piraña?",
+  "opciones": [
+   "insecto",
+   "mamífero",
+   "anfibio",
+   "pez"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es pez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1075",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de animales pertenece: lobo?",
+  "opciones": [
+   "pez",
+   "insecto",
+   "arácnido",
+   "mamífero"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es mamífero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1076",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de animales pertenece: zunzuncito?",
+  "opciones": [
+   "mamífero",
+   "insecto",
+   "reptil",
+   "ave"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es ave.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1077",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de animales pertenece: anaconda?",
+  "opciones": [
+   "anfibio",
+   "arácnido",
+   "reptil",
+   "ave"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es reptil.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1078",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de animales pertenece: trucha?",
+  "opciones": [
+   "anfibio",
+   "pez",
+   "mamífero",
+   "insecto"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es pez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1079",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de animales pertenece: zorro?",
+  "opciones": [
+   "mamífero",
+   "anfibio",
+   "pez",
+   "insecto"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es mamífero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1080",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de animales pertenece: pelícano?",
+  "opciones": [
+   "ave",
+   "pez",
+   "molusco",
+   "reptil"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es ave.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1081",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de animales pertenece: conejo?",
+  "opciones": [
+   "mamífero",
+   "pez",
+   "arácnido",
+   "insecto"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es mamífero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1082",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de animales pertenece: cisne?",
+  "opciones": [
+   "ave",
+   "pez",
+   "molusco",
+   "crustáceo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es ave.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1083",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de animales pertenece: ratón?",
+  "opciones": [
+   "mamífero",
+   "ave",
+   "pez",
+   "molusco"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es mamífero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1084",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de animales pertenece: pavo real?",
+  "opciones": [
+   "molusco",
+   "ave",
+   "mamífero",
+   "insecto"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es ave.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1085",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de animales pertenece: jirafa?",
+  "opciones": [
+   "ave",
+   "molusco",
+   "anfibio",
+   "mamífero"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es mamífero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1086",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de animales pertenece: gaviota?",
+  "opciones": [
+   "insecto",
+   "ave",
+   "arácnido",
+   "pez"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es ave.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1087",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de animales pertenece: cebra?",
+  "opciones": [
+   "anfibio",
+   "insecto",
+   "mamífero",
+   "arácnido"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es mamífero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1088",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de animales pertenece: kiwi?",
+  "opciones": [
+   "molusco",
+   "ave",
+   "insecto",
+   "pez"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es ave.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1089",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de animales pertenece: mono?",
+  "opciones": [
+   "crustáceo",
+   "mamífero",
+   "arácnido",
+   "pez"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es mamífero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1090",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de animales pertenece: cóndor?",
+  "opciones": [
+   "molusco",
+   "crustáceo",
+   "ave",
+   "anfibio"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es ave.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1091",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de animales pertenece: gorila?",
+  "opciones": [
+   "anfibio",
+   "molusco",
+   "mamífero",
+   "insecto"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es mamífero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1092",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de animales pertenece: tucán?",
+  "opciones": [
+   "ave",
+   "anfibio",
+   "crustáceo",
+   "arácnido"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es ave.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1093",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de animales pertenece: canguro?",
+  "opciones": [
+   "arácnido",
+   "anfibio",
+   "mamífero",
+   "reptil"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es mamífero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1094",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de animales pertenece: lechuza?",
+  "opciones": [
+   "insecto",
+   "anfibio",
+   "crustáceo",
+   "ave"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es ave.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1095",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de animales pertenece: koala?",
+  "opciones": [
+   "mamífero",
+   "insecto",
+   "molusco",
+   "pez"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es mamífero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1096",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de animales pertenece: ornitorrinco?",
+  "opciones": [
+   "anfibio",
+   "mamífero",
+   "reptil",
+   "molusco"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es mamífero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1097",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de animales pertenece: foca?",
+  "opciones": [
+   "pez",
+   "mamífero",
+   "ave",
+   "insecto"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es mamífero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1098",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de animales pertenece: morsa?",
+  "opciones": [
+   "crustáceo",
+   "mamífero",
+   "arácnido",
+   "reptil"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es mamífero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1099",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de animales pertenece: manatí?",
+  "opciones": [
+   "molusco",
+   "mamífero",
+   "pez",
+   "arácnido"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es mamífero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-1100",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿A qué grupo de animales pertenece: oveja?",
+  "opciones": [
+   "reptil",
+   "mamífero",
+   "arácnido",
+   "ave"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es mamífero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2001",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es el animal terrestre más alto?",
+  "opciones": [
+   "cascabel",
+   "jirafa",
+   "murciélago",
+   "oso panda"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es jirafa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2002",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es el animal terrestre más veloz en carrera corta?",
+  "opciones": [
+   "kiwi",
+   "guepardo",
+   "mantis religiosa",
+   "hiena"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es guepardo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2003",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es el ave que alcanza mayor velocidad en picado?",
+  "opciones": [
+   "delfín",
+   "halcón peregrino",
+   "cobra",
+   "grillo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es halcón peregrino.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2004",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es el ave viva más grande?",
+  "opciones": [
+   "reno",
+   "okapi",
+   "tigre",
+   "avestruz"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es avestruz.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2005",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es el ave más pequeña del mundo?",
+  "opciones": [
+   "calamar gigante",
+   "pez volador",
+   "topo",
+   "zunzuncito"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es zunzuncito.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2006",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es el animal terrestre más pesado?",
+  "opciones": [
+   "dragón de Komodo",
+   "elefante africano",
+   "llama",
+   "tigre"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es elefante africano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2007",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es el animal de mayor peso del planeta?",
+  "opciones": [
+   "ballena azul",
+   "tigre",
+   "chimpancé",
+   "pez volador"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es ballena azul.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2008",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es el pez más grande?",
+  "opciones": [
+   "dromedario",
+   "gecko",
+   "tiburón ballena",
+   "esponja"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es tiburón ballena.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2009",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es el marsupial australiano que se desplaza a saltos?",
+  "opciones": [
+   "canguro",
+   "viuda negra",
+   "camello",
+   "capibara"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es canguro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2010",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es el marsupial que come hojas de eucalipto?",
+  "opciones": [
+   "tiburón ballena",
+   "koala",
+   "tocororo",
+   "halcón peregrino"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es koala.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2011",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es el oso que se alimenta sobre todo de bambú?",
+  "opciones": [
+   "chimpancé",
+   "zunzuncito",
+   "viuda negra",
+   "oso panda"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es oso panda.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2012",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es el gran oso blanco del Ártico?",
+  "opciones": [
+   "oso polar",
+   "salmón",
+   "rinoceronte",
+   "anaconda"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es oso polar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2013",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es el ave que incuba sobre sus patas en el invierno antártico?",
+  "opciones": [
+   "pingüino emperador",
+   "orca",
+   "orangután",
+   "castor"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es pingüino emperador.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2014",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es el animal de dos jorobas?",
+  "opciones": [
+   "camaleón",
+   "lombriz de tierra",
+   "gecko",
+   "camello"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es camello.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2015",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es el animal de una sola joroba?",
+  "opciones": [
+   "cigarra",
+   "dromedario",
+   "estrella de mar",
+   "topo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es dromedario.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2016",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es el camélido andino usado como bestia de carga?",
+  "opciones": [
+   "gecko",
+   "dragón de Komodo",
+   "ajolote",
+   "llama"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es llama.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2017",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es el gran bóvido de las praderas norteamericanas?",
+  "opciones": [
+   "cuco",
+   "bisonte",
+   "kiwi",
+   "erizo de mar"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es bisonte.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2018",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es el bóvido peludo del Tíbet?",
+  "opciones": [
+   "cigarra",
+   "tigre",
+   "yak",
+   "cobra"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es yak.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2019",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es el cérvido cuyas hembras también tienen astas?",
+  "opciones": [
+   "viuda negra",
+   "reno",
+   "quetzal",
+   "dromedario"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es reno.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2020",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es el cérvido de mayor tamaño?",
+  "opciones": [
+   "alce",
+   "oso panda",
+   "elefante africano",
+   "guepardo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es alce.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2021",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es el mamífero lentísimo que cuelga de los árboles?",
+  "opciones": [
+   "pulga",
+   "pez globo",
+   "perezoso",
+   "erizo de mar"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es perezoso.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2022",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es el mamífero con caparazón de placas?",
+  "opciones": [
+   "ornitorrinco",
+   "armadillo",
+   "lombriz de tierra",
+   "perezoso"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es armadillo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2023",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es el roedor cubierto de púas?",
+  "opciones": [
+   "avestruz",
+   "puercoespín",
+   "guepardo",
+   "erizo de mar"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es puercoespín.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2024",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es el roedor que construye presas?",
+  "opciones": [
+   "cebra",
+   "flamenco",
+   "tiburón ballena",
+   "castor"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es castor.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2025",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es el roedor más grande del mundo?",
+  "opciones": [
+   "tortuga de Galápagos",
+   "bisonte",
+   "oso panda",
+   "capibara"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es capibara.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2026",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es el único mamífero con vuelo activo?",
+  "opciones": [
+   "murciélago",
+   "hipopótamo",
+   "oruga",
+   "guepardo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es murciélago.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2027",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es el mamífero con pico que pone huevos?",
+  "opciones": [
+   "pavo real",
+   "ornitorrinco",
+   "tiburón ballena",
+   "loro"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es ornitorrinco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2028",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es el mamífero con espinas que pone huevos?",
+  "opciones": [
+   "equidna",
+   "elefante africano",
+   "anaconda",
+   "okapi"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es equidna.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2029",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es el animal que se defiende con un olor nauseabundo?",
+  "opciones": [
+   "mofeta",
+   "termita",
+   "oso polar",
+   "capibara"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es mofeta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2030",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es el reptil famoso por cambiar de color?",
+  "opciones": [
+   "viuda negra",
+   "manatí",
+   "camaleón",
+   "bisonte"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es camaleón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2031",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es el lagarto que trepa por paredes lisas?",
+  "opciones": [
+   "chimpancé",
+   "capibara",
+   "rinoceronte",
+   "gecko"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es gecko.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2032",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es el lagarto vivo más grande?",
+  "opciones": [
+   "erizo de mar",
+   "caballito de mar",
+   "dragón de Komodo",
+   "morsa"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es dragón de Komodo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2033",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es el reptil vivo más pesado?",
+  "opciones": [
+   "cobra",
+   "cocodrilo marino",
+   "nutria",
+   "manatí"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es cocodrilo marino.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2034",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es la tortuga gigante asociada a Darwin?",
+  "opciones": [
+   "dragón de Komodo",
+   "tortuga de Galápagos",
+   "tiburón ballena",
+   "quetzal"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es tortuga de Galápagos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2035",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Qué animal es la serpiente que ensancha el cuello al amenazar?",
+  "opciones": [
+   "cobra",
+   "piraña",
+   "luciérnaga",
+   "delfín"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es cobra.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2036",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Qué animal es la serpiente que hace sonar la punta de la cola?",
+  "opciones": [
+   "pulpo",
+   "cascabel",
+   "cuco",
+   "sanguijuela"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es cascabel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2037",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Qué animal es la serpiente más pesada?",
+  "opciones": [
+   "anaconda",
+   "tigre",
+   "pavo real",
+   "luciérnaga"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es anaconda.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2038",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Qué animal es el anfibio mexicano que regenera extremidades?",
+  "opciones": [
+   "ajolote",
+   "tigre",
+   "cobra",
+   "oso hormiguero"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es ajolote.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2039",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Qué animal es la larva de la rana?",
+  "opciones": [
+   "cocodrilo marino",
+   "renacuajo",
+   "puercoespín",
+   "pingüino emperador"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es renacuajo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2040",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Qué animal es la larva de la mariposa?",
+  "opciones": [
+   "oruga",
+   "tiburón ballena",
+   "ornitorrinco",
+   "luciérnaga"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es oruga.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2041",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Qué animal es el pez que planea fuera del agua?",
+  "opciones": [
+   "ballena azul",
+   "manatí",
+   "oso polar",
+   "pez volador"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es pez volador.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2042",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Qué animal es el pez que se infla para defenderse?",
+  "opciones": [
+   "cangrejo ermitaño",
+   "medusa",
+   "pez globo",
+   "pingüino emperador"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es pez globo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2043",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Qué animal es el pez que produce fuertes descargas?",
+  "opciones": [
+   "anguila eléctrica",
+   "elefante africano",
+   "bisonte",
+   "pavo real"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es anguila eléctrica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2044",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Qué animal es el pez cuyo macho lleva las crías?",
+  "opciones": [
+   "mantis religiosa",
+   "cebra",
+   "bisonte",
+   "caballito de mar"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es caballito de mar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2045",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Qué animal es el pez que remonta ríos para desovar?",
+  "opciones": [
+   "salmón",
+   "jutía",
+   "león",
+   "cigarra"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es salmón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2046",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Qué animal es el pez sudamericano de dientes afilados?",
+  "opciones": [
+   "piraña",
+   "suricata",
+   "loro",
+   "cobra"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es piraña.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2047",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Qué animal es el molusco de ocho brazos?",
+  "opciones": [
+   "cocodrilo marino",
+   "pez globo",
+   "pulpo",
+   "oso panda"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es pulpo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2048",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Qué animal es el enorme molusco de las profundidades con diez apéndices?",
+  "opciones": [
+   "zunzuncito",
+   "erizo de mar",
+   "calamar gigante",
+   "tiburón ballena"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es calamar gigante.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2049",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Qué animal es el animal gelatinoso de tentáculos urticantes?",
+  "opciones": [
+   "pez volador",
+   "suricata",
+   "medusa",
+   "bisonte"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es medusa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2050",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Qué animal es el equinodermo que puede regenerar sus brazos?",
+  "opciones": [
+   "medusa",
+   "dromedario",
+   "estrella de mar",
+   "gorila"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es estrella de mar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2051",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Qué animal es el equinodermo cubierto de púas?",
+  "opciones": [
+   "pingüino emperador",
+   "erizo de mar",
+   "luciérnaga",
+   "dragón de Komodo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es erizo de mar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2052",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Qué animal es el animal marino sin órganos que filtra agua?",
+  "opciones": [
+   "anguila eléctrica",
+   "caballito de mar",
+   "colibrí",
+   "esponja"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es esponja.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2053",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Qué animal es el anélido que airea el suelo?",
+  "opciones": [
+   "kiwi",
+   "lombriz de tierra",
+   "pulga",
+   "camello"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es lombriz de tierra.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2054",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Qué animal es el anélido que chupa sangre?",
+  "opciones": [
+   "sanguijuela",
+   "hipopótamo",
+   "cigarra",
+   "loro"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es sanguijuela.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2055",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Qué animal es el insecto que produce miel?",
+  "opciones": [
+   "ajolote",
+   "abeja",
+   "oso hormiguero",
+   "perezoso"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es abeja.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2056",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Qué animal es el insecto que emite luz?",
+  "opciones": [
+   "calamar gigante",
+   "estrella de mar",
+   "luciérnaga",
+   "búho"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es luciérnaga.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2057",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Qué animal es el insecto social que come madera?",
+  "opciones": [
+   "pingüino emperador",
+   "termita",
+   "lombriz de tierra",
+   "salmón"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es termita.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2058",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Qué animal es el insecto que pliega las patas delanteras como si rezara?",
+  "opciones": [
+   "albatros",
+   "canguro",
+   "mantis religiosa",
+   "elefante africano"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es mantis religiosa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2059",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Qué animal es el insecto cuyo canto suena en los días calurosos?",
+  "opciones": [
+   "hipopótamo",
+   "pavo real",
+   "pez volador",
+   "cigarra"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es cigarra.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2060",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Qué animal es el insecto que canta de noche frotando las alas?",
+  "opciones": [
+   "renacuajo",
+   "pez volador",
+   "grillo",
+   "piraña"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es grillo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2061",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Qué animal es la mariposa famosa por migrar miles de kilómetros?",
+  "opciones": [
+   "mariposa monarca",
+   "pez globo",
+   "oso hormiguero",
+   "búho"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es mariposa monarca.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2062",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Qué animal es la larva que produce un hilo textil?",
+  "opciones": [
+   "loro",
+   "llama",
+   "gusano de seda",
+   "alce"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es gusano de seda.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2063",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Qué animal es el pequeño insecto saltador que parasita perros?",
+  "opciones": [
+   "pulga",
+   "hiena",
+   "pez globo",
+   "albatros"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es pulga.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2064",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Qué animal es el insecto nocturno que ataca la ropa?",
+  "opciones": [
+   "mantis religiosa",
+   "cascabel",
+   "gusano de seda",
+   "polilla"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es polilla.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2065",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Qué animal es la araña con una marca roja en el abdomen?",
+  "opciones": [
+   "viuda negra",
+   "pulpo",
+   "suricata",
+   "medusa"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es viuda negra.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2066",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Qué animal es el crustáceo que usa conchas ajenas?",
+  "opciones": [
+   "cangrejo ermitaño",
+   "kiwi",
+   "tiburón ballena",
+   "yak"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es cangrejo ermitaño.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2067",
+  "categoria": "Animales",
+  "dificultad": "medio",
+  "pregunta": "¿Qué animal es el ave que puede volar hacia atrás?",
+  "opciones": [
+   "loro",
+   "pulga",
+   "colibrí",
+   "albatros"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es colibrí.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2068",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué animal es el ave nocturna que gira mucho la cabeza?",
+  "opciones": [
+   "dragón de Komodo",
+   "lémur",
+   "búho",
+   "albatros"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es búho.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2069",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué animal es el ave capaz de imitar palabras?",
+  "opciones": [
+   "pulpo",
+   "nutria",
+   "calamar gigante",
+   "loro"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es loro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2070",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué animal es el ave cuyo macho despliega una cola de ojos?",
+  "opciones": [
+   "oruga",
+   "grillo",
+   "pavo real",
+   "tocororo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es pavo real.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2071",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué animal es el ave rosada que se sostiene en una pata?",
+  "opciones": [
+   "flamenco",
+   "loro",
+   "viuda negra",
+   "armadillo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es flamenco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2072",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué animal es el ave que pone huevos en nidos ajenos?",
+  "opciones": [
+   "reno",
+   "cuco",
+   "cocodrilo marino",
+   "chimpancé"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es cuco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2073",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué animal es el ave que picotea troncos?",
+  "opciones": [
+   "buitre",
+   "pájaro carpintero",
+   "yak",
+   "dromedario"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es pájaro carpintero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2074",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué animal es el ave carroñera de cabeza pelada?",
+  "opciones": [
+   "buitre",
+   "almiquí",
+   "lombriz de tierra",
+   "hiena"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es buitre.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2075",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué animal es el ave marina de enorme envergadura?",
+  "opciones": [
+   "pingüino emperador",
+   "pavo real",
+   "albatros",
+   "chimpancé"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es albatros.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2076",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué animal es el ave no voladora símbolo de Nueva Zelanda?",
+  "opciones": [
+   "tigre",
+   "camello",
+   "kiwi",
+   "ornitorrinco"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es kiwi.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2077",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué animal es el ave que da nombre a la moneda de Guatemala?",
+  "opciones": [
+   "quetzal",
+   "canguro",
+   "morsa",
+   "buitre"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es quetzal.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2078",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué animal es el ave con los colores de la bandera cubana?",
+  "opciones": [
+   "koala",
+   "tocororo",
+   "equidna",
+   "nutria"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es tocororo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2079",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué animal es el cetáceo que se orienta por ecolocalización y salta?",
+  "opciones": [
+   "cangrejo ermitaño",
+   "luciérnaga",
+   "delfín",
+   "halcón peregrino"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es delfín.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2080",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué animal es el delfínido blanco y negro?",
+  "opciones": [
+   "pulga",
+   "orca",
+   "león",
+   "anaconda"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es orca.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2081",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué animal es el cetáceo con un largo colmillo en espiral?",
+  "opciones": [
+   "murciélago",
+   "narval",
+   "quetzal",
+   "polilla"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es narval.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2082",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué animal es el pinnípedo de grandes colmillos?",
+  "opciones": [
+   "abeja",
+   "mantis religiosa",
+   "morsa",
+   "gorila"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es morsa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2083",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué animal es el mamífero acuático herbívoro de ríos y costas cubanas?",
+  "opciones": [
+   "manatí",
+   "pavo real",
+   "capibara",
+   "gusano de seda"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es manatí.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2084",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué animal es el mamífero acuático que come peces y vive en madrigueras?",
+  "opciones": [
+   "nutria",
+   "cocodrilo marino",
+   "lombriz de tierra",
+   "murciélago"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es nutria.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2085",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué animal es el animal semiacuático africano de enorme boca?",
+  "opciones": [
+   "oso hormiguero",
+   "loro",
+   "almiquí",
+   "hipopótamo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es hipopótamo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2086",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué animal es el gran herbívoro con cuerno en la nariz?",
+  "opciones": [
+   "cangrejo ermitaño",
+   "pulga",
+   "koala",
+   "rinoceronte"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es rinoceronte.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2087",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué animal es el équido de rayas?",
+  "opciones": [
+   "delfín",
+   "cangrejo ermitaño",
+   "albatros",
+   "cebra"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es cebra.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2088",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué animal es el primate más grande?",
+  "opciones": [
+   "gorila",
+   "elefante africano",
+   "piraña",
+   "cigarra"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es gorila.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2089",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué animal es el simio africano que usa herramientas?",
+  "opciones": [
+   "chimpancé",
+   "capibara",
+   "renacuajo",
+   "lémur"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es chimpancé.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2090",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué animal es el gran simio rojizo de Borneo y Sumatra?",
+  "opciones": [
+   "pavo real",
+   "llama",
+   "orangután",
+   "renacuajo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es orangután.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2091",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué animal es el primate propio de Madagascar?",
+  "opciones": [
+   "okapi",
+   "pavo real",
+   "lémur",
+   "manatí"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es lémur.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2092",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué animal es el felino que vive en manadas y lleva melena?",
+  "opciones": [
+   "búho",
+   "lombriz de tierra",
+   "pavo real",
+   "león"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es león.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2093",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué animal es el felino más grande, de rayas?",
+  "opciones": [
+   "tocororo",
+   "narval",
+   "tigre",
+   "albatros"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es tigre.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2094",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué animal es el mayor felino de América?",
+  "opciones": [
+   "mantis religiosa",
+   "renacuajo",
+   "bisonte",
+   "jaguar"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es jaguar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2095",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué animal es el carnívoro africano cuya voz parece risa?",
+  "opciones": [
+   "kiwi",
+   "hiena",
+   "yak",
+   "flamenco"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es hiena.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2096",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué animal es el pequeño animal que vigila erguido sobre dos patas?",
+  "opciones": [
+   "cocodrilo marino",
+   "morsa",
+   "guepardo",
+   "suricata"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es suricata.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2097",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué animal es el mamífero de lengua larguísima que come hormigas?",
+  "opciones": [
+   "oso hormiguero",
+   "hiena",
+   "hipopótamo",
+   "pájaro carpintero"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es oso hormiguero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2098",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué animal es el mamífero que excava galerías y ve muy poco?",
+  "opciones": [
+   "calamar gigante",
+   "sanguijuela",
+   "topo",
+   "esponja"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es topo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2099",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué animal es el roedor cubano que trepa a los árboles?",
+  "opciones": [
+   "jutía",
+   "hipopótamo",
+   "oso hormiguero",
+   "rinoceronte"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es jutía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-2100",
+  "categoria": "Animales",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué animal es el raro insectívoro cubano de hocico largo?",
+  "opciones": [
+   "oso polar",
+   "jirafa",
+   "almiquí",
+   "estrella de mar"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es almiquí.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-3001",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal maúlla?",
+  "opciones": [
+   "Gallo",
+   "Gato",
+   "Vaca",
+   "Elefante"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Gato.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-3002",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal ladra?",
+  "opciones": [
+   "Perro",
+   "Elefante",
+   "Mariposa",
+   "Vaca"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Perro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-3003",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal muge?",
+  "opciones": [
+   "Elefante",
+   "Caballo",
+   "Vaca",
+   "Perro"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Vaca.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-3004",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal relincha?",
+  "opciones": [
+   "Caballo",
+   "Perro",
+   "Gallo",
+   "Caracol"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Caballo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-3005",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal tiene trompa larga y grandes orejas?",
+  "opciones": [
+   "Perro",
+   "Elefante",
+   "León",
+   "Rana"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Elefante.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-3006",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal es conocido como el rey de la selva?",
+  "opciones": [
+   "Gato",
+   "León",
+   "Caballo",
+   "Gallo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es León.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-3007",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal de granja canta al amanecer?",
+  "opciones": [
+   "Gallo",
+   "Elefante",
+   "León",
+   "Gato"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Gallo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-3008",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué insecto teje capullo y luego vuela con alas de colores?",
+  "opciones": [
+   "Gato",
+   "León",
+   "Mariposa",
+   "Elefante"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Mariposa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-3009",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal lleva su casa a cuestas y deja un rastro de baba?",
+  "opciones": [
+   "Gato",
+   "Caracol",
+   "Caballo",
+   "Gallo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Caracol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ANI-3010",
+  "categoria": "Animales",
+  "dificultad": "facil",
+  "pregunta": "¿Qué animal salta, croa y vive cerca del agua?",
+  "opciones": [
+   "León",
+   "Elefante",
+   "Rana",
+   "Caballo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Rana.",
+  "imagen": null,
+  "fuente": ""
+ }
+]

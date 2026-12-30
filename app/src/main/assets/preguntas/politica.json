@@ -1,0 +1,3442 @@
+[
+ {
+  "id": "POL-0001",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué significa que un Estado sea una república?",
+  "opciones": [
+   "Que el jefe de Estado no accede al cargo por herencia monárquica",
+   "Que no tiene leyes",
+   "Que no celebra elecciones nunca",
+   "Que carece de instituciones"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "En una república la jefatura del Estado no es hereditaria como en una monarquía.",
+  "imagen": null,
+  "fuente": "Encyclopaedia Britannica"
+ },
+ {
+  "id": "POL-0002",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué poder del Estado suele encargarse de interpretar las leyes y resolver litigios?",
+  "opciones": [
+   "Ejecutivo",
+   "Legislativo",
+   "Judicial",
+   "Electoral exclusivamente"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "El poder judicial administra justicia e interpreta el derecho.",
+  "imagen": null,
+  "fuente": "Constituciones y teoría del Estado"
+ },
+ {
+  "id": "POL-0003",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué documento establece normalmente la organización fundamental y los derechos de un Estado?",
+  "opciones": [
+   "Presupuesto anual",
+   "Constitución",
+   "Censo",
+   "Tratado comercial privado"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La constitución establece las reglas fundamentales del Estado.",
+  "imagen": null,
+  "fuente": "International IDEA"
+ },
+ {
+  "id": "POL-5001",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año se aprobó la Constitución de los Estados Unidos?",
+  "opciones": [
+   "1776",
+   "1804",
+   "1787",
+   "1812"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "Respuesta: 1787.",
+  "imagen": null,
+  "fuente": null
+ },
+ {
+  "id": "POL-5002",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Cómo se llama la forma de gobierno encabezada por un rey o reina?",
+  "opciones": [
+   "República",
+   "Teocracia",
+   "Anarquía",
+   "Monarquía"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "Respuesta: Monarquía.",
+  "imagen": null,
+  "fuente": null
+ },
+ {
+  "id": "POL-1001",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: forma de gobierno sin monarca, con jefatura del Estado no hereditaria?",
+  "opciones": [
+   "impuesto",
+   "Mahatma Gandhi",
+   "Juan Domingo Perón",
+   "república"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es república.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1002",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: sistema con rey cuyo poder está limitado y gobierna el ejecutivo apoyado por el parlamento?",
+  "opciones": [
+   "veto",
+   "Fidel Castro",
+   "monarquía parlamentaria",
+   "Sirimavo Bandaranaike"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es monarquía parlamentaria.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1003",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: sistema en que el rey concentra todos los poderes?",
+  "opciones": [
+   "monarquía absoluta",
+   "Estado de derecho",
+   "Mijaíl Gorbachov",
+   "Solón"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es monarquía absoluta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1004",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: sistema en que los ciudadanos deciden sin representantes?",
+  "opciones": [
+   "democracia directa",
+   "veto",
+   "Estado unitario",
+   "teocracia"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es democracia directa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1005",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: sistema en que los ciudadanos eligen a quienes deciden?",
+  "opciones": [
+   "república",
+   "Mao Zedong",
+   "neutralidad",
+   "democracia representativa"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es democracia representativa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1006",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: régimen que concentra el poder sin controles efectivos?",
+  "opciones": [
+   "Pericles",
+   "impuesto",
+   "enmienda",
+   "dictadura"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es dictadura.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1007",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: gobierno ejercido por autoridades religiosas?",
+  "opciones": [
+   "referéndum",
+   "teocracia",
+   "António Guterres",
+   "Aristóteles"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es teocracia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1008",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: gobierno de unos pocos?",
+  "opciones": [
+   "democracia directa",
+   "oligarquía",
+   "monarquía parlamentaria",
+   "Charles de Gaulle"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es oligarquía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1009",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: gobierno de una nobleza considerada la mejor?",
+  "opciones": [
+   "Alexis de Tocqueville",
+   "Getúlio Vargas",
+   "oligarquía",
+   "aristocracia"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es aristocracia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1010",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: ausencia de autoridad estatal?",
+  "opciones": [
+   "consulado",
+   "separación de poderes",
+   "Estado unitario",
+   "anarquía"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es anarquía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1011",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: organización que reparte la soberanía entre un centro y estados miembros?",
+  "opciones": [
+   "federalismo",
+   "Karl Marx",
+   "golpe de Estado",
+   "monarquía parlamentaria"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es federalismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1012",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: Estado con un solo centro de poder legislativo soberano?",
+  "opciones": [
+   "Salvador Allende",
+   "Estado unitario",
+   "oligarquía",
+   "Ho Chi Minh"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Estado unitario.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1013",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: unión de Estados que conservan su soberanía?",
+  "opciones": [
+   "dictadura",
+   "presupuesto",
+   "poder judicial",
+   "confederación"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es confederación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1014",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: norma suprema de un Estado?",
+  "opciones": [
+   "Estado unitario",
+   "quórum",
+   "democracia directa",
+   "Constitución"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Constitución.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1015",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: poder que elabora las leyes?",
+  "opciones": [
+   "Platón",
+   "separación de poderes",
+   "poder legislativo",
+   "U Thant"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es poder legislativo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1016",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: poder que ejecuta las leyes y administra?",
+  "opciones": [
+   "Thomas Jefferson",
+   "quórum",
+   "John Stuart Mill",
+   "poder ejecutivo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es poder ejecutivo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1017",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: poder que juzga e interpreta las leyes en los casos?",
+  "opciones": [
+   "Charles de Gaulle",
+   "Estado de derecho",
+   "poder judicial",
+   "Nicolás Maquiavelo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es poder judicial.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1018",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: principio que divide las funciones del Estado para limitarlas?",
+  "opciones": [
+   "soberanía",
+   "separación de poderes",
+   "Aristóteles",
+   "Platón"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es separación de poderes.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1019",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: asamblea que representa y legisla?",
+  "opciones": [
+   "embajada",
+   "parlamento",
+   "oligarquía",
+   "Solón"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es parlamento.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1020",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: parlamento dividido en dos cámaras?",
+  "opciones": [
+   "bicameralismo",
+   "George Washington",
+   "Benito Juárez",
+   "Jean-Jacques Rousseau"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es bicameralismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1021",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: derecho de voto de todos los adultos sin distinción de clase o sexo?",
+  "opciones": [
+   "Abraham Lincoln",
+   "sufragio universal",
+   "Juan Domingo Perón",
+   "José de San Martín"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es sufragio universal.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1022",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: consulta en que el pueblo aprueba o rechaza una propuesta?",
+  "opciones": [
+   "referéndum",
+   "Sirimavo Bandaranaike",
+   "Salvador Allende",
+   "Benito Juárez"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es referéndum.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1023",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: lista de personas con derecho a votar?",
+  "opciones": [
+   "censo electoral",
+   "Sirimavo Bandaranaike",
+   "ciudadanía",
+   "U Thant"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es censo electoral.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1024",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: no participar en una votación?",
+  "opciones": [
+   "consulado",
+   "abstención",
+   "censo electoral",
+   "confederación"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es abstención.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1025",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: más de la mitad de los miembros de un órgano?",
+  "opciones": [
+   "mayoría absoluta",
+   "oligarquía",
+   "promulgación",
+   "Benito Juárez"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es mayoría absoluta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1026",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: número mínimo de asistentes para que un órgano decida?",
+  "opciones": [
+   "teocracia",
+   "Platón",
+   "Estado unitario",
+   "quórum"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es quórum.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1027",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: modificación de un texto legal?",
+  "opciones": [
+   "Margaret Thatcher",
+   "John F. Kennedy",
+   "enmienda",
+   "confederación"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es enmienda.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1028",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: acto solemne que da a conocer una ley aprobada para su cumplimiento?",
+  "opciones": [
+   "promulgación",
+   "dictadura",
+   "poder judicial",
+   "Salvador Allende"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es promulgación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1029",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: facultad de impedir la aprobación de una decisión?",
+  "opciones": [
+   "Tomás Estrada Palma",
+   "Alexis de Tocqueville",
+   "poder judicial",
+   "veto"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es veto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1030",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: perdón legal que borra ciertos delitos?",
+  "opciones": [
+   "amnistía",
+   "António Guterres",
+   "Ellen Johnson Sirleaf",
+   "Fidel Castro"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es amnistía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1031",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: perdón de la pena a una persona concreta?",
+  "opciones": [
+   "indulto",
+   "Trygve Lie",
+   "Ho Chi Minh",
+   "ciudadanía"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es indulto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1032",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: acuerdo formal entre Estados?",
+  "opciones": [
+   "consulado",
+   "armisticio",
+   "tratado",
+   "federalismo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es tratado.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1033",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: representación diplomática principal en otro país?",
+  "opciones": [
+   "democracia representativa",
+   "Charles de Gaulle",
+   "embajada",
+   "oligarquía"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es embajada.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1034",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término político corresponde a: oficina que atiende a nacionales en el extranjero?",
+  "opciones": [
+   "neutralidad",
+   "Trygve Lie",
+   "consulado",
+   "poder judicial"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es consulado.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1035",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término político corresponde a: poder supremo de un Estado sobre su territorio?",
+  "opciones": [
+   "Winston Churchill",
+   "poder legislativo",
+   "soberanía",
+   "Tomás Moro"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es soberanía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1036",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término político corresponde a: condición que otorga derechos políticos en un Estado?",
+  "opciones": [
+   "confederación",
+   "ciudadanía",
+   "Benito Juárez",
+   "tratado"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es ciudadanía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1037",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término político corresponde a: plan anual de ingresos y gastos públicos?",
+  "opciones": [
+   "Estado de derecho",
+   "habeas corpus",
+   "Angela Merkel",
+   "presupuesto"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es presupuesto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1038",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término político corresponde a: pago obligatorio para sostener el gasto público?",
+  "opciones": [
+   "Pericles",
+   "impuesto",
+   "Mao Zedong",
+   "Constitución"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es impuesto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1039",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término político corresponde a: división administrativa local básica?",
+  "opciones": [
+   "municipio",
+   "Karl Marx",
+   "Fidel Castro",
+   "Ho Chi Minh"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es municipio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1040",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término político corresponde a: toma ilegal y repentina del poder?",
+  "opciones": [
+   "impuesto",
+   "golpe de Estado",
+   "U Thant",
+   "sufragio universal"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es golpe de Estado.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1041",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término político corresponde a: dominio de un país sobre territorios ajenos?",
+  "opciones": [
+   "John F. Kennedy",
+   "Charles de Gaulle",
+   "colonialismo",
+   "Otto von Bismarck"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es colonialismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1042",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término político corresponde a: no participar en una guerra entre otros?",
+  "opciones": [
+   "confederación",
+   "neutralidad",
+   "José de San Martín",
+   "George Washington"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es neutralidad.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1043",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término político corresponde a: acuerdo para suspender hostilidades?",
+  "opciones": [
+   "Augusto",
+   "aristocracia",
+   "armisticio",
+   "dictadura"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es armisticio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1044",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término político corresponde a: principio de que gobernantes y gobernados están sujetos a la ley?",
+  "opciones": [
+   "Karl Marx",
+   "Salvador Allende",
+   "colonialismo",
+   "Estado de derecho"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Estado de derecho.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1045",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término político corresponde a: garantía contra la detención ilegal?",
+  "opciones": [
+   "municipio",
+   "colonialismo",
+   "habeas corpus",
+   "Abraham Lincoln"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es habeas corpus.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1046",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue el primer presidente de los Estados Unidos?",
+  "opciones": [
+   "George Washington",
+   "neutralidad",
+   "U Thant",
+   "Otto von Bismarck"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es George Washington.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1047",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Quién presidía Estados Unidos durante la Guerra de Secesión?",
+  "opciones": [
+   "Ho Chi Minh",
+   "poder ejecutivo",
+   "Abraham Lincoln",
+   "bicameralismo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Abraham Lincoln.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1048",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Quién impulsó el New Deal?",
+  "opciones": [
+   "Franklin D. Roosevelt",
+   "Kofi Annan",
+   "neutralidad",
+   "Augusto"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Franklin D. Roosevelt.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1049",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Quién presidía Estados Unidos durante la Crisis de los Misiles?",
+  "opciones": [
+   "Fidel Castro",
+   "ciudadanía",
+   "Mao Zedong",
+   "John F. Kennedy"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es John F. Kennedy.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1050",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió el gobierno británico durante la mayor parte de la Segunda Guerra Mundial?",
+  "opciones": [
+   "Winston Churchill",
+   "Abraham Lincoln",
+   "Trygve Lie",
+   "John F. Kennedy"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Winston Churchill.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1051",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fundó la Quinta República francesa como su primer presidente?",
+  "opciones": [
+   "Charles de Gaulle",
+   "Pericles",
+   "oligarquía",
+   "separación de poderes"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Charles de Gaulle.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1052",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Quién promulgó el Código Civil francés de 1804?",
+  "opciones": [
+   "Ho Chi Minh",
+   "Vladímir Lenin",
+   "Napoleón Bonaparte",
+   "Augusto"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Napoleón Bonaparte.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1053",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es llamado el Libertador de varios países sudamericanos?",
+  "opciones": [
+   "tratado",
+   "Patrice Lumumba",
+   "Simón Bolívar",
+   "Augusto"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Simón Bolívar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1054",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Quién proclamó la independencia del Perú en 1821?",
+  "opciones": [
+   "Abraham Lincoln",
+   "Aristóteles",
+   "Franklin D. Roosevelt",
+   "José de San Martín"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es José de San Martín.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1055",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dio el Grito de Dolores?",
+  "opciones": [
+   "golpe de Estado",
+   "Mahatma Gandhi",
+   "Miguel Hidalgo",
+   "Montesquieu"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Miguel Hidalgo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1056",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue el presidente mexicano asociado a las Leyes de Reforma?",
+  "opciones": [
+   "Benito Juárez",
+   "Salvador Allende",
+   "Margaret Thatcher",
+   "referéndum"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Benito Juárez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1057",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue el primer presidente de la República en Armas de Cuba?",
+  "opciones": [
+   "parlamento",
+   "Carlos Manuel de Céspedes",
+   "embajada",
+   "Thomas Jefferson"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Carlos Manuel de Céspedes.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1058",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue el primer presidente de la República de Cuba en 1902?",
+  "opciones": [
+   "Julio César",
+   "Tomás Estrada Palma",
+   "separación de poderes",
+   "poder legislativo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Tomás Estrada Palma.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1059",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Quién encabezó la Revolución cubana que triunfó en 1959?",
+  "opciones": [
+   "Fidel Castro",
+   "Václav Havel",
+   "Simón Bolívar",
+   "Kofi Annan"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Fidel Castro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1060",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue el primer presidente negro de Sudáfrica?",
+  "opciones": [
+   "confederación",
+   "Getúlio Vargas",
+   "Nelson Mandela",
+   "Thomas Jefferson"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Nelson Mandela.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1061",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Quién lideró la resistencia no violenta por la independencia de la India?",
+  "opciones": [
+   "Sirimavo Bandaranaike",
+   "Constitución",
+   "Mahatma Gandhi",
+   "enmienda"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Mahatma Gandhi.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1062",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue el primer jefe de gobierno de la India independiente?",
+  "opciones": [
+   "Jawaharlal Nehru",
+   "aristocracia",
+   "Nicolás Maquiavelo",
+   "Augusto"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Jawaharlal Nehru.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1063",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Quién proclamó la República Popular China?",
+  "opciones": [
+   "anarquía",
+   "Mao Zedong",
+   "promulgación",
+   "Aristóteles"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Mao Zedong.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1064",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Quién encabezó el primer gobierno soviético?",
+  "opciones": [
+   "Angela Merkel",
+   "Benito Juárez",
+   "Vladímir Lenin",
+   "monarquía absoluta"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Vladímir Lenin.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1065",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue el último dirigente de la Unión Soviética?",
+  "opciones": [
+   "Mao Zedong",
+   "Mijaíl Gorbachov",
+   "Ellen Johnson Sirleaf",
+   "presupuesto"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Mijaíl Gorbachov.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1066",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue la primera mujer al frente del gobierno británico?",
+  "opciones": [
+   "quórum",
+   "Margaret Thatcher",
+   "Montesquieu",
+   "Vladímir Lenin"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Margaret Thatcher.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1067",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue la primera mujer canciller de Alemania?",
+  "opciones": [
+   "Miguel Hidalgo",
+   "Tomás Estrada Palma",
+   "Angela Merkel",
+   "Tomás Moro"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Angela Merkel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1068",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue el primer canciller del Imperio alemán?",
+  "opciones": [
+   "Otto von Bismarck",
+   "Getúlio Vargas",
+   "mayoría absoluta",
+   "Jawaharlal Nehru"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Otto von Bismarck.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1069",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién proclamó la independencia de Vietnam en 1945?",
+  "opciones": [
+   "Ho Chi Minh",
+   "embajada",
+   "Simón Bolívar",
+   "quórum"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Ho Chi Minh.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1070",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién presidía Chile cuando ocurrió el golpe de 1973?",
+  "opciones": [
+   "U Thant",
+   "Ho Chi Minh",
+   "Václav Havel",
+   "Salvador Allende"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Salvador Allende.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1071",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién encabezó el Estado Novo en Brasil?",
+  "opciones": [
+   "Margaret Thatcher",
+   "Mao Zedong",
+   "anarquía",
+   "Getúlio Vargas"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Getúlio Vargas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1072",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fundó en Argentina el movimiento justicialista?",
+  "opciones": [
+   "Thomas Hobbes",
+   "Margaret Thatcher",
+   "Pericles",
+   "Juan Domingo Perón"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Juan Domingo Perón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1073",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue el líder destacado de la revolución haitiana antes de 1803?",
+  "opciones": [
+   "Toussaint Louverture",
+   "dictadura",
+   "George Washington",
+   "Fidel Castro"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Toussaint Louverture.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1074",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue asesinado en los idus de marzo?",
+  "opciones": [
+   "Julio César",
+   "mayoría absoluta",
+   "municipio",
+   "Patrice Lumumba"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Julio César.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1075",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue el primer emperador romano?",
+  "opciones": [
+   "Salvador Allende",
+   "poder ejecutivo",
+   "Augusto",
+   "municipio"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Augusto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1076",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue la figura dirigente de la Atenas democrática del siglo V a. C.?",
+  "opciones": [
+   "Salvador Allende",
+   "Aristóteles",
+   "Pericles",
+   "Julio César"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Pericles.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1077",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién reformó las leyes de Atenas a comienzos del siglo VI a. C.?",
+  "opciones": [
+   "Otto von Bismarck",
+   "Simón Bolívar",
+   "Salvador Allende",
+   "Solón"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Solón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1078",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién teorizó la separación de poderes en «El espíritu de las leyes»?",
+  "opciones": [
+   "Jean-Jacques Rousseau",
+   "Nicolás Maquiavelo",
+   "Montesquieu",
+   "Augusto"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Montesquieu.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1079",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «El contrato social»?",
+  "opciones": [
+   "Tomás Estrada Palma",
+   "municipio",
+   "poder judicial",
+   "Jean-Jacques Rousseau"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Jean-Jacques Rousseau.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1080",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «Leviatán»?",
+  "opciones": [
+   "Pericles",
+   "Thomas Hobbes",
+   "separación de poderes",
+   "Getúlio Vargas"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Thomas Hobbes.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1081",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió los «Dos tratados sobre el gobierno civil»?",
+  "opciones": [
+   "embajada",
+   "Platón",
+   "monarquía parlamentaria",
+   "John Locke"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es John Locke.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1082",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «El príncipe»?",
+  "opciones": [
+   "Nicolás Maquiavelo",
+   "Trygve Lie",
+   "John Stuart Mill",
+   "Toussaint Louverture"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Nicolás Maquiavelo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1083",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió el diálogo «La república»?",
+  "opciones": [
+   "Franklin D. Roosevelt",
+   "José de San Martín",
+   "Platón",
+   "Napoleón Bonaparte"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Platón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1084",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió la «Política» y clasificó los regímenes?",
+  "opciones": [
+   "Aristóteles",
+   "John Stuart Mill",
+   "Ban Ki-moon",
+   "Alexis de Tocqueville"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Aristóteles.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1085",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «El capital»?",
+  "opciones": [
+   "Estado unitario",
+   "república",
+   "Karl Marx",
+   "Winston Churchill"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Karl Marx.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1086",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «Sobre la libertad»?",
+  "opciones": [
+   "Nelson Mandela",
+   "soberanía",
+   "Franklin D. Roosevelt",
+   "John Stuart Mill"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es John Stuart Mill.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1087",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «La democracia en América»?",
+  "opciones": [
+   "Václav Havel",
+   "Estado de derecho",
+   "Winston Churchill",
+   "Alexis de Tocqueville"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Alexis de Tocqueville.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1088",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién escribió «Utopía»?",
+  "opciones": [
+   "poder legislativo",
+   "Tomás Moro",
+   "Jawaharlal Nehru",
+   "George Washington"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Tomás Moro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1089",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue el redactor principal de la Declaración de Independencia estadounidense?",
+  "opciones": [
+   "José de San Martín",
+   "Thomas Jefferson",
+   "parlamento",
+   "monarquía absoluta"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Thomas Jefferson.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1090",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue el primer dirigente de la Ghana independiente?",
+  "opciones": [
+   "consulado",
+   "Franklin D. Roosevelt",
+   "Kwame Nkrumah",
+   "poder judicial"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Kwame Nkrumah.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1091",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue el primer jefe de gobierno del Congo independiente en 1960?",
+  "opciones": [
+   "Simón Bolívar",
+   "consulado",
+   "Patrice Lumumba",
+   "Margaret Thatcher"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Patrice Lumumba.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1092",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue la primera presidenta electa de un país africano (Liberia)?",
+  "opciones": [
+   "Trygve Lie",
+   "José de San Martín",
+   "Ellen Johnson Sirleaf",
+   "Thomas Jefferson"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Ellen Johnson Sirleaf.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1093",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue la primera mujer en ser primera ministra en el mundo?",
+  "opciones": [
+   "Benito Juárez",
+   "Sirimavo Bandaranaike",
+   "armisticio",
+   "Mao Zedong"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Sirimavo Bandaranaike.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1094",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue el segundo secretario general de la ONU?",
+  "opciones": [
+   "Ellen Johnson Sirleaf",
+   "Mao Zedong",
+   "Napoleón Bonaparte",
+   "Dag Hammarskjöld"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Dag Hammarskjöld.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1095",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue secretario general de la ONU de 1997 a 2006?",
+  "opciones": [
+   "Estado unitario",
+   "Kofi Annan",
+   "aristocracia",
+   "poder judicial"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Kofi Annan.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1096",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue el primer secretario general de la ONU?",
+  "opciones": [
+   "Trygve Lie",
+   "bicameralismo",
+   "amnistía",
+   "Dag Hammarskjöld"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Trygve Lie.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1097",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue el primer secretario general asiático de la ONU?",
+  "opciones": [
+   "Constitución",
+   "embajada",
+   "bicameralismo",
+   "U Thant"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es U Thant.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1098",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién sucedió a Kofi Annan al frente de la ONU?",
+  "opciones": [
+   "confederación",
+   "Ban Ki-moon",
+   "Napoleón Bonaparte",
+   "Aristóteles"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Ban Ki-moon.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1099",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién asumió como secretario general de la ONU en 2017?",
+  "opciones": [
+   "António Guterres",
+   "república",
+   "Estado unitario",
+   "Miguel Hidalgo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es António Guterres.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-1100",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue el primer presidente de la República Checa?",
+  "opciones": [
+   "Getúlio Vargas",
+   "promulgación",
+   "Ho Chi Minh",
+   "Václav Havel"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Václav Havel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2001",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: el órgano de la ONU donde todos los miembros tienen un voto?",
+  "opciones": [
+   "cumbre",
+   "inflación",
+   "Asamblea General",
+   "aguas territoriales"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Asamblea General.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2002",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: el órgano de la ONU con cinco miembros permanentes?",
+  "opciones": [
+   "Consejo de Seguridad",
+   "ministro",
+   "sistema mayoritario",
+   "defensor del pueblo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Consejo de Seguridad.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2003",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: el principal órgano judicial de la ONU, en La Haya?",
+  "opciones": [
+   "electorado",
+   "Sociedad de Naciones",
+   "Corte Internacional de Justicia",
+   "candidato"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Corte Internacional de Justicia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2004",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: la agencia de la ONU para la educación, la ciencia y la cultura?",
+  "opciones": [
+   "UNESCO",
+   "diputado",
+   "urna",
+   "CELAC"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es UNESCO.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2005",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: el fondo de la ONU para la infancia?",
+  "opciones": [
+   "diputado",
+   "UNICEF",
+   "canciller",
+   "Corte Internacional de Justicia"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es UNICEF.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2006",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: la agencia de la ONU dedicada a la salud?",
+  "opciones": [
+   "OMS",
+   "legislatura",
+   "Banco Mundial",
+   "gobernador"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es OMS.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2007",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: la agencia de la ONU para la alimentación y la agricultura?",
+  "opciones": [
+   "FAO",
+   "sociedad civil",
+   "Banco Mundial",
+   "Corte Internacional de Justicia"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es FAO.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2008",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: el organismo de la ONU sobre el trabajo?",
+  "opciones": [
+   "fiscal",
+   "propaganda",
+   "mayoría simple",
+   "OIT"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es OIT.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2009",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: la organización que regula el comercio mundial?",
+  "opciones": [
+   "código civil",
+   "Liga Árabe",
+   "OMC",
+   "CELAC"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es OMC.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2010",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: el organismo que presta a países con problemas de balanza de pagos?",
+  "opciones": [
+   "Banco Mundial",
+   "FMI",
+   "refugiado",
+   "ultimátum"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es FMI.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2011",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: la institución que financia proyectos de desarrollo?",
+  "opciones": [
+   "Movimiento de Países No Alineados",
+   "Liga Árabe",
+   "Banco Mundial",
+   "ASEAN"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Banco Mundial.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2012",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: la alianza militar atlántica fundada en 1949?",
+  "opciones": [
+   "defensor del pueblo",
+   "ALBA",
+   "OTAN",
+   "vacancia"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es OTAN.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2013",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: la organización de Estados americanos con sede en Washington?",
+  "opciones": [
+   "OEA",
+   "Unión Europea",
+   "presidente",
+   "ASEAN"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es OEA.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2014",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: la comunidad de Estados latinoamericanos y caribeños creada en 2011?",
+  "opciones": [
+   "candidato",
+   "CELAC",
+   "escudo nacional",
+   "mediación"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es CELAC.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2015",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: la alianza impulsada por Cuba y Venezuela en 2004?",
+  "opciones": [
+   "Movimiento de Países No Alineados",
+   "ALBA",
+   "juez",
+   "investidura"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es ALBA.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2016",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: la comunidad de países del Caribe?",
+  "opciones": [
+   "FAO",
+   "CARICOM",
+   "interinato",
+   "ultimátum"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es CARICOM.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2017",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: el bloque comercial fundado por Argentina, Brasil, Paraguay y Uruguay?",
+  "opciones": [
+   "senador",
+   "OMC",
+   "plebiscito",
+   "Mercosur"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Mercosur.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2018",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: el bloque europeo con Parlamento y moneda común en parte?",
+  "opciones": [
+   "investidura",
+   "bloqueo",
+   "senador",
+   "Unión Europea"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Unión Europea.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2019",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: la organización continental que sucedió a la OUA?",
+  "opciones": [
+   "privatización",
+   "proyecto de ley",
+   "Consejo de Seguridad",
+   "Unión Africana"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Unión Africana.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2020",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: la asociación de naciones del sudeste asiático?",
+  "opciones": [
+   "boleta",
+   "BRICS",
+   "alcalde",
+   "ASEAN"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es ASEAN.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2021",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: la organización de Estados árabes fundada en 1945?",
+  "opciones": [
+   "Liga Árabe",
+   "UNESCO",
+   "aguas territoriales",
+   "oposición"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Liga Árabe.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2022",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: la organización de países exportadores de petróleo?",
+  "opciones": [
+   "OIT",
+   "OPEP",
+   "constituyente",
+   "mayoría simple"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es OPEP.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2023",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: el grupo cuyas siglas empiezan por Brasil y Rusia?",
+  "opciones": [
+   "producto interno bruto",
+   "Mercosur",
+   "BRICS",
+   "Unión Europea"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es BRICS.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2024",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: el grupo nacido en Belgrado en 1961 al margen de los bloques?",
+  "opciones": [
+   "embajador",
+   "escaño",
+   "arancel",
+   "Movimiento de Países No Alineados"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Movimiento de Países No Alineados.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2025",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: la organización antecesora de la ONU?",
+  "opciones": [
+   "BRICS",
+   "Sociedad de Naciones",
+   "himno nacional",
+   "OTAN"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Sociedad de Naciones.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2026",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: la organización humanitaria fundada a partir de la idea de Henry Dunant?",
+  "opciones": [
+   "jurisprudencia",
+   "Asamblea General",
+   "Cruz Roja",
+   "BRICS"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Cruz Roja.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2027",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: el tribunal que juzga a individuos por genocidio?",
+  "opciones": [
+   "asilo político",
+   "Corte Penal Internacional",
+   "cumbre",
+   "decreto"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Corte Penal Internacional.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2028",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: quien ejerce la jefatura del Estado en una república?",
+  "opciones": [
+   "gabinete",
+   "candidato",
+   "extradición",
+   "presidente"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es presidente.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2029",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: quien encabeza el gobierno en un sistema parlamentario?",
+  "opciones": [
+   "canciller",
+   "interinato",
+   "primer ministro",
+   "coalición"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es primer ministro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2030",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: el nombre del jefe de gobierno en Alemania?",
+  "opciones": [
+   "embargo",
+   "himno nacional",
+   "canciller",
+   "sociedad civil"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es canciller.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2031",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: quien dirige una cartera del gobierno?",
+  "opciones": [
+   "ministro",
+   "aguas territoriales",
+   "primer ministro",
+   "FAO"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es ministro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2032",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: el conjunto de titulares de las carteras?",
+  "opciones": [
+   "libertad de expresión",
+   "refugiado",
+   "gabinete",
+   "aguas territoriales"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es gabinete.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2033",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: miembro de una cámara baja?",
+  "opciones": [
+   "Liga Árabe",
+   "diputado",
+   "refugiado",
+   "unanimidad"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es diputado.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2034",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término u organismo es: miembro de una cámara alta?",
+  "opciones": [
+   "defensor del pueblo",
+   "juez",
+   "senador",
+   "constituyente"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es senador.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2035",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término u organismo es: máxima autoridad de un municipio?",
+  "opciones": [
+   "bloqueo",
+   "segunda vuelta",
+   "OPEP",
+   "alcalde"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es alcalde.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2036",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término u organismo es: autoridad ejecutiva de una provincia o estado?",
+  "opciones": [
+   "censo de población",
+   "Banco Mundial",
+   "CARICOM",
+   "gobernador"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es gobernador.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2037",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término u organismo es: máximo representante diplomático ante otro país?",
+  "opciones": [
+   "BRICS",
+   "ASEAN",
+   "diputado",
+   "embajador"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es embajador.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2038",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término u organismo es: funcionario que protege a sus nacionales en una ciudad extranjera?",
+  "opciones": [
+   "cónsul",
+   "presidente",
+   "arancel",
+   "burocracia"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es cónsul.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2039",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término u organismo es: quien ejerce la acusación pública?",
+  "opciones": [
+   "extradición",
+   "plebiscito",
+   "fiscal",
+   "escaño"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es fiscal.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2040",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término u organismo es: quien dicta sentencia?",
+  "opciones": [
+   "juez",
+   "sistema mayoritario",
+   "refugiado",
+   "OPEP"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es juez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2041",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término u organismo es: quien vela por los derechos frente a la administración?",
+  "opciones": [
+   "defensor del pueblo",
+   "nacionalización",
+   "OTAN",
+   "diputado"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es defensor del pueblo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2042",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término u organismo es: persona propuesta para un cargo electivo?",
+  "opciones": [
+   "alcalde",
+   "candidato",
+   "sindicato",
+   "Banco Mundial"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es candidato.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2043",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término u organismo es: conjunto de quienes pueden votar?",
+  "opciones": [
+   "electorado",
+   "himno nacional",
+   "protocolo diplomático",
+   "plebiscito"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es electorado.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2044",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término u organismo es: recipiente donde se depositan las papeletas?",
+  "opciones": [
+   "decreto",
+   "ministro",
+   "sistema proporcional",
+   "urna"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es urna.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2045",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término u organismo es: papeleta en la que se marca el voto?",
+  "opciones": [
+   "escaño",
+   "OPEP",
+   "candidato",
+   "boleta"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es boleta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2046",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término u organismo es: recuento de los votos?",
+  "opciones": [
+   "Mercosur",
+   "escrutinio",
+   "escudo nacional",
+   "jurisprudencia"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es escrutinio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2047",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término u organismo es: más votos a favor que en contra?",
+  "opciones": [
+   "CARICOM",
+   "investidura",
+   "censo de población",
+   "mayoría simple"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es mayoría simple.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2048",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término u organismo es: proporción reforzada, como dos tercios?",
+  "opciones": [
+   "CARICOM",
+   "protocolo diplomático",
+   "mayoría cualificada",
+   "cónsul"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es mayoría cualificada.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2049",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término u organismo es: nueva votación entre los más votados?",
+  "opciones": [
+   "segunda vuelta",
+   "gabinete",
+   "sistema proporcional",
+   "partido político"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es segunda vuelta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2050",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término u organismo es: reparto de escaños según el porcentaje de votos?",
+  "opciones": [
+   "sistema proporcional",
+   "Sociedad de Naciones",
+   "nacionalización",
+   "decreto"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es sistema proporcional.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2051",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término u organismo es: sistema en que gana el escaño quien obtiene más votos?",
+  "opciones": [
+   "UNESCO",
+   "sistema mayoritario",
+   "bandera",
+   "capital administrativa"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es sistema mayoritario.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2052",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término u organismo es: puesto en un parlamento?",
+  "opciones": [
+   "senador",
+   "Corte Penal Internacional",
+   "escaño",
+   "BRICS"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es escaño.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2053",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término u organismo es: período de mandato de un parlamento?",
+  "opciones": [
+   "Unión Africana",
+   "reforma agraria",
+   "legislatura",
+   "Cruz Roja"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es legislatura.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2054",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término u organismo es: alianza de partidos para gobernar?",
+  "opciones": [
+   "juez",
+   "deuda pública",
+   "coalición",
+   "propaganda"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es coalición.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2055",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término u organismo es: fuerzas que no forman parte del gobierno?",
+  "opciones": [
+   "plebiscito",
+   "ley",
+   "oposición",
+   "OPEP"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es oposición.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2056",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término u organismo es: votación para retirar la confianza al gobierno?",
+  "opciones": [
+   "jurisprudencia",
+   "moción de censura",
+   "coalición",
+   "CARICOM"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es moción de censura.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2057",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término u organismo es: votación que da la confianza a un jefe de gobierno?",
+  "opciones": [
+   "inflación",
+   "sistema proporcional",
+   "investidura",
+   "Corte Penal Internacional"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es investidura.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2058",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término u organismo es: norma dictada por el poder ejecutivo?",
+  "opciones": [
+   "decreto",
+   "CELAC",
+   "UNESCO",
+   "CARICOM"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es decreto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2059",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término u organismo es: norma aprobada por el órgano legislativo?",
+  "opciones": [
+   "reforma agraria",
+   "ley",
+   "cónsul",
+   "mediación"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es ley.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2060",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término u organismo es: texto presentado para su debate y aprobación?",
+  "opciones": [
+   "FMI",
+   "asilo político",
+   "proyecto de ley",
+   "mayoría cualificada"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es proyecto de ley.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2061",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término u organismo es: norma que desarrolla los detalles de otra superior?",
+  "opciones": [
+   "moción de censura",
+   "asilo político",
+   "reglamento",
+   "mediación"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es reglamento.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2062",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término u organismo es: cuerpo legal sobre familia, bienes y contratos?",
+  "opciones": [
+   "código civil",
+   "libertad de expresión",
+   "nacionalización",
+   "candidato"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es código civil.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2063",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término u organismo es: cuerpo legal que define delitos y penas?",
+  "opciones": [
+   "CARICOM",
+   "investidura",
+   "interinato",
+   "código penal"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es código penal.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2064",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término u organismo es: criterio reiterado de los tribunales?",
+  "opciones": [
+   "boleta",
+   "juez",
+   "reforma agraria",
+   "jurisprudencia"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es jurisprudencia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2065",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término u organismo es: entrega de una persona a otro país que la reclama?",
+  "opciones": [
+   "urna",
+   "sociedad civil",
+   "plebiscito",
+   "extradición"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es extradición.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2066",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término u organismo es: protección que un Estado da a un perseguido?",
+  "opciones": [
+   "ALBA",
+   "aguas territoriales",
+   "segunda vuelta",
+   "asilo político"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es asilo político.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2067",
+  "categoria": "Política",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término u organismo es: persona que huye de su país por persecución o guerra?",
+  "opciones": [
+   "Corte Penal Internacional",
+   "embargo",
+   "refugiado",
+   "Asamblea General"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es refugiado.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2068",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término u organismo es: persona a la que ningún Estado reconoce como nacional?",
+  "opciones": [
+   "frontera",
+   "apátrida",
+   "censo de población",
+   "burocracia"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es apátrida.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2069",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término u organismo es: paso de una empresa privada a manos del Estado?",
+  "opciones": [
+   "proyecto de ley",
+   "censo de población",
+   "refugiado",
+   "nacionalización"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es nacionalización.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2070",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término u organismo es: paso de una empresa pública a manos particulares?",
+  "opciones": [
+   "partido político",
+   "privatización",
+   "interinato",
+   "juez"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es privatización.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2071",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término u organismo es: redistribución de la propiedad de la tierra?",
+  "opciones": [
+   "decreto",
+   "reforma agraria",
+   "escudo nacional",
+   "ultimátum"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es reforma agraria.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2072",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término u organismo es: medidas para cortar el comercio de un país?",
+  "opciones": [
+   "mayoría simple",
+   "apátrida",
+   "Asamblea General",
+   "bloqueo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es bloqueo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2073",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término u organismo es: prohibición de comerciar ciertos bienes con un Estado?",
+  "opciones": [
+   "deuda pública",
+   "oposición",
+   "embargo",
+   "escaño"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es embargo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2074",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término u organismo es: impuesto a las mercancías importadas?",
+  "opciones": [
+   "arancel",
+   "escudo nacional",
+   "deuda pública",
+   "sociedad civil"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es arancel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2075",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término u organismo es: subida generalizada de precios?",
+  "opciones": [
+   "jurisprudencia",
+   "partido político",
+   "inflación",
+   "gabinete"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es inflación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2076",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término u organismo es: dinero que debe el Estado?",
+  "opciones": [
+   "bandera",
+   "deuda pública",
+   "Corte Internacional de Justicia",
+   "legislatura"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es deuda pública.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2077",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término u organismo es: valor de lo producido en un país en un año?",
+  "opciones": [
+   "frontera",
+   "producto interno bruto",
+   "sistema mayoritario",
+   "alcalde"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es producto interno bruto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2078",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término u organismo es: recuento oficial de habitantes?",
+  "opciones": [
+   "censo de población",
+   "unanimidad",
+   "FMI",
+   "capital administrativa"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es censo de población.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2079",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término u organismo es: ciudad sede del gobierno?",
+  "opciones": [
+   "boleta",
+   "senador",
+   "vacancia",
+   "capital administrativa"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es capital administrativa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2080",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término u organismo es: canción que simboliza a un país?",
+  "opciones": [
+   "plebiscito",
+   "himno nacional",
+   "privatización",
+   "fiscal"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es himno nacional.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2081",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término u organismo es: emblema heráldico de un país?",
+  "opciones": [
+   "proyecto de ley",
+   "escudo nacional",
+   "senador",
+   "código penal"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es escudo nacional.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2082",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término u organismo es: paño con colores que identifica a una nación?",
+  "opciones": [
+   "proyecto de ley",
+   "asilo político",
+   "bandera",
+   "OMS"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es bandera.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2083",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término u organismo es: límite entre dos Estados?",
+  "opciones": [
+   "asilo político",
+   "OEA",
+   "partido político",
+   "frontera"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es frontera.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2084",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término u organismo es: franja de mar bajo soberanía costera?",
+  "opciones": [
+   "OMC",
+   "escrutinio",
+   "protocolo diplomático",
+   "aguas territoriales"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es aguas territoriales.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2085",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término u organismo es: reunión de jefes de Estado o de gobierno?",
+  "opciones": [
+   "Corte Internacional de Justicia",
+   "cumbre",
+   "OPEP",
+   "extradición"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es cumbre.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2086",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término u organismo es: reglas de ceremonia entre Estados?",
+  "opciones": [
+   "constituyente",
+   "OTAN",
+   "protocolo diplomático",
+   "escaño"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es protocolo diplomático.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2087",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término u organismo es: exigencia final con plazo?",
+  "opciones": [
+   "censo de población",
+   "ultimátum",
+   "fiscal",
+   "Corte Penal Internacional"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es ultimátum.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2088",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término u organismo es: intervención de un tercero para resolver un conflicto?",
+  "opciones": [
+   "mediación",
+   "ministro",
+   "electorado",
+   "alcalde"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es mediación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2089",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término u organismo es: consulta popular sobre una cuestión de soberanía o mandato?",
+  "opciones": [
+   "FMI",
+   "derogación",
+   "plebiscito",
+   "refugiado"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es plebiscito.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2090",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término u organismo es: asamblea elegida para redactar la norma suprema?",
+  "opciones": [
+   "constituyente",
+   "proyecto de ley",
+   "asilo político",
+   "bloqueo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es constituyente.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2091",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término u organismo es: dejar sin efecto una norma?",
+  "opciones": [
+   "OPEP",
+   "fiscal",
+   "derogación",
+   "aguas territoriales"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es derogación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2092",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término u organismo es: situación de un cargo sin titular?",
+  "opciones": [
+   "escrutinio",
+   "vacancia",
+   "capital administrativa",
+   "sindicato"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es vacancia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2093",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término u organismo es: ejercicio temporal de un cargo?",
+  "opciones": [
+   "sistema mayoritario",
+   "interinato",
+   "bloqueo",
+   "escaño"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es interinato.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2094",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término u organismo es: aparato de funcionarios y trámites?",
+  "opciones": [
+   "código civil",
+   "senador",
+   "burocracia",
+   "capital administrativa"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es burocracia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2095",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término u organismo es: conjunto de organizaciones ciudadanas fuera del Estado?",
+  "opciones": [
+   "vacancia",
+   "sociedad civil",
+   "primer ministro",
+   "senador"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es sociedad civil.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2096",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término u organismo es: organización que defiende a los trabajadores?",
+  "opciones": [
+   "cumbre",
+   "UNESCO",
+   "himno nacional",
+   "sindicato"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es sindicato.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2097",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término u organismo es: organización que busca gobernar mediante un programa?",
+  "opciones": [
+   "defensor del pueblo",
+   "partido político",
+   "moción de censura",
+   "libertad de expresión"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es partido político.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2098",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término u organismo es: difusión de ideas para influir en la opinión?",
+  "opciones": [
+   "alcalde",
+   "propaganda",
+   "Sociedad de Naciones",
+   "FMI"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es propaganda.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2099",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término u organismo es: derecho a manifestar opiniones?",
+  "opciones": [
+   "inflación",
+   "libertad de expresión",
+   "investidura",
+   "burocracia"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es libertad de expresión.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-2100",
+  "categoria": "Política",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término u organismo es: acuerdo de todos sin ningún voto en contra?",
+  "opciones": [
+   "censo de población",
+   "unanimidad",
+   "senador",
+   "ley"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es unanimidad.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-3001",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llama la persona que gobierna un municipio en muchos países?",
+  "opciones": [
+   "La bandera",
+   "Reina",
+   "Alcalde",
+   "Papa"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Alcalde.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-3002",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué acción realiza un ciudadano en las urnas?",
+  "opciones": [
+   "Votar",
+   "Himno",
+   "Reina",
+   "Alcalde"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Votar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-3003",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Cuáles son las siglas de la Organización de las Naciones Unidas?",
+  "opciones": [
+   "Capital",
+   "ONU",
+   "Himno",
+   "La bandera"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es ONU.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-3004",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué símbolo de tela representa a un país?",
+  "opciones": [
+   "Nueva York",
+   "La bandera",
+   "Alcalde",
+   "Himno"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es La bandera.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-3005",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿En qué ciudad está la sede principal de la ONU?",
+  "opciones": [
+   "ONU",
+   "La bandera",
+   "Nueva York",
+   "Pasaporte"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Nueva York.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-3006",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llama la ciudad principal donde reside el gobierno de un país?",
+  "opciones": [
+   "ONU",
+   "Capital",
+   "Pasaporte",
+   "Reina"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Capital.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-3007",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué canto oficial representa a una nación?",
+  "opciones": [
+   "Alcalde",
+   "Papa",
+   "Nueva York",
+   "Himno"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Himno.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-3008",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Qué título lleva el jefe de la Iglesia católica y del Estado Vaticano?",
+  "opciones": [
+   "Votar",
+   "Papa",
+   "Himno",
+   "Nueva York"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Papa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-3009",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llama la mujer que encabeza una monarquía?",
+  "opciones": [
+   "Votar",
+   "Alcalde",
+   "Papa",
+   "Reina"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Reina.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "POL-3010",
+  "categoria": "Política",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llama el documento que identifica a un viajero en otro país?",
+  "opciones": [
+   "Himno",
+   "Pasaporte",
+   "Alcalde",
+   "Papa"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Pasaporte.",
+  "imagen": null,
+  "fuente": ""
+ }
+]

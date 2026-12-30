@@ -1,0 +1,3410 @@
+[
+ {
+  "id": "FIS-0001",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la unidad de fuerza en el Sistema Internacional?",
+  "opciones": [
+   "Julio",
+   "Vatio",
+   "Newton",
+   "Pascal"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La fuerza se mide en newtons.",
+  "imagen": null,
+  "fuente": "BIPM, Sistema Internacional de Unidades"
+ },
+ {
+  "id": "FIS-0002",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué planeta es conocido como el planeta rojo?",
+  "opciones": [
+   "Venus",
+   "Marte",
+   "Júpiter",
+   "Mercurio"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "El óxido de hierro de su superficie le da a Marte su apariencia rojiza.",
+  "imagen": null,
+  "fuente": "NASA Solar System Exploration"
+ },
+ {
+  "id": "FIS-0003",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué fenómeno explica que la luz cambie de dirección al pasar de un medio a otro?",
+  "opciones": [
+   "Reflexión",
+   "Refracción",
+   "Difracción exclusivamente",
+   "Fisión"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La refracción es el cambio de dirección de una onda al cambiar de medio.",
+  "imagen": null,
+  "fuente": "OpenStax Physics"
+ },
+ {
+  "id": "FIS-5001",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el planeta más cercano al Sol?",
+  "opciones": [
+   "Mercurio",
+   "Venus",
+   "Marte",
+   "Tierra"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "Respuesta: Mercurio.",
+  "imagen": null,
+  "fuente": null
+ },
+ {
+  "id": "FIS-1001",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: magnitud que se mide en newtons?",
+  "opciones": [
+   "fuerza",
+   "aislante",
+   "corriente eléctrica",
+   "supernova"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es fuerza.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1002",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: magnitud que se mide en julios?",
+  "opciones": [
+   "eclipse lunar",
+   "Europa",
+   "estrella de neutrones",
+   "energía"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es energía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1003",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: magnitud que se mide en vatios?",
+  "opciones": [
+   "enana blanca",
+   "eclipse lunar",
+   "potencia",
+   "flujo magnético"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es potencia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1004",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: magnitud que se mide en pascales?",
+  "opciones": [
+   "constelación",
+   "ebullición",
+   "gravedad",
+   "presión"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es presión.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1005",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: magnitud que se mide en hercios?",
+  "opciones": [
+   "frecuencia",
+   "Próxima Centauri",
+   "corriente eléctrica",
+   "calor"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es frecuencia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1006",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: magnitud que se mide en culombios?",
+  "opciones": [
+   "fotón",
+   "flujo magnético",
+   "enana blanca",
+   "carga eléctrica"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es carga eléctrica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1007",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: magnitud que se mide en voltios?",
+  "opciones": [
+   "refracción",
+   "constelación",
+   "Plutón",
+   "tensión eléctrica"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es tensión eléctrica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1008",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: magnitud que se mide en amperios?",
+  "opciones": [
+   "isótopo",
+   "capacitancia",
+   "meteoro",
+   "corriente eléctrica"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es corriente eléctrica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1009",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: magnitud que se mide en ohmios?",
+  "opciones": [
+   "cantidad de sustancia",
+   "resistencia eléctrica",
+   "peso",
+   "fotón"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es resistencia eléctrica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1010",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: magnitud cuya unidad del SI es el kelvin?",
+  "opciones": [
+   "fricción",
+   "Luna",
+   "solidificación",
+   "temperatura"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es temperatura.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1011",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: magnitud cuya unidad del SI es el kilogramo?",
+  "opciones": [
+   "solsticio",
+   "Ganimedes",
+   "reflexión",
+   "masa"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es masa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1012",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: magnitud cuya unidad del SI es el metro?",
+  "opciones": [
+   "Andrómeda",
+   "Titán",
+   "longitud",
+   "calor"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es longitud.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1013",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: magnitud cuya unidad del SI es el segundo?",
+  "opciones": [
+   "Saturno",
+   "cantidad de sustancia",
+   "tiempo",
+   "energía"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es tiempo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1014",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: magnitud que se mide en candelas?",
+  "opciones": [
+   "Próxima Centauri",
+   "sublimación",
+   "corriente eléctrica",
+   "intensidad luminosa"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es intensidad luminosa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1015",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: magnitud que se mide en moles?",
+  "opciones": [
+   "difracción",
+   "cantidad de sustancia",
+   "órbita",
+   "tiempo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es cantidad de sustancia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1016",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: magnitud que se mide en faradios?",
+  "opciones": [
+   "Plutón",
+   "capacitancia",
+   "ebullición",
+   "sublimación"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es capacitancia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1017",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: magnitud que se mide en webers?",
+  "opciones": [
+   "fisión nuclear",
+   "densidad",
+   "flujo magnético",
+   "velocidad"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es flujo magnético.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1018",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: distancia recorrida por unidad de tiempo con dirección?",
+  "opciones": [
+   "velocidad",
+   "trabajo",
+   "fisión nuclear",
+   "Ío"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es velocidad.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1019",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: cambio de velocidad por unidad de tiempo?",
+  "opciones": [
+   "Ganimedes",
+   "aceleración",
+   "meteoro",
+   "Plutón"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es aceleración.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1020",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: masa por unidad de volumen?",
+  "opciones": [
+   "fisión nuclear",
+   "sublimación",
+   "ebullición",
+   "densidad"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es densidad.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1021",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: fuerza con que la gravedad atrae un cuerpo?",
+  "opciones": [
+   "Sirio",
+   "dispersión de la luz",
+   "sublimación",
+   "peso"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es peso.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1022",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: tendencia de un cuerpo a mantener su estado de movimiento?",
+  "opciones": [
+   "calor",
+   "Urano",
+   "protón",
+   "inercia"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es inercia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1023",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: fuerza que se opone al deslizamiento entre superficies?",
+  "opciones": [
+   "radiación",
+   "fricción",
+   "conductor",
+   "gravedad"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es fricción.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1024",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: atracción entre cuerpos con masa?",
+  "opciones": [
+   "eclipse lunar",
+   "Ceres",
+   "Polaris",
+   "gravedad"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es gravedad.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1025",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: producto de la masa por la velocidad?",
+  "opciones": [
+   "Ganimedes",
+   "densidad",
+   "momento lineal",
+   "corriente eléctrica"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es momento lineal.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1026",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: energía transferida por una fuerza al desplazar un cuerpo?",
+  "opciones": [
+   "Fobos",
+   "trabajo",
+   "Polaris",
+   "velocidad"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es trabajo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1027",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: energía debida al movimiento?",
+  "opciones": [
+   "eco",
+   "galaxia",
+   "Urano",
+   "energía cinética"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es energía cinética.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1028",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: energía debida a la posición?",
+  "opciones": [
+   "amplitud",
+   "energía potencial",
+   "capacitancia",
+   "flujo magnético"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es energía potencial.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1029",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: energía transferida por diferencia de temperatura?",
+  "opciones": [
+   "calor",
+   "Sirio",
+   "solidificación",
+   "conducción"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es calor.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1030",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: transmisión de calor por contacto sin transporte de materia?",
+  "opciones": [
+   "conducción",
+   "Andrómeda",
+   "Ganimedes",
+   "Sirio"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es conducción.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1031",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: transmisión de calor por movimiento de un fluido?",
+  "opciones": [
+   "convección",
+   "Tritón",
+   "fricción",
+   "constelación"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es convección.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1032",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: transmisión de energía que no necesita medio material?",
+  "opciones": [
+   "calor",
+   "Tritón",
+   "radiación",
+   "trabajo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es radiación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1033",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: paso de sólido a líquido?",
+  "opciones": [
+   "fusión",
+   "empuje",
+   "longitud de onda",
+   "fuerza"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es fusión.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1034",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: paso de líquido a sólido?",
+  "opciones": [
+   "solidificación",
+   "dispersión de la luz",
+   "meteorito",
+   "calor"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es solidificación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1035",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: paso de gas a líquido?",
+  "opciones": [
+   "solsticio",
+   "calor",
+   "condensación",
+   "ebullición"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es condensación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1036",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: paso directo de sólido a gas?",
+  "opciones": [
+   "condensación",
+   "asteroide",
+   "unidad astronómica",
+   "sublimación"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es sublimación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1037",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: vaporización en toda la masa del líquido?",
+  "opciones": [
+   "potencia",
+   "capacitancia",
+   "ebullición",
+   "amplitud"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es ebullición.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1038",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: rebote de la luz en una superficie?",
+  "opciones": [
+   "velocidad",
+   "reflexión",
+   "cantidad de sustancia",
+   "fusión"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es reflexión.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1039",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: cambio de dirección de la luz al pasar de un medio a otro?",
+  "opciones": [
+   "constelación",
+   "Caronte",
+   "refracción",
+   "carga eléctrica"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es refracción.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1040",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: curvatura de las ondas al rodear obstáculos?",
+  "opciones": [
+   "difracción",
+   "temperatura",
+   "longitud",
+   "unidad astronómica"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es difracción.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1041",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: separación de la luz blanca en colores?",
+  "opciones": [
+   "refracción",
+   "eco",
+   "dispersión de la luz",
+   "radiación"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es dispersión de la luz.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1042",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: repetición de un sonido reflejado?",
+  "opciones": [
+   "eco",
+   "Fobos",
+   "tensión eléctrica",
+   "electrón"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es eco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1043",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: distancia entre dos crestas consecutivas?",
+  "opciones": [
+   "masa",
+   "velocidad",
+   "longitud de onda",
+   "ion"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es longitud de onda.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1044",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: máximo desplazamiento de una onda respecto al equilibrio?",
+  "opciones": [
+   "unidad astronómica",
+   "amplitud",
+   "Andrómeda",
+   "Polaris"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es amplitud.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1045",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: material que deja pasar fácilmente la corriente?",
+  "opciones": [
+   "tiempo",
+   "estrella de neutrones",
+   "conductor",
+   "longitud de onda"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es conductor.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1046",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: material que casi no deja pasar la corriente?",
+  "opciones": [
+   "aislante",
+   "energía",
+   "Plutón",
+   "eco"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es aislante.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1047",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: material como el silicio, de conductividad intermedia?",
+  "opciones": [
+   "aislante",
+   "semiconductor",
+   "nebulosa",
+   "unidad astronómica"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es semiconductor.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1048",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: partícula subatómica de carga negativa?",
+  "opciones": [
+   "electrón",
+   "meteoro",
+   "condensación",
+   "ion"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es electrón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1049",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: partícula del núcleo con carga positiva?",
+  "opciones": [
+   "estrella de neutrones",
+   "Caronte",
+   "galaxia",
+   "protón"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es protón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1050",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: partícula del núcleo sin carga?",
+  "opciones": [
+   "Tritón",
+   "fusión nuclear",
+   "Ganimedes",
+   "neutrón"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es neutrón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1051",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: partícula de la luz?",
+  "opciones": [
+   "refracción",
+   "calor",
+   "fotón",
+   "Vía Láctea"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es fotón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1052",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: átomo del mismo elemento con distinto número de neutrones?",
+  "opciones": [
+   "isótopo",
+   "Europa",
+   "velocidad",
+   "tensión eléctrica"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es isótopo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1053",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: átomo con carga eléctrica neta?",
+  "opciones": [
+   "fricción",
+   "convección",
+   "energía potencial",
+   "ion"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es ion.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1054",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: división de un núcleo pesado?",
+  "opciones": [
+   "sublimación",
+   "Titán",
+   "fisión nuclear",
+   "potencia"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es fisión nuclear.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1055",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: unión de núcleos ligeros, fuente de energía del Sol?",
+  "opciones": [
+   "Ganimedes",
+   "condensación",
+   "fusión nuclear",
+   "Fobos"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es fusión nuclear.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1056",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: fuerza hacia arriba que recibe un cuerpo sumergido?",
+  "opciones": [
+   "empuje",
+   "Marte",
+   "flujo magnético",
+   "isótopo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es empuje.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1057",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: efecto de giro producido por una fuerza?",
+  "opciones": [
+   "solsticio",
+   "electrón",
+   "torque",
+   "resistencia eléctrica"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es torque.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1058",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: estrella central de nuestro sistema planetario?",
+  "opciones": [
+   "Sol",
+   "Titán",
+   "Ío",
+   "unidad astronómica"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Sol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1059",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: planeta más pequeño del sistema solar?",
+  "opciones": [
+   "galaxia",
+   "Mercurio",
+   "difracción",
+   "Sol"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Mercurio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1060",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: planeta más caliente del sistema solar?",
+  "opciones": [
+   "densidad",
+   "Venus",
+   "temperatura",
+   "Ceres"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Venus.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1061",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: planeta donde vivimos?",
+  "opciones": [
+   "estrella de neutrones",
+   "energía potencial",
+   "Tierra",
+   "Júpiter"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Tierra.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1063",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: planeta más grande del sistema solar?",
+  "opciones": [
+   "Júpiter",
+   "protón",
+   "torque",
+   "isótopo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Júpiter.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1064",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: planeta famoso por sus anillos más visibles?",
+  "opciones": [
+   "asteroide",
+   "aceleración",
+   "Saturno",
+   "condensación"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Saturno.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1065",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: planeta cuyo eje está muy inclinado, casi acostado?",
+  "opciones": [
+   "Urano",
+   "enana blanca",
+   "constelación",
+   "Andrómeda"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Urano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1066",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: planeta más lejano del Sol?",
+  "opciones": [
+   "Ganimedes",
+   "Neptuno",
+   "energía",
+   "nebulosa"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Neptuno.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1067",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: cuerpo reclasificado como planeta enano en 2006?",
+  "opciones": [
+   "Plutón",
+   "protón",
+   "solsticio",
+   "Ío"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Plutón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1068",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: satélite natural de la Tierra?",
+  "opciones": [
+   "Mercurio",
+   "presión",
+   "empuje",
+   "Luna"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Luna.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1069",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: la mayor luna de Marte?",
+  "opciones": [
+   "sublimación",
+   "electrón",
+   "ion",
+   "Fobos"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Fobos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1070",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: la luna más grande del sistema solar?",
+  "opciones": [
+   "Ganimedes",
+   "meteoro",
+   "Venus",
+   "tensión eléctrica"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Ganimedes.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1071",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: la mayor luna de Saturno?",
+  "opciones": [
+   "Titán",
+   "Tierra",
+   "frecuencia",
+   "nebulosa"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Titán.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1072",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: luna de Júpiter con un océano bajo el hielo?",
+  "opciones": [
+   "carga eléctrica",
+   "Europa",
+   "cantidad de sustancia",
+   "cometa"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Europa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1073",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: luna de Júpiter con gran actividad volcánica?",
+  "opciones": [
+   "Luna",
+   "Neptuno",
+   "Ío",
+   "órbita"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Ío.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1074",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: la mayor luna de Neptuno?",
+  "opciones": [
+   "Titán",
+   "condensación",
+   "Tritón",
+   "Ío"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Tritón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1075",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: la mayor luna de Plutón?",
+  "opciones": [
+   "Tierra",
+   "Caronte",
+   "Sirio",
+   "radiación"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Caronte.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1076",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: planeta enano del cinturón de asteroides?",
+  "opciones": [
+   "intensidad luminosa",
+   "Ceres",
+   "Europa",
+   "aislante"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Ceres.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1077",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: cuerpo helado que desarrolla una cola al acercarse al Sol?",
+  "opciones": [
+   "cantidad de sustancia",
+   "carga eléctrica",
+   "cometa",
+   "Próxima Centauri"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es cometa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1078",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: cuerpo rocoso pequeño que orbita el Sol?",
+  "opciones": [
+   "fusión nuclear",
+   "eclipse solar",
+   "asteroide",
+   "conductor"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es asteroide.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1079",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: destello de una partícula al entrar en la atmósfera?",
+  "opciones": [
+   "meteoro",
+   "agujero negro",
+   "Vía Láctea",
+   "Big Bang"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es meteoro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1080",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: fragmento espacial que llega al suelo?",
+  "opciones": [
+   "meteoro",
+   "empuje",
+   "fisión nuclear",
+   "meteorito"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es meteorito.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1081",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: enorme conjunto de estrellas, gas y polvo?",
+  "opciones": [
+   "aislante",
+   "reflexión",
+   "galaxia",
+   "equinoccio"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es galaxia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1082",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: galaxia donde está el sistema solar?",
+  "opciones": [
+   "torque",
+   "Vía Láctea",
+   "Sirio",
+   "convección"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Vía Láctea.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1083",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: gran galaxia espiral más cercana a la nuestra?",
+  "opciones": [
+   "Andrómeda",
+   "corriente eléctrica",
+   "amplitud",
+   "estrella de neutrones"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Andrómeda.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1084",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: nube de gas y polvo en el espacio?",
+  "opciones": [
+   "Neptuno",
+   "fricción",
+   "Ganimedes",
+   "nebulosa"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es nebulosa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1085",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: explosión estelar muy luminosa?",
+  "opciones": [
+   "supernova",
+   "amplitud",
+   "equinoccio",
+   "Próxima Centauri"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es supernova.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1086",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: región de la que ni la luz puede escapar?",
+  "opciones": [
+   "Caronte",
+   "agujero negro",
+   "potencia",
+   "Marte"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es agujero negro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1087",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: remanente denso de una estrella como el Sol?",
+  "opciones": [
+   "neutrón",
+   "galaxia",
+   "fricción",
+   "enana blanca"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es enana blanca.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1088",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: remanente ultradenso tras ciertas supernovas?",
+  "opciones": [
+   "año luz",
+   "estrella de neutrones",
+   "conducción",
+   "tiempo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es estrella de neutrones.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1089",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: región del cielo con un patrón de estrellas?",
+  "opciones": [
+   "longitud de onda",
+   "supernova",
+   "radiación",
+   "constelación"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es constelación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1090",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: estrella que señala aproximadamente el norte celeste?",
+  "opciones": [
+   "solsticio",
+   "Tierra",
+   "electrón",
+   "Polaris"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Polaris.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1091",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: estrella más brillante del cielo nocturno?",
+  "opciones": [
+   "nebulosa",
+   "Sirio",
+   "Big Bang",
+   "supernova"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Sirio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1092",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: estrella conocida más cercana al Sol?",
+  "opciones": [
+   "Próxima Centauri",
+   "empuje",
+   "torque",
+   "isótopo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Próxima Centauri.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1093",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: distancia que recorre la luz en un año?",
+  "opciones": [
+   "Tritón",
+   "año luz",
+   "Júpiter",
+   "condensación"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es año luz.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1094",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: distancia media aproximada entre la Tierra y el Sol?",
+  "opciones": [
+   "densidad",
+   "energía",
+   "protón",
+   "unidad astronómica"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es unidad astronómica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1095",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: la Luna oculta al Sol?",
+  "opciones": [
+   "eclipse solar",
+   "intensidad luminosa",
+   "presión",
+   "nebulosa"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es eclipse solar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1096",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: la Tierra proyecta su sombra sobre la Luna?",
+  "opciones": [
+   "gravedad",
+   "Mercurio",
+   "Big Bang",
+   "eclipse lunar"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es eclipse lunar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1097",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: momento de máxima o mínima duración del día?",
+  "opciones": [
+   "agujero negro",
+   "solsticio",
+   "Urano",
+   "ebullición"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es solsticio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1098",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: momento en que día y noche duran casi lo mismo?",
+  "opciones": [
+   "densidad",
+   "Luna",
+   "equinoccio",
+   "intensidad luminosa"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es equinoccio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1099",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: trayectoria de un cuerpo alrededor de otro?",
+  "opciones": [
+   "potencia",
+   "órbita",
+   "Venus",
+   "fotón"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es órbita.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-1100",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: modelo del origen y expansión del universo?",
+  "opciones": [
+   "Big Bang",
+   "Fobos",
+   "Polaris",
+   "fotón"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Big Bang.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2001",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: rama que describe el movimiento sin atender a sus causas?",
+  "opciones": [
+   "plano inclinado",
+   "cenit",
+   "viento solar",
+   "cinemática"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es cinemática.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2002",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: rama que relaciona fuerzas y movimiento?",
+  "opciones": [
+   "microondas",
+   "resonancia",
+   "afelio",
+   "dinámica"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es dinámica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2003",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: rama que estudia cuerpos en equilibrio?",
+  "opciones": [
+   "cero absoluto",
+   "estática",
+   "caída libre",
+   "viento solar"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es estática.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2004",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: rama que estudia la luz?",
+  "opciones": [
+   "óptica",
+   "viento solar",
+   "nube de Oort",
+   "resonancia"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es óptica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2005",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: rama que estudia el sonido?",
+  "opciones": [
+   "rapidez",
+   "dilatación",
+   "acústica",
+   "luz visible"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es acústica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2006",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: rama que estudia calor, trabajo y energía?",
+  "opciones": [
+   "termodinámica",
+   "condensador",
+   "trayectoria",
+   "viscosidad"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es termodinámica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2007",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: rama de las cargas en reposo?",
+  "opciones": [
+   "electrostática",
+   "astronomía",
+   "transbordador",
+   "antimateria"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es electrostática.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2008",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: fenómeno de atracción de los imanes?",
+  "opciones": [
+   "magnetismo",
+   "afelio",
+   "caudal",
+   "nube de Oort"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es magnetismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2009",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: ciencia que estudia los cuerpos celestes?",
+  "opciones": [
+   "condensador",
+   "mancha solar",
+   "superconductor",
+   "astronomía"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es astronomía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2010",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: estudio del universo como un todo?",
+  "opciones": [
+   "cosmología",
+   "decibelio",
+   "cuásar",
+   "vacío"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es cosmología.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2011",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: magnitud con módulo, dirección y sentido?",
+  "opciones": [
+   "vector",
+   "relatividad",
+   "corona solar",
+   "elasticidad"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es vector.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2012",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: magnitud que solo tiene valor?",
+  "opciones": [
+   "calor específico",
+   "lente convergente",
+   "dilatación",
+   "escalar"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es escalar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2013",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: vector entre la posición inicial y la final?",
+  "opciones": [
+   "polarización",
+   "desplazamiento",
+   "rayos gamma",
+   "afelio"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es desplazamiento.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2014",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: línea que describe un móvil?",
+  "opciones": [
+   "dilatación",
+   "cero absoluto",
+   "onda transversal",
+   "trayectoria"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es trayectoria.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2015",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: distancia recorrida por unidad de tiempo, sin dirección?",
+  "opciones": [
+   "radiactividad",
+   "rapidez",
+   "neutrino",
+   "rayos X"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es rapidez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2016",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: movimiento solo bajo la gravedad?",
+  "opciones": [
+   "polarización",
+   "viento solar",
+   "caída libre",
+   "evaporación"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es caída libre.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2017",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: masa que oscila colgada de un hilo?",
+  "opciones": [
+   "condensador",
+   "péndulo",
+   "quark",
+   "rapidez"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es péndulo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2018",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: barra que gira sobre un punto de apoyo?",
+  "opciones": [
+   "palanca",
+   "vector",
+   "termodinámica",
+   "dinámica"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es palanca.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2019",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: rampa que reduce la fuerza necesaria para subir?",
+  "opciones": [
+   "corriente alterna",
+   "efecto Doppler",
+   "plano inclinado",
+   "rayos X"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es plano inclinado.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2020",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: cociente entre energía útil y aportada?",
+  "opciones": [
+   "capilaridad",
+   "rendimiento",
+   "lente convergente",
+   "fuerza centrípeta"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es rendimiento.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2021",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: fuerza aplicada durante un tiempo?",
+  "opciones": [
+   "sonda espacial",
+   "óptica",
+   "dinámica",
+   "impulso"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es impulso.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2022",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: la dirigida al centro en un giro?",
+  "opciones": [
+   "fuerza centrípeta",
+   "plano inclinado",
+   "cúmulo estelar",
+   "campo eléctrico"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es fuerza centrípeta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2023",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: fuerza transmitida por una cuerda estirada?",
+  "opciones": [
+   "partícula alfa",
+   "tensión mecánica",
+   "rayos gamma",
+   "punto de fusión"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es tensión mecánica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2024",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: propiedad de recuperar la forma?",
+  "opciones": [
+   "vector",
+   "circuito en paralelo",
+   "elasticidad",
+   "púlsar"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es elasticidad.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2025",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: resistencia de un fluido a fluir?",
+  "opciones": [
+   "viscosidad",
+   "dinámica",
+   "acústica",
+   "polo norte magnético"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es viscosidad.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2026",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: efecto que permite a insectos caminar sobre el agua?",
+  "opciones": [
+   "superconductor",
+   "péndulo",
+   "tensión superficial",
+   "termodinámica"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es tensión superficial.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2027",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: ascenso de líquidos por tubos muy finos?",
+  "opciones": [
+   "capilaridad",
+   "cenit",
+   "caída libre",
+   "prisma"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es capilaridad.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2028",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: capacidad de mantenerse sobre un fluido?",
+  "opciones": [
+   "viscosidad",
+   "flotabilidad",
+   "óptica",
+   "condensador"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es flotabilidad.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2029",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: volumen de fluido que pasa por unidad de tiempo?",
+  "opciones": [
+   "perihelio",
+   "caudal",
+   "vacío",
+   "nube de Oort"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es caudal.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2030",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: energía para subir un grado la unidad de masa?",
+  "opciones": [
+   "cuásar",
+   "polarización",
+   "calor específico",
+   "rayos X"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es calor específico.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2031",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: aumento de tamaño al calentarse?",
+  "opciones": [
+   "planeta enano",
+   "dilatación",
+   "plasma",
+   "evaporación"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es dilatación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2032",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: temperatura más baja posible?",
+  "opciones": [
+   "entropía",
+   "cero absoluto",
+   "magnetismo",
+   "quark"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es cero absoluto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2033",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: medida asociada al desorden de un sistema?",
+  "opciones": [
+   "entropía",
+   "infrarrojo",
+   "espejo convexo",
+   "número másico"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es entropía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2034",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de física o astronomía es: temperatura a la que un sólido se licúa?",
+  "opciones": [
+   "ultravioleta",
+   "punto de fusión",
+   "radiactividad",
+   "lente divergente"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es punto de fusión.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2035",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de física o astronomía es: vaporización lenta desde la superficie?",
+  "opciones": [
+   "evaporación",
+   "viento solar",
+   "polo norte magnético",
+   "espejo convexo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es evaporación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2036",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de física o astronomía es: estado de la materia de gas ionizado?",
+  "opciones": [
+   "plasma",
+   "viento solar",
+   "evaporación",
+   "perihelio"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es plasma.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2037",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de física o astronomía es: espacio sin materia apreciable?",
+  "opciones": [
+   "entropía",
+   "vacío",
+   "tensión mecánica",
+   "desplazamiento"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es vacío.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2038",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de física o astronomía es: la que vibra perpendicular a su avance?",
+  "opciones": [
+   "onda transversal",
+   "magnetismo",
+   "capilaridad",
+   "espejo convexo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es onda transversal.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2039",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de física o astronomía es: la que vibra en la dirección de su avance?",
+  "opciones": [
+   "electrostática",
+   "exoplaneta",
+   "escalar",
+   "onda longitudinal"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es onda longitudinal.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2040",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de física o astronomía es: tiempo de una oscilación completa?",
+  "opciones": [
+   "bobina",
+   "ondas de radio",
+   "periodo",
+   "desplazamiento"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es periodo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2041",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de física o astronomía es: aumento de la vibración al coincidir frecuencias?",
+  "opciones": [
+   "resonancia",
+   "termodinámica",
+   "péndulo",
+   "polo norte magnético"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es resonancia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2042",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de física o astronomía es: cambio de tono de una sirena que se acerca?",
+  "opciones": [
+   "foco óptico",
+   "cúmulo estelar",
+   "péndulo",
+   "efecto Doppler"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es efecto Doppler.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2043",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de física o astronomía es: sonido de frecuencia demasiado alta para oírse?",
+  "opciones": [
+   "ultrasonido",
+   "pársec",
+   "mancha solar",
+   "polarización"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es ultrasonido.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2044",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de física o astronomía es: sonido de frecuencia demasiado baja para oírse?",
+  "opciones": [
+   "infrasonido",
+   "rotación",
+   "superconductor",
+   "evaporación"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es infrasonido.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2045",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de física o astronomía es: unidad del nivel sonoro?",
+  "opciones": [
+   "decibelio",
+   "entropía",
+   "estación espacial",
+   "efecto Doppler"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es decibelio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2046",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de física o astronomía es: radiación de frecuencia algo menor que el rojo?",
+  "opciones": [
+   "infrarrojo",
+   "onda longitudinal",
+   "acústica",
+   "rayos X"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es infrarrojo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2047",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de física o astronomía es: radiación que broncea la piel?",
+  "opciones": [
+   "traslación",
+   "ultravioleta",
+   "punto de fusión",
+   "resonancia"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es ultravioleta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2048",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de física o astronomía es: ondas usadas en radar y para calentar comida?",
+  "opciones": [
+   "microondas",
+   "punto de fusión",
+   "sonda espacial",
+   "rayos gamma"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es microondas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2049",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de física o astronomía es: las electromagnéticas de mayor longitud?",
+  "opciones": [
+   "cinturón de Kuiper",
+   "onda longitudinal",
+   "desplazamiento",
+   "ondas de radio"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es ondas de radio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2050",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de física o astronomía es: las electromagnéticas más energéticas?",
+  "opciones": [
+   "cero absoluto",
+   "rayos gamma",
+   "bobina",
+   "semivida"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es rayos gamma.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2051",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de física o astronomía es: radiación que atraviesa tejidos blandos y muestra huesos?",
+  "opciones": [
+   "ultrasonido",
+   "infrasonido",
+   "electroimán",
+   "rayos X"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es rayos X.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2052",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de física o astronomía es: parte del espectro que capta el ojo?",
+  "opciones": [
+   "neutrino",
+   "luz visible",
+   "corriente alterna",
+   "trayectoria"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es luz visible.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2053",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de física o astronomía es: la que concentra los rayos, como una lupa?",
+  "opciones": [
+   "lente convergente",
+   "púlsar",
+   "polarización",
+   "superconductor"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es lente convergente.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2054",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de física o astronomía es: la que separa los rayos?",
+  "opciones": [
+   "onda transversal",
+   "lente divergente",
+   "perihelio",
+   "impulso"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es lente divergente.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2055",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de física o astronomía es: el curvado hacia dentro?",
+  "opciones": [
+   "microondas",
+   "rayos gamma",
+   "espejo cóncavo",
+   "diodo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es espejo cóncavo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2056",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de física o astronomía es: el curvado hacia fuera, usado en retrovisores?",
+  "opciones": [
+   "desplazamiento",
+   "espejo convexo",
+   "lente convergente",
+   "decibelio"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es espejo convexo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2057",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de física o astronomía es: pieza de vidrio que descompone la luz blanca?",
+  "opciones": [
+   "positrón",
+   "astronomía",
+   "prisma",
+   "termodinámica"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es prisma.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2058",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de física o astronomía es: punto donde convergen los rayos?",
+  "opciones": [
+   "estación espacial",
+   "púlsar",
+   "foco óptico",
+   "polo norte magnético"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es foco óptico.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2059",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de física o astronomía es: selección de un plano de vibración de la luz?",
+  "opciones": [
+   "lente divergente",
+   "onda longitudinal",
+   "polarización",
+   "resonancia"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es polarización.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2060",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de física o astronomía es: el de componentes uno tras otro en un solo camino?",
+  "opciones": [
+   "circuito en serie",
+   "evaporación",
+   "efecto Doppler",
+   "perihelio"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es circuito en serie.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2061",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de física o astronomía es: el de componentes en ramas separadas?",
+  "opciones": [
+   "superconductor",
+   "caída libre",
+   "circuito en paralelo",
+   "rendimiento"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es circuito en paralelo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2062",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de física o astronomía es: unión de muy baja resistencia que dispara la corriente?",
+  "opciones": [
+   "traslación",
+   "efecto Doppler",
+   "cortocircuito",
+   "radiotelescopio"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es cortocircuito.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2063",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de física o astronomía es: la que cambia de sentido periódicamente?",
+  "opciones": [
+   "positrón",
+   "astronomía",
+   "corriente alterna",
+   "foco óptico"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es corriente alterna.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2064",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de física o astronomía es: la que fluye siempre en un sentido?",
+  "opciones": [
+   "cortocircuito",
+   "polarización",
+   "ultravioleta",
+   "corriente continua"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es corriente continua.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2065",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de física o astronomía es: componente que almacena carga?",
+  "opciones": [
+   "condensador",
+   "vector",
+   "neutrino",
+   "estación espacial"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es condensador.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2066",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de física o astronomía es: hilo enrollado que genera un campo magnético?",
+  "opciones": [
+   "palanca",
+   "electrostática",
+   "superconductor",
+   "bobina"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es bobina.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2067",
+  "categoria": "Física y astronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de física o astronomía es: imán que funciona solo con corriente?",
+  "opciones": [
+   "positrón",
+   "electroimán",
+   "entropía",
+   "radiotelescopio"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es electroimán.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2068",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de física o astronomía es: componente que deja pasar la corriente en un sentido?",
+  "opciones": [
+   "fotosfera",
+   "positrón",
+   "diodo",
+   "perihelio"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es diodo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2069",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de física o astronomía es: material sin resistencia a muy baja temperatura?",
+  "opciones": [
+   "ultravioleta",
+   "estación espacial",
+   "superconductor",
+   "gigante roja"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es superconductor.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2070",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de física o astronomía es: extremo de un imán que repele a otro igual llamado norte?",
+  "opciones": [
+   "luz visible",
+   "periodo",
+   "polo norte magnético",
+   "circuito en serie"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es polo norte magnético.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2071",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de física o astronomía es: región donde una carga sufre fuerza?",
+  "opciones": [
+   "campo eléctrico",
+   "superconductor",
+   "condensador",
+   "fuerza centrípeta"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es campo eléctrico.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2072",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de física o astronomía es: emisión espontánea de partículas o energía por núcleos?",
+  "opciones": [
+   "plano inclinado",
+   "radiactividad",
+   "entropía",
+   "nube de Oort"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es radiactividad.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2073",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de física o astronomía es: tiempo en que se desintegra la mitad de una muestra?",
+  "opciones": [
+   "partícula alfa",
+   "semivida",
+   "palanca",
+   "rapidez"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es semivida.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2074",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de física o astronomía es: dos protones y dos neutrones emitidos juntos?",
+  "opciones": [
+   "partícula alfa",
+   "eclíptica",
+   "lente convergente",
+   "traslación"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es partícula alfa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2075",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de física o astronomía es: antipartícula del electrón?",
+  "opciones": [
+   "transbordador",
+   "desplazamiento",
+   "positrón",
+   "polo norte magnético"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es positrón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2076",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de física o astronomía es: partícula casi sin masa que apenas interactúa?",
+  "opciones": [
+   "viento solar",
+   "trayectoria",
+   "neutrino",
+   "capilaridad"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es neutrino.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2077",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de física o astronomía es: constituyente de protones y neutrones?",
+  "opciones": [
+   "quark",
+   "astronomía",
+   "planeta enano",
+   "partícula alfa"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es quark.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2078",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de física o astronomía es: materia formada por antipartículas?",
+  "opciones": [
+   "cosmología",
+   "antimateria",
+   "sonda espacial",
+   "flotabilidad"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es antimateria.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2079",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de física o astronomía es: suma de protones y neutrones?",
+  "opciones": [
+   "bobina",
+   "espejo convexo",
+   "número másico",
+   "estática"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es número másico.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2080",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de física o astronomía es: teoría que vincula espacio y tiempo?",
+  "opciones": [
+   "corriente alterna",
+   "mancha solar",
+   "relatividad",
+   "transbordador"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es relatividad.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2081",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de física o astronomía es: teoría del mundo atómico?",
+  "opciones": [
+   "caudal",
+   "tensión superficial",
+   "quark",
+   "mecánica cuántica"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es mecánica cuántica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2082",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de física o astronomía es: cuerpo redondo que no ha despejado su órbita?",
+  "opciones": [
+   "dilatación",
+   "espejo cóncavo",
+   "planeta enano",
+   "foco óptico"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es planeta enano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2083",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de física o astronomía es: planeta que orbita otra estrella?",
+  "opciones": [
+   "polo norte magnético",
+   "viscosidad",
+   "estación espacial",
+   "exoplaneta"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es exoplaneta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2084",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de física o astronomía es: fase hinchada y fría de una estrella envejecida?",
+  "opciones": [
+   "fase lunar",
+   "cosmología",
+   "entropía",
+   "gigante roja"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es gigante roja.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2085",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de física o astronomía es: estrella de neutrones que emite pulsos?",
+  "opciones": [
+   "tensión superficial",
+   "dinámica",
+   "perihelio",
+   "púlsar"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es púlsar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2086",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de física o astronomía es: núcleo galáctico extremadamente luminoso?",
+  "opciones": [
+   "bobina",
+   "corriente alterna",
+   "cosmología",
+   "cuásar"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es cuásar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2087",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de física o astronomía es: grupo de estrellas ligadas por gravedad?",
+  "opciones": [
+   "número másico",
+   "bobina",
+   "sonda espacial",
+   "cúmulo estelar"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es cúmulo estelar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2088",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de física o astronomía es: región helada más allá de Neptuno?",
+  "opciones": [
+   "cinturón de Kuiper",
+   "termodinámica",
+   "infrarrojo",
+   "polarización"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es cinturón de Kuiper.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2089",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de física o astronomía es: reserva remota de cometas?",
+  "opciones": [
+   "nube de Oort",
+   "viscosidad",
+   "onda longitudinal",
+   "fotosfera"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es nube de Oort.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2090",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de física o astronomía es: atmósfera externa del Sol visible en eclipses?",
+  "opciones": [
+   "polo norte magnético",
+   "caída libre",
+   "corona solar",
+   "onda longitudinal"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es corona solar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2091",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de física o astronomía es: superficie visible del Sol?",
+  "opciones": [
+   "cenit",
+   "polo norte magnético",
+   "fotosfera",
+   "exoplaneta"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es fotosfera.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2092",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de física o astronomía es: región oscura y más fría del Sol?",
+  "opciones": [
+   "diodo",
+   "lente convergente",
+   "polo norte magnético",
+   "mancha solar"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es mancha solar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2093",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de física o astronomía es: flujo de partículas que emite nuestra estrella?",
+  "opciones": [
+   "antimateria",
+   "mecánica cuántica",
+   "viento solar",
+   "positrón"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es viento solar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2094",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de física o astronomía es: aspecto iluminado que muestra nuestro satélite?",
+  "opciones": [
+   "foco óptico",
+   "onda longitudinal",
+   "péndulo",
+   "fase lunar"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es fase lunar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2095",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de física o astronomía es: movimiento anual alrededor de la estrella?",
+  "opciones": [
+   "neutrino",
+   "traslación",
+   "palanca",
+   "campo eléctrico"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es traslación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2096",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de física o astronomía es: giro de un astro sobre su eje?",
+  "opciones": [
+   "entropía",
+   "planeta enano",
+   "dinámica",
+   "rotación"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es rotación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2097",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de física o astronomía es: punto de la órbita más cercano al Sol?",
+  "opciones": [
+   "perihelio",
+   "traslación",
+   "púlsar",
+   "semivida"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es perihelio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2098",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de física o astronomía es: punto de la órbita más lejano del Sol?",
+  "opciones": [
+   "microondas",
+   "lente divergente",
+   "afelio",
+   "luz visible"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es afelio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2099",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de física o astronomía es: unidad de unos 3,26 años luz?",
+  "opciones": [
+   "pársec",
+   "púlsar",
+   "perihelio",
+   "cuásar"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es pársec.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-2100",
+  "categoria": "Física y astronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de física o astronomía es: camino aparente anual del Sol en el cielo?",
+  "opciones": [
+   "escalar",
+   "cinemática",
+   "eclíptica",
+   "rayos gamma"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es eclíptica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-3001",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué planeta vivimos?",
+  "opciones": [
+   "Marte",
+   "Telescopio",
+   "La Tierra",
+   "La Luna"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es La Tierra.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-3002",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué es el Sol?",
+  "opciones": [
+   "Una estrella",
+   "La luz",
+   "Marte",
+   "Telescopio"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Una estrella.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-3003",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuántos planetas tiene el sistema solar?",
+  "opciones": [
+   "7",
+   "8",
+   "18",
+   "6"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 8.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-3004",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué satélite natural gira alrededor de la Tierra?",
+  "opciones": [
+   "Nave espacial",
+   "La Luna",
+   "Marte",
+   "Una estrella"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es La Luna.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-3005",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuántas horas tarda aproximadamente la Tierra en girar sobre sí misma?",
+  "opciones": [
+   "25",
+   "23",
+   "34",
+   "24"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 24.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-3006",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué planeta tiene el apodo de planeta rojo por su color?",
+  "opciones": [
+   "La Luna",
+   "Marte",
+   "Nave espacial",
+   "Una estrella"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Marte.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-3007",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué vehículo lleva astronautas al espacio?",
+  "opciones": [
+   "Nave espacial",
+   "Gaseoso",
+   "La Luna",
+   "La Tierra"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Nave espacial.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-3008",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué es más rápido, la luz o el sonido?",
+  "opciones": [
+   "La Tierra",
+   "La Luna",
+   "La luz",
+   "Una estrella"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es La luz.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-3009",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llama el estado del agua cuando es vapor?",
+  "opciones": [
+   "Gaseoso",
+   "Una estrella",
+   "Nave espacial",
+   "La Tierra"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Gaseoso.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "FIS-3010",
+  "categoria": "Física y astronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué instrumento usan los astrónomos para mirar las estrellas?",
+  "opciones": [
+   "Nave espacial",
+   "La luz",
+   "Una estrella",
+   "Telescopio"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Telescopio.",
+  "imagen": null,
+  "fuente": ""
+ }
+]

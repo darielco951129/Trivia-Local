@@ -1,0 +1,3426 @@
+[
+ {
+  "id": "NAT-0001",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llama el proceso por el que el agua pasa de líquido a vapor?",
+  "opciones": [
+   "Condensación",
+   "Evaporación",
+   "Solidificación",
+   "Fusión"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La evaporación convierte agua líquida en vapor.",
+  "imagen": null,
+  "fuente": "USGS Water Science School"
+ },
+ {
+  "id": "NAT-0002",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué parte de una planta absorbe principalmente agua y sales minerales del suelo?",
+  "opciones": [
+   "Flor",
+   "Raíz",
+   "Fruto",
+   "Hoja"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "Las raíces absorben agua y minerales y fijan la planta al suelo.",
+  "imagen": null,
+  "fuente": "Royal Botanic Gardens"
+ },
+ {
+  "id": "NAT-0003",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe la variedad de vida en un lugar o en el planeta?",
+  "opciones": [
+   "Biodiversidad",
+   "Salinidad",
+   "Presión",
+   "Erosión"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La biodiversidad comprende la variedad de seres vivos y ecosistemas.",
+  "imagen": null,
+  "fuente": "Convention on Biological Diversity"
+ },
+ {
+  "id": "NAT-5001",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Cómo se llama el paso del agua de líquido a vapor?",
+  "opciones": [
+   "Condensación",
+   "Evaporación",
+   "Fusión",
+   "Solidificación"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "Respuesta: Evaporación.",
+  "imagen": null,
+  "fuente": null
+ },
+ {
+  "id": "NAT-1001",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: corriente natural de agua que desemboca en otro cuerpo de agua?",
+  "opciones": [
+   "tundra",
+   "tocororo",
+   "río",
+   "trueno"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es río.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1002",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: masa de agua rodeada de tierra?",
+  "opciones": [
+   "bahía",
+   "lago",
+   "oxígeno",
+   "escarcha"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es lago.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1003",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: la mayor extensión de agua salada?",
+  "opciones": [
+   "sabana",
+   "tocororo",
+   "océano",
+   "llanura"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es océano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1004",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: lugar donde el agua subterránea brota?",
+  "opciones": [
+   "arrecife de coral",
+   "selva",
+   "lava",
+   "manantial"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es manantial.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1005",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: caída vertical de agua?",
+  "opciones": [
+   "península",
+   "cascada",
+   "inundación",
+   "bosque"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es cascada.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1006",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: desembocadura en abanico con sedimentos?",
+  "opciones": [
+   "delta",
+   "estuario",
+   "iceberg",
+   "diamante"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es delta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1007",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: desembocadura amplia donde se mezclan agua dulce y salada?",
+  "opciones": [
+   "estuario",
+   "oxígeno",
+   "volcán",
+   "helecho"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es estuario.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1008",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: masa de hielo que fluye lentamente?",
+  "opciones": [
+   "inundación",
+   "mariposa blanca",
+   "corriente del Golfo",
+   "glaciar"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es glaciar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1009",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: bloque de hielo flotante desprendido?",
+  "opciones": [
+   "iceberg",
+   "archipiélago",
+   "coral",
+   "mogote"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es iceberg.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1010",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: estructura marina formada por pólipos?",
+  "opciones": [
+   "arrecife de coral",
+   "mármol",
+   "cactus",
+   "colina"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es arrecife de coral.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1011",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: bosque costero de raíces en agua salada?",
+  "opciones": [
+   "cráter",
+   "escarcha",
+   "lava",
+   "manglar"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es manglar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1012",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: terreno cubierto de agua estancada y vegetación?",
+  "opciones": [
+   "huracán",
+   "pantano",
+   "nieve",
+   "oxígeno"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es pantano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1013",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: mayor humedal de Cuba?",
+  "opciones": [
+   "lava",
+   "magma",
+   "duna",
+   "ciénaga de Zapata"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es ciénaga de Zapata.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1014",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: terreno poblado densamente de árboles?",
+  "opciones": [
+   "sedimentación",
+   "bosque",
+   "gas natural",
+   "granizo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es bosque.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1015",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: bosque tropical muy húmedo y denso?",
+  "opciones": [
+   "huracán",
+   "tocororo",
+   "selva",
+   "estalactita"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es selva.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1016",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: llanura tropical de hierbas con árboles dispersos?",
+  "opciones": [
+   "inundación",
+   "sabana",
+   "cuarzo",
+   "selva"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es sabana.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1017",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: región de lluvias muy escasas?",
+  "opciones": [
+   "desierto",
+   "manglar",
+   "delta",
+   "lago"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es desierto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1018",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: zona con agua en medio de un desierto?",
+  "opciones": [
+   "monzón",
+   "golfo",
+   "oasis",
+   "granizo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es oasis.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1019",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: bioma frío sin árboles?",
+  "opciones": [
+   "meseta",
+   "tundra",
+   "escarcha",
+   "montaña"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es tundra.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1020",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: gran bosque boreal de coníferas?",
+  "opciones": [
+   "manantial",
+   "taiga",
+   "lago",
+   "granizo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es taiga.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1021",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: llanura de hierbas de clima templado?",
+  "opciones": [
+   "alga",
+   "erosión",
+   "glaciar",
+   "pradera"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es pradera.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1022",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: gran elevación natural del terreno?",
+  "opciones": [
+   "cueva",
+   "desierto",
+   "manglar",
+   "montaña"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es montaña.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1023",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: cadena de montañas?",
+  "opciones": [
+   "cordillera",
+   "humus",
+   "acantilado",
+   "lago"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es cordillera.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1024",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: elevación suave y baja?",
+  "opciones": [
+   "aurora polar",
+   "colina",
+   "glaciar",
+   "corriente del Golfo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es colina.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1025",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: depresión alargada entre montañas?",
+  "opciones": [
+   "delta",
+   "mogote",
+   "sabana",
+   "valle"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es valle.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1026",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: valle profundo de paredes abruptas?",
+  "opciones": [
+   "pantano",
+   "valle",
+   "manantial",
+   "cañón"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es cañón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1027",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: llanura elevada?",
+  "opciones": [
+   "obsidiana",
+   "desierto",
+   "meseta",
+   "ozono"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es meseta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1028",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: terreno extenso y plano de poca altitud?",
+  "opciones": [
+   "helecho",
+   "valle",
+   "coral",
+   "llanura"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es llanura.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1029",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: abertura por donde sale magma?",
+  "opciones": [
+   "granizo",
+   "isla",
+   "volcán",
+   "basalto"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es volcán.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1030",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: boca en forma de embudo de un volcán?",
+  "opciones": [
+   "estalactita",
+   "cráter",
+   "arcilla",
+   "obsidiana"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es cráter.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1031",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: roca fundida en la superficie?",
+  "opciones": [
+   "géiser",
+   "lava",
+   "glaciar",
+   "cuarzo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es lava.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1032",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: roca fundida bajo la superficie?",
+  "opciones": [
+   "magma",
+   "istmo",
+   "arcoíris",
+   "granito"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es magma.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1033",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: surtidor intermitente de agua caliente?",
+  "opciones": [
+   "cabo",
+   "géiser",
+   "sedimentación",
+   "niebla"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es géiser.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1034",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre corresponde a: cavidad natural subterránea?",
+  "opciones": [
+   "cueva",
+   "tocororo",
+   "aurora polar",
+   "arcoíris"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es cueva.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1035",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: formación que cuelga del techo de una cueva?",
+  "opciones": [
+   "estalactita",
+   "tocororo",
+   "estalagmita",
+   "ozono"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es estalactita.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1036",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: formación que crece desde el suelo de una cueva?",
+  "opciones": [
+   "géiser",
+   "estalagmita",
+   "cordillera",
+   "ciénaga de Zapata"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es estalagmita.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1037",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: elevación caliza de laderas empinadas típica de Viñales?",
+  "opciones": [
+   "mogote",
+   "glaciar",
+   "meseta",
+   "arcoíris"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es mogote.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1038",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: montículo de arena formado por el viento?",
+  "opciones": [
+   "estuario",
+   "obsidiana",
+   "pantano",
+   "duna"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es duna.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1039",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: orilla de arena o guijarros junto al mar?",
+  "opciones": [
+   "terremoto",
+   "lluvia",
+   "playa",
+   "ciénaga de Zapata"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es playa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1040",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: pared rocosa vertical sobre el mar?",
+  "opciones": [
+   "acantilado",
+   "delta",
+   "desierto",
+   "aurora polar"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es acantilado.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1041",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: entrada amplia del mar en la costa?",
+  "opciones": [
+   "trueno",
+   "alga",
+   "desierto",
+   "bahía"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es bahía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1042",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: gran porción de mar que penetra en la tierra?",
+  "opciones": [
+   "golfo",
+   "atmósfera",
+   "mariposa blanca",
+   "huracán"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es golfo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1043",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: tierra rodeada de agua salvo por un lado?",
+  "opciones": [
+   "península",
+   "bambú",
+   "corriente del Golfo",
+   "estalactita"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es península.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1044",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: tierra rodeada de agua por todas partes?",
+  "opciones": [
+   "géiser",
+   "golfo",
+   "isla",
+   "manglar"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es isla.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1045",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: conjunto de islas?",
+  "opciones": [
+   "cascada",
+   "granizo",
+   "archipiélago",
+   "glaciar"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es archipiélago.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1046",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: franja estrecha que une dos tierras?",
+  "opciones": [
+   "bahía",
+   "bambú",
+   "istmo",
+   "desierto"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es istmo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1047",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: punta de tierra que entra en el mar?",
+  "opciones": [
+   "nieve",
+   "selva",
+   "cabo",
+   "musgo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es cabo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1048",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: paso angosto de agua entre dos tierras?",
+  "opciones": [
+   "ciénaga de Zapata",
+   "estrecho",
+   "arcoíris",
+   "magma"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es estrecho.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1049",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: precipitación de agua líquida?",
+  "opciones": [
+   "península",
+   "isla",
+   "tsunami",
+   "lluvia"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es lluvia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1050",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: precipitación de cristales de hielo en copos?",
+  "opciones": [
+   "gas natural",
+   "nieve",
+   "monzón",
+   "bosque"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es nieve.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1051",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: precipitación de bolas de hielo?",
+  "opciones": [
+   "granizo",
+   "humus",
+   "huracán",
+   "corriente del Golfo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es granizo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1052",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: gotas que se condensan de noche sobre las plantas?",
+  "opciones": [
+   "duna",
+   "rocío",
+   "ozono",
+   "pradera"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es rocío.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1053",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: capa de hielo sobre superficies frías?",
+  "opciones": [
+   "estrecho",
+   "nieve",
+   "escarcha",
+   "marea"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es escarcha.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1054",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: nube al nivel del suelo?",
+  "opciones": [
+   "ciénaga de Zapata",
+   "niebla",
+   "escarcha",
+   "archipiélago"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es niebla.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1055",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: masa visible de gotitas en la atmósfera?",
+  "opciones": [
+   "carbón",
+   "iceberg",
+   "nube",
+   "delta"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es nube.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1056",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: arco de colores por la luz en gotas de agua?",
+  "opciones": [
+   "humus",
+   "aurora polar",
+   "bahía",
+   "arcoíris"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es arcoíris.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1057",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: destello de una descarga eléctrica?",
+  "opciones": [
+   "playa",
+   "bahía",
+   "relámpago",
+   "istmo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es relámpago.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1058",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: estruendo que acompaña al rayo?",
+  "opciones": [
+   "trueno",
+   "golfo",
+   "ozono",
+   "marea"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es trueno.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1059",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: ciclón tropical intenso del Atlántico?",
+  "opciones": [
+   "corriente del Golfo",
+   "sabana",
+   "huracán",
+   "taiga"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es huracán.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1060",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: ciclón tropical intenso del Pacífico noroccidental?",
+  "opciones": [
+   "tifón",
+   "pino",
+   "golfo",
+   "carbón"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es tifón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1061",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: columna de aire giratoria que toca el suelo?",
+  "opciones": [
+   "trueno",
+   "estalagmita",
+   "monzón",
+   "tornado"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es tornado.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1062",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: viento suave?",
+  "opciones": [
+   "brisa",
+   "cabo",
+   "bambú",
+   "lluvia"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es brisa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1063",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: viento estacional que trae lluvias a Asia?",
+  "opciones": [
+   "monzón",
+   "gas natural",
+   "glaciar",
+   "oasis"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es monzón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1064",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: larga escasez de lluvias?",
+  "opciones": [
+   "corriente del Golfo",
+   "monzón",
+   "sequía",
+   "carbón"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es sequía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1065",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: agua que cubre terrenos normalmente secos?",
+  "opciones": [
+   "magma",
+   "palma real",
+   "inundación",
+   "carbón"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es inundación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1066",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: sacudida brusca de la corteza terrestre?",
+  "opciones": [
+   "cabo",
+   "arcilla",
+   "estrecho",
+   "terremoto"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es terremoto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1067",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre corresponde a: olas gigantes causadas por un sismo submarino?",
+  "opciones": [
+   "acantilado",
+   "tifón",
+   "tsunami",
+   "diamante"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es tsunami.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1068",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: subida y bajada periódica del mar?",
+  "opciones": [
+   "marea",
+   "aurora polar",
+   "inundación",
+   "montaña"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es marea.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1069",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: flujo marino cálido del Atlántico Norte?",
+  "opciones": [
+   "tundra",
+   "corriente del Golfo",
+   "géiser",
+   "helecho"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es corriente del Golfo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1070",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: luces del cielo cerca de los polos?",
+  "opciones": [
+   "petróleo",
+   "aurora polar",
+   "oasis",
+   "selva"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es aurora polar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1071",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: desgaste del suelo por agua o viento?",
+  "opciones": [
+   "erosión",
+   "afluente",
+   "escarcha",
+   "pino"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es erosión.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1072",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: depósito de materiales arrastrados?",
+  "opciones": [
+   "ciénaga de Zapata",
+   "aurora polar",
+   "sedimentación",
+   "helecho"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es sedimentación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1073",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: resto antiguo de un ser vivo conservado en roca?",
+  "opciones": [
+   "tocororo",
+   "bosque",
+   "fósil",
+   "meseta"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es fósil.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1074",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: líquido fósil del que se obtiene la gasolina?",
+  "opciones": [
+   "petróleo",
+   "iceberg",
+   "basalto",
+   "carbón"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es petróleo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1075",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: roca negra combustible de origen vegetal?",
+  "opciones": [
+   "arrecife de coral",
+   "carbón",
+   "llanura",
+   "arcilla"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es carbón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1076",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: combustible fósil compuesto sobre todo por metano?",
+  "opciones": [
+   "terremoto",
+   "arcoíris",
+   "gas natural",
+   "océano"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es gas natural.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1077",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: mineral muy común de dióxido de silicio?",
+  "opciones": [
+   "monzón",
+   "cuarzo",
+   "mariposa blanca",
+   "mogote"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es cuarzo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1078",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: mineral natural más duro, formado de carbono?",
+  "opciones": [
+   "cañón",
+   "diamante",
+   "cuarzo",
+   "sequía"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es diamante.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1079",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: roca ígnea con cuarzo, feldespato y mica?",
+  "opciones": [
+   "nube",
+   "trueno",
+   "granito",
+   "musgo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es granito.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1080",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: roca metamórfica que procede de la caliza?",
+  "opciones": [
+   "mármol",
+   "aurora polar",
+   "valle",
+   "brisa"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es mármol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1081",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: roca de carbonato de calcio?",
+  "opciones": [
+   "caliza",
+   "géiser",
+   "escarcha",
+   "cañón"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es caliza.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1082",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: roca volcánica oscura?",
+  "opciones": [
+   "ozono",
+   "corriente del Golfo",
+   "afluente",
+   "basalto"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es basalto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1083",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: vidrio volcánico negro?",
+  "opciones": [
+   "terremoto",
+   "monzón",
+   "arrecife de coral",
+   "obsidiana"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es obsidiana.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1084",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: suelo moldeable usado en cerámica?",
+  "opciones": [
+   "granito",
+   "terremoto",
+   "carbón",
+   "arcilla"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es arcilla.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1085",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: materia orgánica que fertiliza el suelo?",
+  "opciones": [
+   "humus",
+   "delta",
+   "istmo",
+   "huracán"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es humus.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1086",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: animal marino que forma arrecifes?",
+  "opciones": [
+   "coral",
+   "valle",
+   "playa",
+   "palma real"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es coral.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1087",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: organismo acuático fotosintético sin raíces?",
+  "opciones": [
+   "aurora polar",
+   "sabana",
+   "alga",
+   "playa"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es alga.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1088",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: planta pequeña sin vasos que alfombra zonas húmedas?",
+  "opciones": [
+   "aurora polar",
+   "obsidiana",
+   "musgo",
+   "petróleo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es musgo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1089",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: planta con esporas y grandes frondes?",
+  "opciones": [
+   "marea",
+   "escarcha",
+   "aurora polar",
+   "helecho"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es helecho.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1090",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: planta con espinas que almacena agua?",
+  "opciones": [
+   "diamante",
+   "caliza",
+   "cactus",
+   "carbón"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es cactus.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1091",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: árbol nacional de Cuba?",
+  "opciones": [
+   "trueno",
+   "playa",
+   "desierto",
+   "palma real"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es palma real.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1092",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: flor nacional de Cuba?",
+  "opciones": [
+   "gas natural",
+   "mariposa blanca",
+   "oasis",
+   "erosión"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es mariposa blanca.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1093",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: ave nacional de Cuba?",
+  "opciones": [
+   "géiser",
+   "basalto",
+   "lago",
+   "tocororo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es tocororo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1094",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: árbol corpulento considerado sagrado en Cuba?",
+  "opciones": [
+   "ceiba",
+   "bambú",
+   "humus",
+   "fósil"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es ceiba.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1095",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: conífera de hojas en forma de aguja?",
+  "opciones": [
+   "estrecho",
+   "niebla",
+   "pino",
+   "rocío"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es pino.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1096",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: gramínea gigante de tallos huecos?",
+  "opciones": [
+   "bambú",
+   "humus",
+   "oxígeno",
+   "coral"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es bambú.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1097",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: gas que filtra la radiación ultravioleta?",
+  "opciones": [
+   "pantano",
+   "río",
+   "ozono",
+   "nieve"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es ozono.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1098",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: gas que respiramos para vivir?",
+  "opciones": [
+   "tifón",
+   "estalactita",
+   "estrecho",
+   "oxígeno"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es oxígeno.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1099",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: capa de gases que rodea la Tierra?",
+  "opciones": [
+   "afluente",
+   "isla",
+   "nieve",
+   "atmósfera"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es atmósfera.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-1100",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre corresponde a: río que desemboca en otro río?",
+  "opciones": [
+   "selva",
+   "afluente",
+   "brisa",
+   "istmo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es afluente.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2001",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: gran región con clima y vida característicos?",
+  "opciones": [
+   "efecto invernadero",
+   "falla",
+   "bioma",
+   "carroñero"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es bioma.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2002",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: parte del planeta donde hay vida?",
+  "opciones": [
+   "resina",
+   "biosfera",
+   "barrera coralina",
+   "falla"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es biosfera.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2003",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: conjunto de las aguas del planeta?",
+  "opciones": [
+   "hierba",
+   "manto",
+   "descomponedor",
+   "hidrosfera"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es hidrosfera.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2004",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: capa rocosa rígida externa?",
+  "opciones": [
+   "roca sedimentaria",
+   "litosfera",
+   "desertificación",
+   "crepúsculo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es litosfera.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2005",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: capa terrestre entre la corteza y el núcleo?",
+  "opciones": [
+   "epicentro",
+   "manto",
+   "embalse",
+   "tiempo atmosférico"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es manto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2006",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: centro metálico del planeta?",
+  "opciones": [
+   "hibernación",
+   "núcleo terrestre",
+   "deforestación",
+   "anillos de crecimiento"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es núcleo terrestre.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2007",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: capa sólida más externa?",
+  "opciones": [
+   "nectarívoro",
+   "corteza terrestre",
+   "falla",
+   "reciclaje"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es corteza terrestre.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2008",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: capa de aire donde ocurre el tiempo?",
+  "opciones": [
+   "acuífero",
+   "resina",
+   "troposfera",
+   "deforestación"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es troposfera.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2009",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: capa que contiene el ozono?",
+  "opciones": [
+   "roca ígnea",
+   "estratosfera",
+   "aurora",
+   "azabache"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es estratosfera.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2010",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: condiciones atmosféricas medias de muchos años?",
+  "opciones": [
+   "ciclo del agua",
+   "resina",
+   "clima",
+   "atolón"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es clima.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2011",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: estado de la atmósfera en un momento?",
+  "opciones": [
+   "estratosfera",
+   "frente frío",
+   "plataforma continental",
+   "tiempo atmosférico"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es tiempo atmosférico.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2012",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: vapor de agua presente en el aire?",
+  "opciones": [
+   "roca metamórfica",
+   "humedad",
+   "energía eólica",
+   "borrasca"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es humedad.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2013",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: zona de alta presión y tiempo estable?",
+  "opciones": [
+   "anticiclón",
+   "núcleo terrestre",
+   "troposfera",
+   "mimetismo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es anticiclón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2014",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: zona de baja presión y mal tiempo?",
+  "opciones": [
+   "borrasca",
+   "aurora",
+   "cayo",
+   "espora"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es borrasca.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2015",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: avance de aire fresco que desplaza al cálido?",
+  "opciones": [
+   "energía eólica",
+   "savia",
+   "biomasa",
+   "frente frío"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es frente frío.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2016",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: recorrido de evaporación, lluvia y retorno?",
+  "opciones": [
+   "ciclo del agua",
+   "gema",
+   "hierba",
+   "hipocentro"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es ciclo del agua.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2017",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: paso del agua hacia el interior del suelo?",
+  "opciones": [
+   "infiltración",
+   "carroñero",
+   "bulbo",
+   "rápidos"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es infiltración.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2018",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: agua de lluvia que corre por la superficie?",
+  "opciones": [
+   "barrera coralina",
+   "azabache",
+   "plataforma continental",
+   "escorrentía"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es escorrentía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2019",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: reserva de agua subterránea en rocas?",
+  "opciones": [
+   "reforestación",
+   "acuífero",
+   "yeso",
+   "aurora"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es acuífero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2020",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: territorio que drena a un mismo río?",
+  "opciones": [
+   "plataforma continental",
+   "fosa oceánica",
+   "sismógrafo",
+   "cuenca hidrográfica"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es cuenca hidrográfica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2021",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: lecho por donde corre un río?",
+  "opciones": [
+   "especie invasora",
+   "cauce",
+   "hibernación",
+   "pizarra"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es cauce.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2022",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: punto donde un río vierte sus aguas?",
+  "opciones": [
+   "reforestación",
+   "resina",
+   "desembocadura",
+   "falla"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es desembocadura.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2023",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: curva pronunciada de un río?",
+  "opciones": [
+   "energía eólica",
+   "meandro",
+   "camuflaje",
+   "frente frío"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es meandro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2024",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: tramo de río veloz y rocoso?",
+  "opciones": [
+   "rápidos",
+   "tiempo atmosférico",
+   "núcleo terrestre",
+   "biosfera"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es rápidos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2025",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: pequeña masa de agua quieta y poco profunda?",
+  "opciones": [
+   "efecto invernadero",
+   "roca sedimentaria",
+   "laguna",
+   "pizarra"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es laguna.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2026",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: lago artificial tras una presa?",
+  "opciones": [
+   "fiordo",
+   "embalse",
+   "azabache",
+   "cauce"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es embalse.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2027",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: entrada de mar profunda excavada por hielo?",
+  "opciones": [
+   "litosfera",
+   "fiordo",
+   "biosfera",
+   "pizarra"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es fiordo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2028",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: isla de coral en forma de anillo?",
+  "opciones": [
+   "árbol de hoja caduca",
+   "especie endémica",
+   "troposfera",
+   "atolón"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es atolón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2029",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: islote bajo y arenoso del Caribe?",
+  "opciones": [
+   "placa tectónica",
+   "infiltración",
+   "tiempo atmosférico",
+   "cayo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es cayo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2030",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: larga cadena de arrecifes paralela a la costa?",
+  "opciones": [
+   "barrera coralina",
+   "arbusto",
+   "fumarola",
+   "biosfera"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es barrera coralina.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2031",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: fondo marino poco profundo junto a tierra?",
+  "opciones": [
+   "recurso renovable",
+   "plataforma continental",
+   "troposfera",
+   "biomasa"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es plataforma continental.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2032",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: depresión más profunda del fondo marino?",
+  "opciones": [
+   "núcleo terrestre",
+   "hipocentro",
+   "ciclo del agua",
+   "fosa oceánica"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es fosa oceánica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2033",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: cordillera submarina?",
+  "opciones": [
+   "humedad",
+   "laguna",
+   "litosfera",
+   "dorsal oceánica"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es dorsal oceánica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2034",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué concepto de la naturaleza es: gran fragmento móvil de la capa rocosa?",
+  "opciones": [
+   "liquen",
+   "infiltración",
+   "placa tectónica",
+   "penumbra"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es placa tectónica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2035",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué concepto de la naturaleza es: fractura con desplazamiento de rocas?",
+  "opciones": [
+   "espora",
+   "laguna",
+   "hierba",
+   "falla"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es falla.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2036",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué concepto de la naturaleza es: punto de la superficie sobre el foco sísmico?",
+  "opciones": [
+   "pizarra",
+   "mineral",
+   "epicentro",
+   "plancton"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es epicentro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2037",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué concepto de la naturaleza es: punto interior donde se origina un sismo?",
+  "opciones": [
+   "placa tectónica",
+   "hipocentro",
+   "enredadera",
+   "liquen"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es hipocentro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2038",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué concepto de la naturaleza es: aparato que registra temblores?",
+  "opciones": [
+   "fosa oceánica",
+   "sismógrafo",
+   "troposfera",
+   "camuflaje"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es sismógrafo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2039",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué concepto de la naturaleza es: gran depresión por colapso volcánico?",
+  "opciones": [
+   "caldera",
+   "ámbar",
+   "fertilidad",
+   "nectarívoro"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es caldera.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2040",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué concepto de la naturaleza es: emisión de gases volcánicos?",
+  "opciones": [
+   "perla",
+   "fumarola",
+   "especie invasora",
+   "turba"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es fumarola.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2041",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué concepto de la naturaleza es: la formada al enfriarse el magma?",
+  "opciones": [
+   "roca ígnea",
+   "resina",
+   "recurso renovable",
+   "fertilidad"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es roca ígnea.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2042",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué concepto de la naturaleza es: la formada por capas depositadas?",
+  "opciones": [
+   "roca sedimentaria",
+   "resina",
+   "falla",
+   "penumbra"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es roca sedimentaria.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2043",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué concepto de la naturaleza es: la transformada por calor y presión?",
+  "opciones": [
+   "dorsal oceánica",
+   "roca metamórfica",
+   "meandro",
+   "anticiclón"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es roca metamórfica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2044",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué concepto de la naturaleza es: sólido natural inorgánico de composición definida?",
+  "opciones": [
+   "mineral",
+   "troposfera",
+   "fiordo",
+   "fertilidad"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es mineral.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2045",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué concepto de la naturaleza es: piedra preciosa tallada?",
+  "opciones": [
+   "corteza terrestre",
+   "liquen",
+   "humedad",
+   "gema"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es gema.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2046",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué concepto de la naturaleza es: resina vegetal fosilizada?",
+  "opciones": [
+   "energía solar",
+   "sal gema",
+   "ámbar",
+   "anticiclón"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es ámbar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2047",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué concepto de la naturaleza es: joya que produce una ostra?",
+  "opciones": [
+   "perla",
+   "núcleo terrestre",
+   "infiltración",
+   "recurso renovable"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es perla.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2048",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué concepto de la naturaleza es: capa irisada del interior de conchas?",
+  "opciones": [
+   "deforestación",
+   "árbol de hoja caduca",
+   "infiltración",
+   "nácar"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es nácar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2049",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué concepto de la naturaleza es: roca de cloruro de sodio?",
+  "opciones": [
+   "sal gema",
+   "crepúsculo",
+   "savia",
+   "reforestación"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es sal gema.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2050",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué concepto de la naturaleza es: mineral blando de sulfato de calcio?",
+  "opciones": [
+   "yeso",
+   "néctar",
+   "biomasa",
+   "falla"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es yeso.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2051",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué concepto de la naturaleza es: roca que se separa en láminas?",
+  "opciones": [
+   "dorsal oceánica",
+   "roca sedimentaria",
+   "pizarra",
+   "tiempo atmosférico"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es pizarra.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2052",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué concepto de la naturaleza es: piedra volcánica que puede flotar?",
+  "opciones": [
+   "manto",
+   "yeso",
+   "pómez",
+   "troposfera"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es pómez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2053",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué concepto de la naturaleza es: variedad negra y compacta de lignito?",
+  "opciones": [
+   "roca ígnea",
+   "néctar",
+   "azabache",
+   "infiltración"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es azabache.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2054",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué concepto de la naturaleza es: carbón joven de pantano?",
+  "opciones": [
+   "sal gema",
+   "frente frío",
+   "turba",
+   "conífera"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es turba.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2055",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué concepto de la naturaleza es: abono de restos descompuestos?",
+  "opciones": [
+   "anticiclón",
+   "compost",
+   "fertilidad",
+   "fosa oceánica"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es compost.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2056",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué concepto de la naturaleza es: capacidad del suelo para sostener cultivos?",
+  "opciones": [
+   "roca metamórfica",
+   "mineral",
+   "energía hidráulica",
+   "fertilidad"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es fertilidad.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2057",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué concepto de la naturaleza es: degradación de tierras hasta volverse áridas?",
+  "opciones": [
+   "hibernación",
+   "desertificación",
+   "efecto invernadero",
+   "borrasca"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es desertificación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2058",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué concepto de la naturaleza es: pérdida de masas forestales?",
+  "opciones": [
+   "deforestación",
+   "arbusto",
+   "reforestación",
+   "biomasa"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es deforestación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2059",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué concepto de la naturaleza es: plantar árboles donde se perdieron?",
+  "opciones": [
+   "sismógrafo",
+   "reforestación",
+   "penumbra",
+   "cauce"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es reforestación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2060",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué concepto de la naturaleza es: convertir residuos en material útil?",
+  "opciones": [
+   "nácar",
+   "yeso",
+   "reciclaje",
+   "energía geotérmica"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es reciclaje.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2061",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué concepto de la naturaleza es: introducción de sustancias dañinas en el ambiente?",
+  "opciones": [
+   "anticiclón",
+   "contaminación",
+   "azabache",
+   "gema"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es contaminación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2062",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué concepto de la naturaleza es: precipitación cargada de óxidos disueltos?",
+  "opciones": [
+   "migración",
+   "estratosfera",
+   "lluvia ácida",
+   "núcleo terrestre"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es lluvia ácida.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2063",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué concepto de la naturaleza es: retención de calor por gases del aire?",
+  "opciones": [
+   "arbusto",
+   "recurso renovable",
+   "roca ígnea",
+   "efecto invernadero"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es efecto invernadero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2064",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué concepto de la naturaleza es: aumento de la temperatura media del planeta?",
+  "opciones": [
+   "caldera",
+   "roca ígnea",
+   "calentamiento global",
+   "ámbar"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es calentamiento global.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2065",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué concepto de la naturaleza es: la que se obtiene del viento?",
+  "opciones": [
+   "energía eólica",
+   "roca sedimentaria",
+   "penumbra",
+   "energía geotérmica"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es energía eólica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2066",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué concepto de la naturaleza es: la que se obtiene de la luz del astro rey?",
+  "opciones": [
+   "biomasa",
+   "ciclo del agua",
+   "energía solar",
+   "cuenca hidrográfica"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es energía solar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2067",
+  "categoria": "Naturaleza",
+  "dificultad": "medio",
+  "pregunta": "¿Qué concepto de la naturaleza es: la que se obtiene del agua en movimiento?",
+  "opciones": [
+   "energía hidráulica",
+   "anillos de crecimiento",
+   "roca sedimentaria",
+   "migración"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es energía hidráulica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2068",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué concepto de la naturaleza es: la que se obtiene del calor interno?",
+  "opciones": [
+   "deforestación",
+   "epicentro",
+   "lluvia ácida",
+   "energía geotérmica"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es energía geotérmica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2069",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué concepto de la naturaleza es: materia orgánica usada como combustible?",
+  "opciones": [
+   "biomasa",
+   "perla",
+   "néctar",
+   "sal gema"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es biomasa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2070",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué concepto de la naturaleza es: el que se repone de forma natural?",
+  "opciones": [
+   "recurso renovable",
+   "hibernación",
+   "troposfera",
+   "escorrentía"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es recurso renovable.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2071",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué concepto de la naturaleza es: la que solo vive en un lugar?",
+  "opciones": [
+   "energía geotérmica",
+   "efecto invernadero",
+   "especie endémica",
+   "migración"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es especie endémica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2072",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué concepto de la naturaleza es: la introducida que daña el ecosistema?",
+  "opciones": [
+   "fosa oceánica",
+   "tubérculo",
+   "especie invasora",
+   "migración"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es especie invasora.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2073",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué concepto de la naturaleza es: la que ya no tiene individuos vivos?",
+  "opciones": [
+   "perla",
+   "enredadera",
+   "nácar",
+   "especie extinta"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es especie extinta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2074",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué concepto de la naturaleza es: área protegida para conservar la vida?",
+  "opciones": [
+   "fumarola",
+   "reciclaje",
+   "reserva natural",
+   "mimetismo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es reserva natural.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2075",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué concepto de la naturaleza es: desplazamiento estacional de animales?",
+  "opciones": [
+   "migración",
+   "biomasa",
+   "energía eólica",
+   "desembocadura"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es migración.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2076",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué concepto de la naturaleza es: letargo invernal de algunos animales?",
+  "opciones": [
+   "acuífero",
+   "hibernación",
+   "dorsal oceánica",
+   "espora"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es hibernación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2077",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué concepto de la naturaleza es: confundirse con el entorno?",
+  "opciones": [
+   "especie extinta",
+   "camuflaje",
+   "escorrentía",
+   "frente frío"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es camuflaje.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2078",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué concepto de la naturaleza es: parecerse a otra especie para protegerse?",
+  "opciones": [
+   "mimetismo",
+   "cenit",
+   "azabache",
+   "anillos de crecimiento"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es mimetismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2079",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué concepto de la naturaleza es: que se alimenta del néctar?",
+  "opciones": [
+   "anticiclón",
+   "recurso renovable",
+   "nectarívoro",
+   "espora"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es nectarívoro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2080",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué concepto de la naturaleza es: que come animales ya muertos?",
+  "opciones": [
+   "resina",
+   "borrasca",
+   "carroñero",
+   "fiordo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es carroñero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2081",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué concepto de la naturaleza es: que degrada restos orgánicos?",
+  "opciones": [
+   "descomponedor",
+   "estratosfera",
+   "plancton",
+   "reserva natural"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es descomponedor.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2082",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué concepto de la naturaleza es: organismos que flotan a la deriva?",
+  "opciones": [
+   "clima",
+   "plancton",
+   "atolón",
+   "enredadera"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es plancton.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2083",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué concepto de la naturaleza es: asociación de hongo y alga?",
+  "opciones": [
+   "energía solar",
+   "fertilidad",
+   "liquen",
+   "hidrosfera"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es liquen.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2084",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué concepto de la naturaleza es: planta que trepa sobre soportes?",
+  "opciones": [
+   "efecto invernadero",
+   "enredadera",
+   "savia",
+   "hipocentro"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es enredadera.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2085",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué concepto de la naturaleza es: planta leñosa baja y ramificada desde la base?",
+  "opciones": [
+   "embalse",
+   "arbusto",
+   "camuflaje",
+   "calentamiento global"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es arbusto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2086",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué concepto de la naturaleza es: planta de tallo blando?",
+  "opciones": [
+   "compost",
+   "deforestación",
+   "hierba",
+   "conífera"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es hierba.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2087",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué concepto de la naturaleza es: el que pierde el follaje cada temporada?",
+  "opciones": [
+   "árbol de hoja caduca",
+   "recurso renovable",
+   "laguna",
+   "lluvia ácida"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es árbol de hoja caduca.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2088",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué concepto de la naturaleza es: árbol que produce piñas?",
+  "opciones": [
+   "conífera",
+   "dorsal oceánica",
+   "azabache",
+   "embalse"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es conífera.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2089",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué concepto de la naturaleza es: célula con que se reproducen los helechos?",
+  "opciones": [
+   "penumbra",
+   "biomasa",
+   "cenit",
+   "espora"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es espora.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2090",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué concepto de la naturaleza es: tallo subterráneo como la cebolla?",
+  "opciones": [
+   "energía solar",
+   "efecto invernadero",
+   "clima",
+   "bulbo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es bulbo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2091",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué concepto de la naturaleza es: tallo subterráneo engrosado como la papa?",
+  "opciones": [
+   "nectarívoro",
+   "energía solar",
+   "migración",
+   "tubérculo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es tubérculo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2092",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué concepto de la naturaleza es: líquido que circula por las plantas?",
+  "opciones": [
+   "savia",
+   "núcleo terrestre",
+   "ámbar",
+   "reforestación"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es savia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2093",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué concepto de la naturaleza es: sustancia pegajosa que exudan los pinos?",
+  "opciones": [
+   "resina",
+   "laguna",
+   "caldera",
+   "bulbo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es resina.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2094",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué concepto de la naturaleza es: cubierta externa del tronco?",
+  "opciones": [
+   "recurso renovable",
+   "ciclo del agua",
+   "corteza de árbol",
+   "caldera"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es corteza de árbol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2095",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué concepto de la naturaleza es: marcas que revelan la edad de un tronco?",
+  "opciones": [
+   "recurso renovable",
+   "liquen",
+   "anillos de crecimiento",
+   "reserva natural"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es anillos de crecimiento.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2096",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué concepto de la naturaleza es: líquido dulce de las flores?",
+  "opciones": [
+   "energía geotérmica",
+   "azabache",
+   "recurso renovable",
+   "néctar"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es néctar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2097",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué concepto de la naturaleza es: sombra parcial?",
+  "opciones": [
+   "mimetismo",
+   "descomponedor",
+   "penumbra",
+   "migración"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es penumbra.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2098",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué concepto de la naturaleza es: claridad que precede a la salida del sol?",
+  "opciones": [
+   "deforestación",
+   "caldera",
+   "infiltración",
+   "aurora"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es aurora.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2099",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué concepto de la naturaleza es: claridad que queda tras la puesta del sol?",
+  "opciones": [
+   "hibernación",
+   "crepúsculo",
+   "escorrentía",
+   "especie endémica"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es crepúsculo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-2100",
+  "categoria": "Naturaleza",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué concepto de la naturaleza es: punto del cielo situado justo sobre el observador?",
+  "opciones": [
+   "dorsal oceánica",
+   "plancton",
+   "biosfera",
+   "cenit"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es cenit.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-3001",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿De qué color suelen ser las hojas sanas?",
+  "opciones": [
+   "Bosque",
+   "Verde",
+   "Invierno",
+   "Viento"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Verde.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-3002",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cae de las nubes cuando llueve?",
+  "opciones": [
+   "Viento",
+   "La Luna",
+   "Agua",
+   "Abeja"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Agua.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-3003",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué astro brilla de noche reflejando la luz solar?",
+  "opciones": [
+   "Estrellas",
+   "Verde",
+   "Viento",
+   "La Luna"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es La Luna.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-3004",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llama el aire en movimiento?",
+  "opciones": [
+   "Abeja",
+   "Bosque",
+   "Verde",
+   "Viento"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Viento.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-3005",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué estación del año es la más calurosa?",
+  "opciones": [
+   "Verde",
+   "Verano",
+   "Raíz",
+   "Bosque"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Verano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-3006",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué estación es la más fría?",
+  "opciones": [
+   "Verano",
+   "Raíz",
+   "Invierno",
+   "Estrellas"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Invierno.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-3007",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué parte del árbol está bajo tierra?",
+  "opciones": [
+   "Agua",
+   "La Luna",
+   "Raíz",
+   "Abeja"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Raíz.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-3008",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llama el conjunto grande de árboles?",
+  "opciones": [
+   "Raíz",
+   "Bosque",
+   "Verano",
+   "Abeja"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Bosque.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-3009",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué insecto recoge polen y vive en colmenas?",
+  "opciones": [
+   "Agua",
+   "La Luna",
+   "Abeja",
+   "Estrellas"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Abeja.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "NAT-3010",
+  "categoria": "Naturaleza",
+  "dificultad": "facil",
+  "pregunta": "¿Qué se ve en el cielo nocturno como puntos brillantes?",
+  "opciones": [
+   "Estrellas",
+   "Agua",
+   "Verano",
+   "Invierno"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Estrellas.",
+  "imagen": null,
+  "fuente": ""
+ }
+]

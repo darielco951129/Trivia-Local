@@ -1,0 +1,3442 @@
+[
+ {
+  "id": "CIN-0001",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Qué premio cinematográfico entrega la Academia de Artes y Ciencias Cinematográficas de Estados Unidos?",
+  "opciones": [
+   "BAFTA",
+   "Óscar",
+   "César",
+   "Goya"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La Academia estadounidense entrega los premios Óscar.",
+  "imagen": null,
+  "fuente": "Academy of Motion Picture Arts and Sciences"
+ },
+ {
+  "id": "CIN-0002",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Cómo se llama la persona que dirige la realización artística de una película?",
+  "opciones": [
+   "Montador",
+   "Director",
+   "Distribuidor",
+   "Proyeccionista"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "El director guía la puesta en escena y la visión cinematográfica.",
+  "imagen": null,
+  "fuente": "BFI"
+ },
+ {
+  "id": "CIN-0003",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué técnica de animación consiste en fotografiar objetos cuadro a cuadro moviéndolos ligeramente?",
+  "opciones": [
+   "Stop motion",
+   "Croma",
+   "Doblaje",
+   "Rotoscopia"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "El stop motion crea movimiento mediante fotografías sucesivas de objetos.",
+  "imagen": null,
+  "fuente": "BFI"
+ },
+ {
+  "id": "CIN-5001",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «Tiburón» (1975)?",
+  "opciones": [
+   "George Lucas",
+   "Martin Scorsese",
+   "Steven Spielberg",
+   "Ridley Scott"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "Respuesta: Steven Spielberg.",
+  "imagen": null,
+  "fuente": null
+ },
+ {
+  "id": "CIN-5002",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Qué hermanos organizaron la célebre proyección de cine en París en 1895?",
+  "opciones": [
+   "Wright",
+   "Grimm",
+   "Montgolfier",
+   "Lumière"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "Respuesta: Lumière.",
+  "imagen": null,
+  "fuente": null
+ },
+ {
+  "id": "CIN-1001",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «E.T., el extraterrestre»?",
+  "opciones": [
+   "Vittorio De Sica",
+   "Orson Welles",
+   "Clint Eastwood",
+   "Steven Spielberg"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Steven Spielberg.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1002",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «Titanic»?",
+  "opciones": [
+   "Hayao Miyazaki",
+   "Stanley Kubrick",
+   "James Cameron",
+   "Tomás Gutiérrez Alea"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es James Cameron.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1003",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «La guerra de las galaxias (1977)»?",
+  "opciones": [
+   "Martin Scorsese",
+   "Christopher Nolan",
+   "Pedro Almodóvar",
+   "George Lucas"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es George Lucas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1004",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «Psicosis»?",
+  "opciones": [
+   "David Fincher",
+   "Alfred Hitchcock",
+   "Milos Forman",
+   "Christopher Nolan"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Alfred Hitchcock.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1005",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «El padrino»?",
+  "opciones": [
+   "George Lucas",
+   "Francis Ford Coppola",
+   "Alfred Hitchcock",
+   "James Cameron"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Francis Ford Coppola.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1006",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «Taxi Driver»?",
+  "opciones": [
+   "George Lucas",
+   "Milos Forman",
+   "Damien Chazelle",
+   "Martin Scorsese"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Martin Scorsese.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1007",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «Pulp Fiction»?",
+  "opciones": [
+   "Guillermo del Toro",
+   "Quentin Tarantino",
+   "Federico Fellini",
+   "Stanley Kubrick"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Quentin Tarantino.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1008",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «Origen»?",
+  "opciones": [
+   "Quentin Tarantino",
+   "Christopher Nolan",
+   "Pedro Almodóvar",
+   "Roberto Benigni"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Christopher Nolan.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1009",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «El resplandor»?",
+  "opciones": [
+   "Milos Forman",
+   "Stanley Kubrick",
+   "Vittorio De Sica",
+   "Frank Darabont"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Stanley Kubrick.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1010",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «Gladiator»?",
+  "opciones": [
+   "Pedro Almodóvar",
+   "Hayao Miyazaki",
+   "Billy Wilder",
+   "Ridley Scott"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Ridley Scott.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1011",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «El señor de los anillos: La comunidad del anillo»?",
+  "opciones": [
+   "Frank Darabont",
+   "Tomás Gutiérrez Alea",
+   "Peter Jackson",
+   "Vittorio De Sica"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Peter Jackson.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1012",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «Eduardo Manostijeras»?",
+  "opciones": [
+   "Guillermo del Toro",
+   "Tim Burton",
+   "Milos Forman",
+   "Christopher Nolan"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Tim Burton.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1013",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «Tiempos modernos»?",
+  "opciones": [
+   "Charles Chaplin",
+   "Martin Scorsese",
+   "George Lucas",
+   "Steven Spielberg"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Charles Chaplin.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1014",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «Regreso al futuro»?",
+  "opciones": [
+   "Victor Fleming",
+   "David Fincher",
+   "Robert Zemeckis",
+   "Frank Darabont"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Robert Zemeckis.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1015",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «Memorias del subdesarrollo»?",
+  "opciones": [
+   "Charles Chaplin",
+   "Tomás Gutiérrez Alea",
+   "Roberto Benigni",
+   "Peter Jackson"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Tomás Gutiérrez Alea.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1016",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «Todo sobre mi madre»?",
+  "opciones": [
+   "James Cameron",
+   "Pedro Almodóvar",
+   "Steven Spielberg",
+   "Frank Darabont"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Pedro Almodóvar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1017",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «El viaje de Chihiro»?",
+  "opciones": [
+   "Sergio Leone",
+   "Alfred Hitchcock",
+   "Hayao Miyazaki",
+   "Frank Darabont"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Hayao Miyazaki.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1018",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «Los siete samuráis»?",
+  "opciones": [
+   "Stanley Kubrick",
+   "Martin Scorsese",
+   "Akira Kurosawa",
+   "Michael Curtiz"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Akira Kurosawa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1019",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «La dolce vita»?",
+  "opciones": [
+   "Federico Fellini",
+   "Steven Spielberg",
+   "George Lucas",
+   "Sergio Leone"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Federico Fellini.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1020",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «Con faldas y a lo loco»?",
+  "opciones": [
+   "Damien Chazelle",
+   "Stanley Kubrick",
+   "Billy Wilder",
+   "George Lucas"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Billy Wilder.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1021",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «Sin perdón»?",
+  "opciones": [
+   "Christopher Nolan",
+   "Clint Eastwood",
+   "Bong Joon-ho",
+   "Martin Scorsese"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Clint Eastwood.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1022",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «El club de la lucha»?",
+  "opciones": [
+   "James Cameron",
+   "Milos Forman",
+   "David Fincher",
+   "Stanley Kubrick"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es David Fincher.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1023",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «El laberinto del fauno»?",
+  "opciones": [
+   "Charles Chaplin",
+   "Vittorio De Sica",
+   "Guillermo del Toro",
+   "Frank Darabont"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Guillermo del Toro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1024",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «Gravity»?",
+  "opciones": [
+   "Akira Kurosawa",
+   "Alfonso Cuarón",
+   "Hayao Miyazaki",
+   "Pedro Almodóvar"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Alfonso Cuarón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1025",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «Ciudadano Kane»?",
+  "opciones": [
+   "Alfred Hitchcock",
+   "Tim Burton",
+   "Guillermo del Toro",
+   "Orson Welles"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Orson Welles.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1026",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «Cadena perpetua»?",
+  "opciones": [
+   "Damien Chazelle",
+   "Alfred Hitchcock",
+   "Guillermo del Toro",
+   "Frank Darabont"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Frank Darabont.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1027",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «La vida es bella»?",
+  "opciones": [
+   "Roberto Benigni",
+   "Sergio Leone",
+   "Charles Chaplin",
+   "Bong Joon-ho"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Roberto Benigni.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1028",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «Cinema Paradiso»?",
+  "opciones": [
+   "Akira Kurosawa",
+   "Giuseppe Tornatore",
+   "Francis Ford Coppola",
+   "Hayao Miyazaki"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Giuseppe Tornatore.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1029",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «Parásitos»?",
+  "opciones": [
+   "Quentin Tarantino",
+   "Bong Joon-ho",
+   "Ridley Scott",
+   "Alfred Hitchcock"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Bong Joon-ho.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1030",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «Ladrón de bicicletas»?",
+  "opciones": [
+   "Vittorio De Sica",
+   "Giuseppe Tornatore",
+   "George Lucas",
+   "Alfred Hitchcock"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Vittorio De Sica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1031",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «Casablanca»?",
+  "opciones": [
+   "Michael Curtiz",
+   "Roman Polanski",
+   "Victor Fleming",
+   "Alfonso Cuarón"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Michael Curtiz.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1032",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «El mago de Oz»?",
+  "opciones": [
+   "Victor Fleming",
+   "Clint Eastwood",
+   "George Lucas",
+   "Stanley Kubrick"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Victor Fleming.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1033",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «Amadeus»?",
+  "opciones": [
+   "Bong Joon-ho",
+   "Stanley Kubrick",
+   "Frank Darabont",
+   "Milos Forman"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Milos Forman.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1034",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirigió «El pianista»?",
+  "opciones": [
+   "Roman Polanski",
+   "James Cameron",
+   "Damien Chazelle",
+   "Akira Kurosawa"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Roman Polanski.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1035",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió «La La Land»?",
+  "opciones": [
+   "Hayao Miyazaki",
+   "Clint Eastwood",
+   "Damien Chazelle",
+   "Martin Scorsese"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Damien Chazelle.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1036",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió «El bueno, el feo y el malo»?",
+  "opciones": [
+   "George Lucas",
+   "Orson Welles",
+   "Sergio Leone",
+   "Alfred Hitchcock"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Sergio Leone.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1037",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió «Parque Jurásico»?",
+  "opciones": [
+   "David Fincher",
+   "Ridley Scott",
+   "Akira Kurosawa",
+   "Steven Spielberg"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Steven Spielberg.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1038",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió «Avatar»?",
+  "opciones": [
+   "Stanley Kubrick",
+   "Clint Eastwood",
+   "Christopher Nolan",
+   "James Cameron"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es James Cameron.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1039",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió «American Graffiti»?",
+  "opciones": [
+   "Hayao Miyazaki",
+   "Roman Polanski",
+   "George Lucas",
+   "Tomás Gutiérrez Alea"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es George Lucas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1040",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió «Los pájaros»?",
+  "opciones": [
+   "Guillermo del Toro",
+   "Roman Polanski",
+   "Roberto Benigni",
+   "Alfred Hitchcock"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Alfred Hitchcock.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1041",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió «Apocalypse Now»?",
+  "opciones": [
+   "Francis Ford Coppola",
+   "Christopher Nolan",
+   "Ridley Scott",
+   "Vittorio De Sica"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Francis Ford Coppola.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1042",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió «Toro salvaje»?",
+  "opciones": [
+   "Billy Wilder",
+   "Tim Burton",
+   "Martin Scorsese",
+   "Robert Zemeckis"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Martin Scorsese.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1043",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió «Reservoir Dogs»?",
+  "opciones": [
+   "Quentin Tarantino",
+   "Frank Darabont",
+   "Damien Chazelle",
+   "David Fincher"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Quentin Tarantino.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1044",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió «Interstellar»?",
+  "opciones": [
+   "Christopher Nolan",
+   "Giuseppe Tornatore",
+   "Alfonso Cuarón",
+   "Ridley Scott"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Christopher Nolan.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1045",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió «2001: Una odisea del espacio»?",
+  "opciones": [
+   "George Lucas",
+   "Clint Eastwood",
+   "Stanley Kubrick",
+   "Sergio Leone"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Stanley Kubrick.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1046",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió «Blade Runner»?",
+  "opciones": [
+   "Giuseppe Tornatore",
+   "Clint Eastwood",
+   "Ridley Scott",
+   "David Fincher"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Ridley Scott.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1047",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió «Big Fish»?",
+  "opciones": [
+   "Tim Burton",
+   "Federico Fellini",
+   "David Fincher",
+   "Damien Chazelle"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Tim Burton.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1048",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió «La quimera del oro»?",
+  "opciones": [
+   "Damien Chazelle",
+   "Christopher Nolan",
+   "Charles Chaplin",
+   "Ridley Scott"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Charles Chaplin.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1049",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió «Forrest Gump»?",
+  "opciones": [
+   "David Fincher",
+   "Francis Ford Coppola",
+   "Robert Zemeckis",
+   "Vittorio De Sica"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Robert Zemeckis.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1050",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió «La muerte de un burócrata»?",
+  "opciones": [
+   "Victor Fleming",
+   "Michael Curtiz",
+   "Orson Welles",
+   "Tomás Gutiérrez Alea"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Tomás Gutiérrez Alea.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1051",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió «Volver»?",
+  "opciones": [
+   "Pedro Almodóvar",
+   "Martin Scorsese",
+   "Alfred Hitchcock",
+   "Stanley Kubrick"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Pedro Almodóvar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1052",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió «Mi vecino Totoro»?",
+  "opciones": [
+   "Damien Chazelle",
+   "Hayao Miyazaki",
+   "Milos Forman",
+   "Akira Kurosawa"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Hayao Miyazaki.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1053",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió «Rashomon»?",
+  "opciones": [
+   "Guillermo del Toro",
+   "Orson Welles",
+   "Akira Kurosawa",
+   "Roberto Benigni"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Akira Kurosawa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1054",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió «Amarcord»?",
+  "opciones": [
+   "Michael Curtiz",
+   "Federico Fellini",
+   "Guillermo del Toro",
+   "Sergio Leone"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Federico Fellini.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1055",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió «El apartamento»?",
+  "opciones": [
+   "James Cameron",
+   "Billy Wilder",
+   "Ridley Scott",
+   "Hayao Miyazaki"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Billy Wilder.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1056",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió «Million Dollar Baby»?",
+  "opciones": [
+   "Stanley Kubrick",
+   "Christopher Nolan",
+   "Tim Burton",
+   "Clint Eastwood"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Clint Eastwood.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1057",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió «Seven»?",
+  "opciones": [
+   "Alfred Hitchcock",
+   "Quentin Tarantino",
+   "David Fincher",
+   "Sergio Leone"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es David Fincher.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1058",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió «La forma del agua»?",
+  "opciones": [
+   "Guillermo del Toro",
+   "Quentin Tarantino",
+   "Robert Zemeckis",
+   "Hayao Miyazaki"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Guillermo del Toro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1059",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió «Roma»?",
+  "opciones": [
+   "Damien Chazelle",
+   "Alfonso Cuarón",
+   "Martin Scorsese",
+   "Francis Ford Coppola"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Alfonso Cuarón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1060",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió «Sed de mal»?",
+  "opciones": [
+   "Orson Welles",
+   "Tim Burton",
+   "Roman Polanski",
+   "Bong Joon-ho"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Orson Welles.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1061",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió «La milla verde»?",
+  "opciones": [
+   "Alfonso Cuarón",
+   "Frank Darabont",
+   "Milos Forman",
+   "Federico Fellini"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Frank Darabont.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1062",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió «Alguien voló sobre el nido del cuco»?",
+  "opciones": [
+   "Charles Chaplin",
+   "Victor Fleming",
+   "Pedro Almodóvar",
+   "Milos Forman"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Milos Forman.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1063",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió «Érase una vez en América»?",
+  "opciones": [
+   "Bong Joon-ho",
+   "Sergio Leone",
+   "Alfonso Cuarón",
+   "Damien Chazelle"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Sergio Leone.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1064",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió «La lista de Schindler»?",
+  "opciones": [
+   "Victor Fleming",
+   "Martin Scorsese",
+   "Akira Kurosawa",
+   "Steven Spielberg"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Steven Spielberg.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1065",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió «Terminator»?",
+  "opciones": [
+   "Robert Zemeckis",
+   "Steven Spielberg",
+   "Sergio Leone",
+   "James Cameron"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es James Cameron.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1066",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió «Vértigo»?",
+  "opciones": [
+   "Roman Polanski",
+   "Milos Forman",
+   "Martin Scorsese",
+   "Alfred Hitchcock"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Alfred Hitchcock.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1067",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "¿Quién dirigió «La conversación»?",
+  "opciones": [
+   "Roman Polanski",
+   "Bong Joon-ho",
+   "Francis Ford Coppola",
+   "George Lucas"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Francis Ford Coppola.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1068",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dirigió «Uno de los nuestros»?",
+  "opciones": [
+   "Michael Curtiz",
+   "Steven Spielberg",
+   "Martin Scorsese",
+   "Robert Zemeckis"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Martin Scorsese.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1069",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dirigió «Django desencadenado»?",
+  "opciones": [
+   "Steven Spielberg",
+   "Sergio Leone",
+   "Quentin Tarantino",
+   "Stanley Kubrick"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Quentin Tarantino.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1070",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dirigió «Memento»?",
+  "opciones": [
+   "Roman Polanski",
+   "David Fincher",
+   "Christopher Nolan",
+   "Sergio Leone"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Christopher Nolan.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1071",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dirigió «La naranja mecánica»?",
+  "opciones": [
+   "Damien Chazelle",
+   "Giuseppe Tornatore",
+   "Sergio Leone",
+   "Stanley Kubrick"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Stanley Kubrick.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1072",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dirigió «Alien, el octavo pasajero»?",
+  "opciones": [
+   "Clint Eastwood",
+   "Vittorio De Sica",
+   "Stanley Kubrick",
+   "Ridley Scott"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Ridley Scott.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1073",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dirigió «Ed Wood»?",
+  "opciones": [
+   "Tim Burton",
+   "Stanley Kubrick",
+   "Peter Jackson",
+   "Akira Kurosawa"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Tim Burton.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1074",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dirigió «El gran dictador»?",
+  "opciones": [
+   "Bong Joon-ho",
+   "George Lucas",
+   "Orson Welles",
+   "Charles Chaplin"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Charles Chaplin.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1075",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dirigió «Náufrago»?",
+  "opciones": [
+   "Robert Zemeckis",
+   "Roberto Benigni",
+   "Billy Wilder",
+   "James Cameron"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Robert Zemeckis.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1076",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dirigió «Fresa y chocolate»?",
+  "opciones": [
+   "Martin Scorsese",
+   "Steven Spielberg",
+   "Tomás Gutiérrez Alea",
+   "Frank Darabont"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Tomás Gutiérrez Alea.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1077",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dirigió «Hable con ella»?",
+  "opciones": [
+   "Michael Curtiz",
+   "Federico Fellini",
+   "Orson Welles",
+   "Pedro Almodóvar"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Pedro Almodóvar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1078",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dirigió «La princesa Mononoke»?",
+  "opciones": [
+   "Hayao Miyazaki",
+   "Guillermo del Toro",
+   "Frank Darabont",
+   "Michael Curtiz"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Hayao Miyazaki.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1079",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dirigió «Ran»?",
+  "opciones": [
+   "Victor Fleming",
+   "Alfonso Cuarón",
+   "Ridley Scott",
+   "Akira Kurosawa"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Akira Kurosawa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1080",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dirigió «La strada»?",
+  "opciones": [
+   "Ridley Scott",
+   "James Cameron",
+   "Federico Fellini",
+   "Tim Burton"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Federico Fellini.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1081",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dirigió «El crepúsculo de los dioses»?",
+  "opciones": [
+   "Orson Welles",
+   "Stanley Kubrick",
+   "Federico Fellini",
+   "Billy Wilder"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Billy Wilder.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1082",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dirigió «Gran Torino»?",
+  "opciones": [
+   "Hayao Miyazaki",
+   "Roman Polanski",
+   "Federico Fellini",
+   "Clint Eastwood"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Clint Eastwood.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1083",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dirigió «Zodiac»?",
+  "opciones": [
+   "Akira Kurosawa",
+   "Bong Joon-ho",
+   "Guillermo del Toro",
+   "David Fincher"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es David Fincher.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1084",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dirigió «Y tu mamá también»?",
+  "opciones": [
+   "Robert Zemeckis",
+   "Milos Forman",
+   "Roberto Benigni",
+   "Alfonso Cuarón"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Alfonso Cuarón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1085",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dirigió «En busca del arca perdida»?",
+  "opciones": [
+   "Quentin Tarantino",
+   "Steven Spielberg",
+   "Martin Scorsese",
+   "Ridley Scott"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Steven Spielberg.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1086",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dirigió «Aliens: El regreso»?",
+  "opciones": [
+   "James Cameron",
+   "Peter Jackson",
+   "Pedro Almodóvar",
+   "George Lucas"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es James Cameron.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1087",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dirigió «La ventana indiscreta»?",
+  "opciones": [
+   "Alfred Hitchcock",
+   "Akira Kurosawa",
+   "Peter Jackson",
+   "Victor Fleming"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Alfred Hitchcock.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1088",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dirigió «Infiltrados»?",
+  "opciones": [
+   "Martin Scorsese",
+   "Roberto Benigni",
+   "Charles Chaplin",
+   "Steven Spielberg"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Martin Scorsese.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1089",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dirigió «Malditos bastardos»?",
+  "opciones": [
+   "Bong Joon-ho",
+   "Alfred Hitchcock",
+   "Tomás Gutiérrez Alea",
+   "Quentin Tarantino"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Quentin Tarantino.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1090",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dirigió «Dunkerque»?",
+  "opciones": [
+   "Alfonso Cuarón",
+   "Alfred Hitchcock",
+   "Quentin Tarantino",
+   "Christopher Nolan"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Christopher Nolan.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1091",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dirigió «Senderos de gloria»?",
+  "opciones": [
+   "Christopher Nolan",
+   "Stanley Kubrick",
+   "Akira Kurosawa",
+   "Federico Fellini"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Stanley Kubrick.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1092",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dirigió «Thelma y Louise»?",
+  "opciones": [
+   "Ridley Scott",
+   "Victor Fleming",
+   "Alfred Hitchcock",
+   "Tomás Gutiérrez Alea"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Ridley Scott.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1093",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dirigió «Luces de la ciudad»?",
+  "opciones": [
+   "Frank Darabont",
+   "Christopher Nolan",
+   "Charles Chaplin",
+   "Vittorio De Sica"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Charles Chaplin.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1094",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dirigió «Mujeres al borde de un ataque de nervios»?",
+  "opciones": [
+   "Pedro Almodóvar",
+   "Roman Polanski",
+   "Milos Forman",
+   "Roberto Benigni"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Pedro Almodóvar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1095",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dirigió «Salvar al soldado Ryan»?",
+  "opciones": [
+   "Victor Fleming",
+   "Christopher Nolan",
+   "Peter Jackson",
+   "Steven Spielberg"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Steven Spielberg.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1096",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dirigió «Con la muerte en los talones»?",
+  "opciones": [
+   "Robert Zemeckis",
+   "Tim Burton",
+   "Alfred Hitchcock",
+   "Damien Chazelle"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Alfred Hitchcock.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1097",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dirigió «El lobo de Wall Street»?",
+  "opciones": [
+   "Giuseppe Tornatore",
+   "Sergio Leone",
+   "Billy Wilder",
+   "Martin Scorsese"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Martin Scorsese.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1098",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dirigió «Oppenheimer»?",
+  "opciones": [
+   "Sergio Leone",
+   "Tomás Gutiérrez Alea",
+   "Guillermo del Toro",
+   "Christopher Nolan"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Christopher Nolan.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1099",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dirigió «Encuentros en la tercera fase»?",
+  "opciones": [
+   "Christopher Nolan",
+   "James Cameron",
+   "Steven Spielberg",
+   "Alfonso Cuarón"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Steven Spielberg.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-1100",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién dirigió «Rebeca»?",
+  "opciones": [
+   "Francis Ford Coppola",
+   "Sergio Leone",
+   "Alfred Hitchcock",
+   "Vittorio De Sica"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Alfred Hitchcock.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2001",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «Titanic», ¿qué intérprete dio vida a este personaje: Jack Dawson?",
+  "opciones": [
+   "Penélope Cruz",
+   "Denzel Washington",
+   "Leonardo DiCaprio",
+   "Vladimir Cruz"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Leonardo DiCaprio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2002",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «Titanic», ¿qué intérprete dio vida a este personaje: Rose?",
+  "opciones": [
+   "Kate Winslet",
+   "Joaquin Phoenix",
+   "Hilary Swank",
+   "Clark Gable"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Kate Winslet.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2003",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «Forrest Gump», ¿qué intérprete dio vida a este personaje: el protagonista?",
+  "opciones": [
+   "Marilyn Monroe",
+   "Tim Robbins",
+   "Tom Hanks",
+   "Gene Kelly"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Tom Hanks.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2004",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «El padrino», ¿qué intérprete dio vida a este personaje: Vito Corleone?",
+  "opciones": [
+   "Marlon Brando",
+   "Chadwick Boseman",
+   "Anthony Perkins",
+   "Anthony Hopkins"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Marlon Brando.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2005",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «El padrino», ¿qué intérprete dio vida a este personaje: Michael Corleone?",
+  "opciones": [
+   "Chadwick Boseman",
+   "Al Pacino",
+   "Liam Neeson",
+   "Tom Hanks"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Al Pacino.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2006",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «Gladiator», ¿qué intérprete dio vida a este personaje: Máximo?",
+  "opciones": [
+   "Russell Crowe",
+   "Patrick Swayze",
+   "Harrison Ford",
+   "Uma Thurman"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Russell Crowe.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2007",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «Matrix», ¿qué intérprete dio vida a este personaje: Neo?",
+  "opciones": [
+   "Keanu Reeves",
+   "Henry Fonda",
+   "Harrison Ford",
+   "Tom Hanks"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Keanu Reeves.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2008",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «Matrix», ¿qué intérprete dio vida a este personaje: Morfeo?",
+  "opciones": [
+   "Ingrid Bergman",
+   "Giulietta Masina",
+   "Christopher Lloyd",
+   "Laurence Fishburne"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Laurence Fishburne.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2009",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «Terminator», ¿qué intérprete dio vida a este personaje: el cyborg?",
+  "opciones": [
+   "Daniel Radcliffe",
+   "Bruce Willis",
+   "Arnold Schwarzenegger",
+   "Anthony Hopkins"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Arnold Schwarzenegger.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2010",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «Rocky», ¿qué intérprete dio vida a este personaje: Rocky Balboa?",
+  "opciones": [
+   "Harrison Ford",
+   "Sylvester Stallone",
+   "Kristen Stewart",
+   "Yalitza Aparicio"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Sylvester Stallone.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2011",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «En busca del arca perdida», ¿qué intérprete dio vida a este personaje: Indiana Jones?",
+  "opciones": [
+   "Edward Norton",
+   "Bruce Willis",
+   "Harrison Ford",
+   "Mel Gibson"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Harrison Ford.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2012",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «Piratas del Caribe», ¿qué intérprete dio vida a este personaje: Jack Sparrow?",
+  "opciones": [
+   "Clark Gable",
+   "Jodie Foster",
+   "Johnny Depp",
+   "Bruce Lee"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Johnny Depp.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2013",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «Iron Man», ¿qué intérprete dio vida a este personaje: Tony Stark?",
+  "opciones": [
+   "Robert Downey Jr.",
+   "Julia Roberts",
+   "Roberto Benigni",
+   "Mel Gibson"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Robert Downey Jr..",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2014",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «El silencio de los corderos», ¿qué intérprete dio vida a este personaje: Hannibal Lecter?",
+  "opciones": [
+   "Gene Kelly",
+   "Anthony Hopkins",
+   "Dustin Hoffman",
+   "Julie Andrews"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Anthony Hopkins.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2015",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «El silencio de los corderos», ¿qué intérprete dio vida a este personaje: Clarice Starling?",
+  "opciones": [
+   "Edward Norton",
+   "Jodie Foster",
+   "Vivien Leigh",
+   "Olivia Newton-John"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Jodie Foster.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2016",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «Taxi Driver», ¿qué intérprete dio vida a este personaje: Travis Bickle?",
+  "opciones": [
+   "Keanu Reeves",
+   "Robert De Niro",
+   "Jackie Chan",
+   "Yalitza Aparicio"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Robert De Niro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2017",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «El resplandor», ¿qué intérprete dio vida a este personaje: Jack Torrance?",
+  "opciones": [
+   "Will Smith",
+   "Arnold Schwarzenegger",
+   "Macaulay Culkin",
+   "Jack Nicholson"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Jack Nicholson.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2018",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «Pretty Woman», ¿qué intérprete dio vida a este personaje: Vivian Ward?",
+  "opciones": [
+   "Olivia Newton-John",
+   "Rami Malek",
+   "Will Smith",
+   "Julia Roberts"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Julia Roberts.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2019",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «La máscara», ¿qué intérprete dio vida a este personaje: Stanley Ipkiss?",
+  "opciones": [
+   "Gal Gadot",
+   "Sam Worthington",
+   "Kate Winslet",
+   "Jim Carrey"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Jim Carrey.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2020",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «Braveheart», ¿qué intérprete dio vida a este personaje: William Wallace?",
+  "opciones": [
+   "James Stewart",
+   "Brad Pitt",
+   "Sigourney Weaver",
+   "Mel Gibson"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Mel Gibson.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2021",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «Duro de matar», ¿qué intérprete dio vida a este personaje: John McClane?",
+  "opciones": [
+   "Bruce Willis",
+   "Marlon Brando",
+   "Vladimir Cruz",
+   "Jennifer Grey"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Bruce Willis.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2022",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «Misión imposible», ¿qué intérprete dio vida a este personaje: Ethan Hunt?",
+  "opciones": [
+   "Laurence Fishburne",
+   "Tom Cruise",
+   "Robin Williams",
+   "Christopher Lloyd"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Tom Cruise.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2023",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «El club de la lucha», ¿qué intérprete dio vida a este personaje: Tyler Durden?",
+  "opciones": [
+   "Eddie Redmayne",
+   "Jack Nicholson",
+   "Brad Pitt",
+   "Julia Roberts"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Brad Pitt.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2024",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «El club de la lucha», ¿qué intérprete dio vida a este personaje: el narrador?",
+  "opciones": [
+   "Audrey Hepburn",
+   "Sandra Bullock",
+   "Ben Kingsley",
+   "Edward Norton"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Edward Norton.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2025",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «Cadena perpetua», ¿qué intérprete dio vida a este personaje: Andy Dufresne?",
+  "opciones": [
+   "Brad Pitt",
+   "Tim Robbins",
+   "Louise Fletcher",
+   "Johnny Depp"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Tim Robbins.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2026",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «Cadena perpetua», ¿qué intérprete dio vida a este personaje: Red?",
+  "opciones": [
+   "Elijah Wood",
+   "Leonardo DiCaprio",
+   "Morgan Freeman",
+   "Brad Pitt"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Morgan Freeman.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2027",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «Amélie», ¿qué intérprete dio vida a este personaje: la protagonista?",
+  "opciones": [
+   "Viggo Mortensen",
+   "Audrey Tautou",
+   "Penélope Cruz",
+   "Emma Stone"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Audrey Tautou.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2029",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «El pianista», ¿qué intérprete dio vida a este personaje: Władysław Szpilman?",
+  "opciones": [
+   "Liam Neeson",
+   "Jackie Chan",
+   "Adrien Brody",
+   "Whoopi Goldberg"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Adrien Brody.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2030",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «La lista de Schindler», ¿qué intérprete dio vida a este personaje: Oskar Schindler?",
+  "opciones": [
+   "Colin Firth",
+   "Louise Fletcher",
+   "Liam Neeson",
+   "Henry Fonda"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Liam Neeson.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2031",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «Joker (2019)», ¿qué intérprete dio vida a este personaje: Arthur Fleck?",
+  "opciones": [
+   "Joaquin Phoenix",
+   "Vladimir Cruz",
+   "Adrien Brody",
+   "Keanu Reeves"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Joaquin Phoenix.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2032",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «El caballero oscuro», ¿qué intérprete dio vida a este personaje: el Joker?",
+  "opciones": [
+   "Marcello Mastroianni",
+   "Kristen Stewart",
+   "Heath Ledger",
+   "Vladimir Cruz"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Heath Ledger.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2033",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «Black Panther», ¿qué intérprete dio vida a este personaje: T'Challa?",
+  "opciones": [
+   "Bruce Willis",
+   "Kristen Stewart",
+   "Chadwick Boseman",
+   "Audrey Tautou"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Chadwick Boseman.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2034",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «Men in Black», ¿qué intérprete dio vida a este personaje: el agente J?",
+  "opciones": [
+   "Vivien Leigh",
+   "Robin Williams",
+   "Will Smith",
+   "Rami Malek"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Will Smith.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2035",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "En «Alien», ¿qué intérprete dio vida a este personaje: Ripley?",
+  "opciones": [
+   "Tom Cruise",
+   "Rowan Atkinson",
+   "Gregory Peck",
+   "Sigourney Weaver"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Sigourney Weaver.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2036",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "En «Kill Bill», ¿qué intérprete dio vida a este personaje: la Novia?",
+  "opciones": [
+   "Benedict Cumberbatch",
+   "Harrison Ford",
+   "Robert De Niro",
+   "Uma Thurman"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Uma Thurman.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2037",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "En «Desayuno con diamantes», ¿qué intérprete dio vida a este personaje: Holly Golightly?",
+  "opciones": [
+   "Brad Pitt",
+   "Mel Gibson",
+   "Chadwick Boseman",
+   "Audrey Hepburn"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Audrey Hepburn.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2038",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "En «Casablanca», ¿qué intérprete dio vida a este personaje: Rick Blaine?",
+  "opciones": [
+   "Humphrey Bogart",
+   "Roberto Benigni",
+   "Ben Kingsley",
+   "Michelle Yeoh"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Humphrey Bogart.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2039",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "En «Casablanca», ¿qué intérprete dio vida a este personaje: Ilsa?",
+  "opciones": [
+   "Ian McKellen",
+   "Macaulay Culkin",
+   "Ingrid Bergman",
+   "Sandra Bullock"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Ingrid Bergman.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2040",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "En «Lo que el viento se llevó», ¿qué intérprete dio vida a este personaje: Scarlett O'Hara?",
+  "opciones": [
+   "Vivien Leigh",
+   "Hilary Swank",
+   "Kristen Stewart",
+   "Tom Cruise"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Vivien Leigh.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2041",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "En «Lo que el viento se llevó», ¿qué intérprete dio vida a este personaje: Rhett Butler?",
+  "opciones": [
+   "Clark Gable",
+   "Hugh Jackman",
+   "Johnny Depp",
+   "Chadwick Boseman"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Clark Gable.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2042",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "En «Cantando bajo la lluvia», ¿qué intérprete dio vida a este personaje: Don Lockwood?",
+  "opciones": [
+   "Sigourney Weaver",
+   "Gene Kelly",
+   "Gregory Peck",
+   "Harrison Ford"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Gene Kelly.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2043",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "En «Con faldas y a lo loco», ¿qué intérprete dio vida a este personaje: Sugar?",
+  "opciones": [
+   "Marilyn Monroe",
+   "Louise Fletcher",
+   "Javier Bardem",
+   "Macaulay Culkin"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Marilyn Monroe.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2044",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "En «Psicosis», ¿qué intérprete dio vida a este personaje: Norman Bates?",
+  "opciones": [
+   "Emma Stone",
+   "Joaquin Phoenix",
+   "Charlize Theron",
+   "Anthony Perkins"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Anthony Perkins.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2045",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "En «Vértigo», ¿qué intérprete dio vida a este personaje: Scottie?",
+  "opciones": [
+   "Sandra Bullock",
+   "Tom Cruise",
+   "Gene Kelly",
+   "James Stewart"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es James Stewart.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2046",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "En «Regreso al futuro», ¿qué intérprete dio vida a este personaje: Marty McFly?",
+  "opciones": [
+   "Jack Nicholson",
+   "Michael J. Fox",
+   "Dustin Hoffman",
+   "Elijah Wood"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Michael J. Fox.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2047",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "En «Regreso al futuro», ¿qué intérprete dio vida a este personaje: el Doc Brown?",
+  "opciones": [
+   "Robert De Niro",
+   "Olivia Newton-John",
+   "Benedict Cumberbatch",
+   "Christopher Lloyd"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Christopher Lloyd.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2048",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "En «El diablo viste de Prada», ¿qué intérprete dio vida a este personaje: Miranda Priestly?",
+  "opciones": [
+   "Robert De Niro",
+   "Javier Bardem",
+   "Meryl Streep",
+   "Humphrey Bogart"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Meryl Streep.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2049",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "En «Cisne negro», ¿qué intérprete dio vida a este personaje: Nina?",
+  "opciones": [
+   "Natalie Portman",
+   "Heath Ledger",
+   "Charlize Theron",
+   "Charlton Heston"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Natalie Portman.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2050",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "En «Erin Brockovich», ¿qué intérprete dio vida a este personaje: la protagonista?",
+  "opciones": [
+   "Julia Roberts",
+   "Morgan Freeman",
+   "Hugh Jackman",
+   "Emma Stone"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Julia Roberts.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2051",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "En «Monster», ¿qué intérprete dio vida a este personaje: Aileen Wuornos?",
+  "opciones": [
+   "Marlon Brando",
+   "Charlize Theron",
+   "Jean Reno",
+   "F. Murray Abraham"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Charlize Theron.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2052",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "En «Million Dollar Baby», ¿qué intérprete dio vida a este personaje: la boxeadora?",
+  "opciones": [
+   "Will Smith",
+   "Audrey Tautou",
+   "Hilary Swank",
+   "Brad Pitt"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Hilary Swank.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2053",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "En «Speed», ¿qué intérprete dio vida a este personaje: Annie?",
+  "opciones": [
+   "Jim Carrey",
+   "Margot Robbie",
+   "Sandra Bullock",
+   "Morgan Freeman"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Sandra Bullock.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2054",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "En «Ghost», ¿qué intérprete dio vida a este personaje: Sam Wheat?",
+  "opciones": [
+   "Vivien Leigh",
+   "Jamie Foxx",
+   "Patrick Swayze",
+   "Giulietta Masina"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Patrick Swayze.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2055",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "En «Ghost», ¿qué intérprete dio vida a este personaje: la médium?",
+  "opciones": [
+   "Macaulay Culkin",
+   "Ryan Gosling",
+   "Whoopi Goldberg",
+   "Tom Cruise"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Whoopi Goldberg.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2056",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "En «Dirty Dancing», ¿qué intérprete dio vida a este personaje: Baby?",
+  "opciones": [
+   "Elijah Wood",
+   "Jennifer Grey",
+   "Whoopi Goldberg",
+   "Robert De Niro"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Jennifer Grey.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2057",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "En «Grease», ¿qué intérprete dio vida a este personaje: Danny Zuko?",
+  "opciones": [
+   "Denzel Washington",
+   "Charlize Theron",
+   "John Travolta",
+   "Audrey Tautou"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es John Travolta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2058",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "En «Grease», ¿qué intérprete dio vida a este personaje: Sandy?",
+  "opciones": [
+   "Olivia Newton-John",
+   "Anthony Hopkins",
+   "Marlon Brando",
+   "Robert De Niro"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Olivia Newton-John.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2059",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "En «Top Gun», ¿qué intérprete dio vida a este personaje: Maverick?",
+  "opciones": [
+   "Margot Robbie",
+   "Tom Cruise",
+   "Ingrid Bergman",
+   "Julie Andrews"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Tom Cruise.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2060",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "En «La La Land», ¿qué intérprete dio vida a este personaje: Mia?",
+  "opciones": [
+   "Sylvester Stallone",
+   "Viggo Mortensen",
+   "Emma Stone",
+   "Meryl Streep"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Emma Stone.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2061",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "En «La La Land», ¿qué intérprete dio vida a este personaje: Sebastian?",
+  "opciones": [
+   "John Travolta",
+   "Viggo Mortensen",
+   "Ryan Gosling",
+   "Julie Andrews"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Ryan Gosling.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2062",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "En «Avatar», ¿qué intérprete dio vida a este personaje: Jake Sully?",
+  "opciones": [
+   "Sam Worthington",
+   "Marcello Mastroianni",
+   "Hugh Jackman",
+   "Gene Kelly"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Sam Worthington.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2063",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "En «Los juegos del hambre», ¿qué intérprete dio vida a este personaje: Katniss Everdeen?",
+  "opciones": [
+   "Robert De Niro",
+   "Olivia Newton-John",
+   "Jackie Chan",
+   "Jennifer Lawrence"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Jennifer Lawrence.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2064",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "En «Harry Potter», ¿qué intérprete dio vida a este personaje: el protagonista?",
+  "opciones": [
+   "James Stewart",
+   "Vivien Leigh",
+   "Margot Robbie",
+   "Daniel Radcliffe"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Daniel Radcliffe.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2065",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "En «Harry Potter», ¿qué intérprete dio vida a este personaje: Hermione?",
+  "opciones": [
+   "Anthony Perkins",
+   "Henry Fonda",
+   "Macaulay Culkin",
+   "Emma Watson"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Emma Watson.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2066",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "En «El señor de los anillos», ¿qué intérprete dio vida a este personaje: Frodo?",
+  "opciones": [
+   "Jodie Foster",
+   "Vladimir Cruz",
+   "Natalie Portman",
+   "Elijah Wood"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Elijah Wood.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2067",
+  "categoria": "Cine",
+  "dificultad": "medio",
+  "pregunta": "En «El señor de los anillos», ¿qué intérprete dio vida a este personaje: Gandalf?",
+  "opciones": [
+   "Audrey Tautou",
+   "Colin Firth",
+   "Ian McKellen",
+   "Leonardo DiCaprio"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Ian McKellen.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2068",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "En «El señor de los anillos», ¿qué intérprete dio vida a este personaje: Aragorn?",
+  "opciones": [
+   "Jorge Perugorría",
+   "Viggo Mortensen",
+   "Benedict Cumberbatch",
+   "Michelle Yeoh"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Viggo Mortensen.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2069",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "En «Crepúsculo», ¿qué intérprete dio vida a este personaje: Bella?",
+  "opciones": [
+   "Sam Worthington",
+   "Benedict Cumberbatch",
+   "Ryan Reynolds",
+   "Kristen Stewart"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Kristen Stewart.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2070",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "En «Deadpool», ¿qué intérprete dio vida a este personaje: Wade Wilson?",
+  "opciones": [
+   "Charlton Heston",
+   "Ryan Reynolds",
+   "Jackie Chan",
+   "Vivien Leigh"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Ryan Reynolds.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2071",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "En «X-Men», ¿qué intérprete dio vida a este personaje: Lobezno?",
+  "opciones": [
+   "Emma Stone",
+   "Hugh Jackman",
+   "Dustin Hoffman",
+   "Yalitza Aparicio"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Hugh Jackman.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2072",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "En «Wonder Woman», ¿qué intérprete dio vida a este personaje: Diana?",
+  "opciones": [
+   "Christopher Lloyd",
+   "Ryan Reynolds",
+   "Leonardo DiCaprio",
+   "Gal Gadot"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Gal Gadot.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2073",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "En «El lobo de Wall Street», ¿qué intérprete dio vida a este personaje: la esposa Naomi?",
+  "opciones": [
+   "Jamie Foxx",
+   "Jennifer Grey",
+   "Margot Robbie",
+   "Sandra Bullock"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Margot Robbie.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2074",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "En «Bohemian Rhapsody», ¿qué intérprete dio vida a este personaje: Freddie Mercury?",
+  "opciones": [
+   "Rami Malek",
+   "Dustin Hoffman",
+   "Jamie Foxx",
+   "Henry Fonda"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Rami Malek.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2075",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "En «El discurso del rey», ¿qué intérprete dio vida a este personaje: Jorge VI?",
+  "opciones": [
+   "Elijah Wood",
+   "Charlton Heston",
+   "Colin Firth",
+   "Heath Ledger"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Colin Firth.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2076",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "En «Gandhi», ¿qué intérprete dio vida a este personaje: el protagonista?",
+  "opciones": [
+   "Jean Reno",
+   "Ben Kingsley",
+   "Tom Hanks",
+   "Patrick Swayze"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Ben Kingsley.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2077",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "En «Malcolm X», ¿qué intérprete dio vida a este personaje: el protagonista?",
+  "opciones": [
+   "Jorge Perugorría",
+   "Denzel Washington",
+   "Hilary Swank",
+   "Sigourney Weaver"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Denzel Washington.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2078",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "En «Ray», ¿qué intérprete dio vida a este personaje: Ray Charles?",
+  "opciones": [
+   "Sylvester Stallone",
+   "F. Murray Abraham",
+   "Jamie Foxx",
+   "Kate Winslet"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Jamie Foxx.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2079",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "En «La teoría del todo», ¿qué intérprete dio vida a este personaje: Stephen Hawking?",
+  "opciones": [
+   "Will Smith",
+   "Bruce Lee",
+   "Eddie Redmayne",
+   "Patrick Swayze"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Eddie Redmayne.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2080",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "En «The Imitation Game», ¿qué intérprete dio vida a este personaje: Alan Turing?",
+  "opciones": [
+   "Mel Gibson",
+   "Sam Worthington",
+   "Will Smith",
+   "Benedict Cumberbatch"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Benedict Cumberbatch.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2081",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "En «Amadeus», ¿qué intérprete dio vida a este personaje: Salieri?",
+  "opciones": [
+   "F. Murray Abraham",
+   "Tom Cruise",
+   "Sam Worthington",
+   "Viggo Mortensen"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es F. Murray Abraham.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2082",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "En «Alguien voló sobre el nido del cuco», ¿qué intérprete dio vida a este personaje: la enfermera Ratched?",
+  "opciones": [
+   "Sigourney Weaver",
+   "Viggo Mortensen",
+   "Robert Downey Jr.",
+   "Louise Fletcher"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Louise Fletcher.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2083",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "En «Rain Man», ¿qué intérprete dio vida a este personaje: Raymond?",
+  "opciones": [
+   "Arnold Schwarzenegger",
+   "Michael J. Fox",
+   "Javier Bardem",
+   "Dustin Hoffman"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Dustin Hoffman.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2084",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "En «El profesional (Léon)», ¿qué intérprete dio vida a este personaje: Léon?",
+  "opciones": [
+   "Tom Hanks",
+   "Jean Reno",
+   "Tom Cruise",
+   "Ian McKellen"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Jean Reno.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2085",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "En «Scarface (1983)», ¿qué intérprete dio vida a este personaje: Tony Montana?",
+  "opciones": [
+   "Robin Williams",
+   "Robert Downey Jr.",
+   "Al Pacino",
+   "Patrick Swayze"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Al Pacino.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2086",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "En «Fresa y chocolate», ¿qué intérprete dio vida a este personaje: Diego?",
+  "opciones": [
+   "Benedict Cumberbatch",
+   "Jorge Perugorría",
+   "Ingrid Bergman",
+   "Audrey Tautou"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Jorge Perugorría.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2087",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "En «Fresa y chocolate», ¿qué intérprete dio vida a este personaje: David?",
+  "opciones": [
+   "Vladimir Cruz",
+   "Joaquin Phoenix",
+   "Marilyn Monroe",
+   "Sigourney Weaver"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Vladimir Cruz.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2088",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "En «Volver», ¿qué intérprete dio vida a este personaje: Raimunda?",
+  "opciones": [
+   "Sylvester Stallone",
+   "Rowan Atkinson",
+   "Penélope Cruz",
+   "Kristen Stewart"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Penélope Cruz.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2089",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "En «No es país para viejos», ¿qué intérprete dio vida a este personaje: Anton Chigurh?",
+  "opciones": [
+   "Javier Bardem",
+   "Sam Worthington",
+   "Viggo Mortensen",
+   "Rami Malek"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Javier Bardem.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2090",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "En «Roma», ¿qué intérprete dio vida a este personaje: Cleo?",
+  "opciones": [
+   "Tom Cruise",
+   "Ingrid Bergman",
+   "Yalitza Aparicio",
+   "Vladimir Cruz"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Yalitza Aparicio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2091",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "En «Mary Poppins», ¿qué intérprete dio vida a este personaje: la niñera?",
+  "opciones": [
+   "Michael J. Fox",
+   "Julie Andrews",
+   "F. Murray Abraham",
+   "Gregory Peck"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Julie Andrews.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2092",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "En «Mi pobre angelito», ¿qué intérprete dio vida a este personaje: Kevin?",
+  "opciones": [
+   "Hilary Swank",
+   "Macaulay Culkin",
+   "Rami Malek",
+   "Sandra Bullock"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Macaulay Culkin.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2093",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "En «Señora Doubtfire», ¿qué intérprete dio vida a este personaje: el padre disfrazado?",
+  "opciones": [
+   "Daniel Radcliffe",
+   "Will Smith",
+   "Robin Williams",
+   "F. Murray Abraham"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Robin Williams.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2094",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "En «Mr. Bean, la película», ¿qué intérprete dio vida a este personaje: Mr. Bean?",
+  "opciones": [
+   "Jackie Chan",
+   "Rowan Atkinson",
+   "Adrien Brody",
+   "Will Smith"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Rowan Atkinson.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2095",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "En «Operación Dragón», ¿qué intérprete dio vida a este personaje: Lee?",
+  "opciones": [
+   "Penélope Cruz",
+   "Marlon Brando",
+   "Louise Fletcher",
+   "Bruce Lee"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Bruce Lee.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2096",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "En «Rush Hour», ¿qué intérprete dio vida a este personaje: el inspector Lee?",
+  "opciones": [
+   "Clark Gable",
+   "Jackie Chan",
+   "John Travolta",
+   "Marcello Mastroianni"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Jackie Chan.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2097",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "En «El tigre y el dragón», ¿qué intérprete dio vida a este personaje: Yu Shu Lien?",
+  "opciones": [
+   "Sigourney Weaver",
+   "Michelle Yeoh",
+   "Tim Robbins",
+   "Sylvester Stallone"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Michelle Yeoh.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2098",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "En «Doce hombres en pugna», ¿qué intérprete dio vida a este personaje: el jurado número 8?",
+  "opciones": [
+   "Denzel Washington",
+   "Henry Fonda",
+   "Olivia Newton-John",
+   "Michelle Yeoh"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Henry Fonda.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2099",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "En «Matar a un ruiseñor», ¿qué intérprete dio vida a este personaje: Atticus Finch?",
+  "opciones": [
+   "Benedict Cumberbatch",
+   "Gregory Peck",
+   "Will Smith",
+   "Ryan Gosling"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Gregory Peck.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2100",
+  "categoria": "Cine",
+  "dificultad": "dificil",
+  "pregunta": "En «Ben-Hur», ¿qué intérprete dio vida a este personaje: el protagonista?",
+  "opciones": [
+   "Julia Roberts",
+   "Bruce Lee",
+   "Charlton Heston",
+   "Olivia Newton-John"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Charlton Heston.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-3001",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llama el lugar donde se proyectan películas al público?",
+  "opciones": [
+   "Animadas",
+   "Cámara",
+   "Cine",
+   "Actor"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Cine.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-3002",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Qué profesional interpreta un personaje en una película?",
+  "opciones": [
+   "Guion",
+   "Actor",
+   "Tráiler",
+   "Subtítulos"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Actor.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-3003",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida de maíz inflado se suele comer viendo una película?",
+  "opciones": [
+   "Óscar",
+   "Actor",
+   "Palomitas",
+   "Animadas"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Palomitas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-3004",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llama el texto que aparece abajo traduciendo los diálogos?",
+  "opciones": [
+   "Cine",
+   "Actor",
+   "Subtítulos",
+   "Palomitas"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Subtítulos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-3005",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llaman las películas hechas con dibujos en movimiento?",
+  "opciones": [
+   "Cine",
+   "Guion",
+   "Animadas",
+   "Tráiler"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Animadas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-3006",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Qué aparato se usa para filmar?",
+  "opciones": [
+   "Cine",
+   "Cámara",
+   "Palomitas",
+   "Subtítulos"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Cámara.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-3007",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llama el avance corto que anuncia una película?",
+  "opciones": [
+   "Óscar",
+   "Tráiler",
+   "Guion",
+   "Subtítulos"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Tráiler.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-3008",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Quién dirige el rodaje de una película?",
+  "opciones": [
+   "Cámara",
+   "Óscar",
+   "Subtítulos",
+   "Director"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Director.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-3009",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Qué premio de estatuilla dorada entrega la Academia de Hollywood?",
+  "opciones": [
+   "Cámara",
+   "Tráiler",
+   "Director",
+   "Óscar"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Óscar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-3010",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llama el texto con los diálogos y escenas de una película?",
+  "opciones": [
+   "Palomitas",
+   "Actor",
+   "Guion",
+   "Tráiler"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Guion.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CIN-2028",
+  "categoria": "Cine",
+  "dificultad": "facil",
+  "pregunta": "En «La vida es bella», ¿qué intérprete dio vida a este personaje: Guido?",
+  "opciones": [
+   "Heath Ledger",
+   "Gene Kelly",
+   "Ian McKellen",
+   "Roberto Benigni"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Roberto Benigni.",
+  "imagen": null,
+  "fuente": ""
+ }
+]

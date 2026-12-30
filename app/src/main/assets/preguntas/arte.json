@@ -1,1 +1,3426 @@
-
+[
+ {
+  "id": "ART-0001",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién pintó la Mona Lisa?",
+  "opciones": [
+   "Vincent van Gogh",
+   "Leonardo da Vinci",
+   "Pablo Picasso",
+   "Claude Monet"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La Mona Lisa es una obra de Leonardo da Vinci.",
+  "imagen": null,
+  "fuente": "Museo del Louvre"
+ },
+ {
+  "id": "ART-0002",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué movimiento artístico está asociado con Claude Monet?",
+  "opciones": [
+   "Cubismo",
+   "Impresionismo",
+   "Surrealismo",
+   "Barroco"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "Monet fue una figura central del impresionismo.",
+  "imagen": null,
+  "fuente": "Musée d'Orsay"
+ },
+ {
+  "id": "ART-0003",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué técnica pictórica utiliza pigmentos mezclados con agua y goma arábiga?",
+  "opciones": [
+   "Óleo",
+   "Acuarela",
+   "Fresco",
+   "Temple al huevo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La acuarela utiliza pigmentos aglutinados con goma arábiga y agua.",
+  "imagen": null,
+  "fuente": "National Gallery"
+ },
+ {
+  "id": "ART-5001",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién pintó el «Guernica»?",
+  "opciones": [
+   "Dalí",
+   "Miró",
+   "Goya",
+   "Picasso"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "Respuesta: Picasso.",
+  "imagen": null,
+  "fuente": null
+ },
+ {
+  "id": "ART-1001",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: La última cena?",
+  "opciones": [
+   "Leonardo da Vinci",
+   "Jacques-Louis David",
+   "Sandro Botticelli",
+   "Tiziano"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Leonardo da Vinci.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1002",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: la escultura «David»?",
+  "opciones": [
+   "Paul Gauguin",
+   "Filippo Brunelleschi",
+   "Joan Miró",
+   "Miguel Ángel"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Miguel Ángel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1003",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: La noche estrellada?",
+  "opciones": [
+   "Vincent van Gogh",
+   "Diego Rivera",
+   "Auguste Rodin",
+   "Paul Cézanne"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Vincent van Gogh.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1004",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: Las señoritas de Avignon?",
+  "opciones": [
+   "Caspar David Friedrich",
+   "Oscar Niemeyer",
+   "Leonardo da Vinci",
+   "Pablo Picasso"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Pablo Picasso.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1005",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: La persistencia de la memoria?",
+  "opciones": [
+   "Bartolomé Esteban Murillo",
+   "Pieter Bruegel el Viejo",
+   "Salvador Dalí",
+   "Rafael"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Salvador Dalí.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1006",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: Las meninas?",
+  "opciones": [
+   "Pablo Picasso",
+   "Vincent van Gogh",
+   "Miguel Ángel",
+   "Diego Velázquez"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Diego Velázquez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1007",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: La maja desnuda?",
+  "opciones": [
+   "El Bosco",
+   "Francisco de Goya",
+   "Frank Lloyd Wright",
+   "Pablo Picasso"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Francisco de Goya.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1008",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: La ronda de noche?",
+  "opciones": [
+   "Gustave Eiffel",
+   "Paul Gauguin",
+   "Rembrandt",
+   "Pieter Bruegel el Viejo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Rembrandt.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1009",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: La joven de la perla?",
+  "opciones": [
+   "Pieter Bruegel el Viejo",
+   "Jan van Eyck",
+   "Johannes Vermeer",
+   "Frédéric Auguste Bartholdi"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Johannes Vermeer.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1010",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: El nacimiento de Venus?",
+  "opciones": [
+   "Vincent van Gogh",
+   "Sandro Botticelli",
+   "Antoni Gaudí",
+   "Auguste Rodin"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Sandro Botticelli.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1011",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: Impresión, sol naciente?",
+  "opciones": [
+   "Katsushika Hokusai",
+   "Eugène Delacroix",
+   "René Magritte",
+   "Claude Monet"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Claude Monet.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1012",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: El grito?",
+  "opciones": [
+   "Pierre-Auguste Renoir",
+   "René Portocarrero",
+   "Edvard Munch",
+   "Andy Warhol"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Edvard Munch.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1013",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: El beso (pintura de 1908)?",
+  "opciones": [
+   "Gustav Klimt",
+   "Paul Gauguin",
+   "Pierre-Auguste Renoir",
+   "Antonio Canova"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Gustav Klimt.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1014",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: El pensador?",
+  "opciones": [
+   "Georgia O'Keeffe",
+   "Caravaggio",
+   "Gian Lorenzo Bernini",
+   "Auguste Rodin"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Auguste Rodin.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1015",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: La escuela de Atenas?",
+  "opciones": [
+   "Rafael",
+   "Víctor Manuel",
+   "Edward Hopper",
+   "J. M. W. Turner"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Rafael.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1016",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: El entierro del conde de Orgaz?",
+  "opciones": [
+   "Gustave Eiffel",
+   "El Greco",
+   "Edgar Degas",
+   "Auguste Rodin"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es El Greco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1017",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: La Libertad guiando al pueblo?",
+  "opciones": [
+   "Henri de Toulouse-Lautrec",
+   "Antonio Canova",
+   "J. M. W. Turner",
+   "Eugène Delacroix"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Eugène Delacroix.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1018",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: La balsa de la Medusa?",
+  "opciones": [
+   "Pablo Picasso",
+   "Joan Miró",
+   "Théodore Géricault",
+   "Diego Velázquez"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Théodore Géricault.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1019",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: La muerte de Marat?",
+  "opciones": [
+   "Antonio Canova",
+   "Jacques-Louis David",
+   "Wifredo Lam",
+   "Pierre-Auguste Renoir"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Jacques-Louis David.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1020",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: Olympia?",
+  "opciones": [
+   "Miguel Ángel",
+   "Frida Kahlo",
+   "Pieter Bruegel el Viejo",
+   "Édouard Manet"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Édouard Manet.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1021",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: Tarde de domingo en la isla de la Grande Jatte?",
+  "opciones": [
+   "Edgar Degas",
+   "Marc Chagall",
+   "Jackson Pollock",
+   "Georges Seurat"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Georges Seurat.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1022",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: American Gothic?",
+  "opciones": [
+   "Bartolomé Esteban Murillo",
+   "Grant Wood",
+   "Leonardo da Vinci",
+   "Caspar David Friedrich"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Grant Wood.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1023",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: La jungla?",
+  "opciones": [
+   "Wifredo Lam",
+   "Henri de Toulouse-Lautrec",
+   "Diego Rivera",
+   "Frank Lloyd Wright"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Wifredo Lam.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1024",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: Gitana tropical?",
+  "opciones": [
+   "Georgia O'Keeffe",
+   "Edward Hopper",
+   "Frida Kahlo",
+   "Víctor Manuel"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Víctor Manuel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1025",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: el mural cerámico del hotel Habana Libre?",
+  "opciones": [
+   "Paul Cézanne",
+   "Jackson Pollock",
+   "Amelia Peláez",
+   "Antoni Gaudí"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Amelia Peláez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1026",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: la serie «Floras»?",
+  "opciones": [
+   "René Portocarrero",
+   "Leonardo da Vinci",
+   "René Magritte",
+   "Frédéric Auguste Bartholdi"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es René Portocarrero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1027",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: Las dos Fridas?",
+  "opciones": [
+   "Frida Kahlo",
+   "Pieter Bruegel el Viejo",
+   "Wifredo Lam",
+   "Víctor Manuel"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Frida Kahlo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1028",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: El hombre controlador del universo?",
+  "opciones": [
+   "Diego Rivera",
+   "Tiziano",
+   "Salvador Dalí",
+   "Sandro Botticelli"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Diego Rivera.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1029",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: El jardín de las delicias?",
+  "opciones": [
+   "Vincent van Gogh",
+   "Filippo Brunelleschi",
+   "El Bosco",
+   "Miguel Ángel"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es El Bosco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1030",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: El matrimonio Arnolfini?",
+  "opciones": [
+   "Caravaggio",
+   "Jan van Eyck",
+   "Bartolomé Esteban Murillo",
+   "Rafael"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Jan van Eyck.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1031",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: Cazadores en la nieve?",
+  "opciones": [
+   "Marc Chagall",
+   "Pieter Bruegel el Viejo",
+   "Katsushika Hokusai",
+   "Johannes Vermeer"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Pieter Bruegel el Viejo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1032",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: el grabado «Melancolía I»?",
+  "opciones": [
+   "Georges Seurat",
+   "Alberto Durero",
+   "Tiziano",
+   "Joaquín Sorolla"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Alberto Durero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1033",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: La vocación de san Mateo?",
+  "opciones": [
+   "Bartolomé Esteban Murillo",
+   "Katsushika Hokusai",
+   "Caravaggio",
+   "Frédéric Auguste Bartholdi"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Caravaggio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1034",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Quién es el autor de: la «Venus de Urbino»?",
+  "opciones": [
+   "Tiziano",
+   "Paul Gauguin",
+   "Joan Miró",
+   "Rafael"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Tiziano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1035",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es el autor de: Las tres Gracias del Museo del Prado?",
+  "opciones": [
+   "Piet Mondrian",
+   "Caspar David Friedrich",
+   "Henri Matisse",
+   "Peter Paul Rubens"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Peter Paul Rubens.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1036",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es el autor de: La Inmaculada de los Venerables?",
+  "opciones": [
+   "Amelia Peláez",
+   "Tiziano",
+   "Bartolomé Esteban Murillo",
+   "Auguste Rodin"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Bartolomé Esteban Murillo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1037",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es el autor de: Las espigadoras?",
+  "opciones": [
+   "Jean-François Millet",
+   "Edgar Degas",
+   "Frida Kahlo",
+   "Oscar Niemeyer"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Jean-François Millet.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1038",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es el autor de: El origen del mundo?",
+  "opciones": [
+   "El Bosco",
+   "Gustave Courbet",
+   "Vincent van Gogh",
+   "Antonio Canova"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Gustave Courbet.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1039",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es el autor de: La gran ola de Kanagawa?",
+  "opciones": [
+   "Salvador Dalí",
+   "Georges Seurat",
+   "Filippo Brunelleschi",
+   "Katsushika Hokusai"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Katsushika Hokusai.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1040",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es el autor de: la serie «Latas de sopa Campbell»?",
+  "opciones": [
+   "El Bosco",
+   "Andy Warhol",
+   "Henri de Toulouse-Lautrec",
+   "Filippo Brunelleschi"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Andy Warhol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1041",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es el autor de: Composición con rojo, azul y amarillo?",
+  "opciones": [
+   "Joaquín Sorolla",
+   "Pablo Picasso",
+   "Piet Mondrian",
+   "Antonio Canova"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Piet Mondrian.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1042",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es el autor de: Cuadrado negro?",
+  "opciones": [
+   "Frank Lloyd Wright",
+   "Kazimir Malévich",
+   "Rembrandt",
+   "Katsushika Hokusai"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Kazimir Malévich.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1043",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es el autor de: el urinario titulado «Fuente»?",
+  "opciones": [
+   "Marcel Duchamp",
+   "Diego Rivera",
+   "Francisco de Goya",
+   "Andy Warhol"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Marcel Duchamp.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1044",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es el autor de: La traición de las imágenes?",
+  "opciones": [
+   "Sandro Botticelli",
+   "René Magritte",
+   "Andy Warhol",
+   "Katsushika Hokusai"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es René Magritte.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1045",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es el autor de: La danza?",
+  "opciones": [
+   "Henri Matisse",
+   "Antoni Gaudí",
+   "Caravaggio",
+   "Eugène Delacroix"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Henri Matisse.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1046",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es el autor de: Yo y la aldea?",
+  "opciones": [
+   "Salvador Dalí",
+   "Marc Chagall",
+   "Diego Rivera",
+   "Frédéric Auguste Bartholdi"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Marc Chagall.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1047",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es el autor de: Number 1 (Lavender Mist)?",
+  "opciones": [
+   "Edgar Degas",
+   "Jackson Pollock",
+   "Salvador Dalí",
+   "John Constable"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Jackson Pollock.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1048",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es el autor de: Nighthawks?",
+  "opciones": [
+   "Henri Matisse",
+   "Gustav Klimt",
+   "Frida Kahlo",
+   "Edward Hopper"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Edward Hopper.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1049",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es el autor de: El «Temerario» remolcado a dique seco?",
+  "opciones": [
+   "Amelia Peláez",
+   "Paul Gauguin",
+   "Auguste Rodin",
+   "J. M. W. Turner"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es J. M. W. Turner.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1050",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es el autor de: El carro de heno?",
+  "opciones": [
+   "John Constable",
+   "Gustave Courbet",
+   "Pierre-Auguste Renoir",
+   "Paul Gauguin"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es John Constable.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1051",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es el autor de: El caminante sobre el mar de nubes?",
+  "opciones": [
+   "Caspar David Friedrich",
+   "Kazimir Malévich",
+   "Gian Lorenzo Bernini",
+   "Jean-François Millet"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Caspar David Friedrich.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1052",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es el autor de: la escultura «Psique reanimada por el beso del amor»?",
+  "opciones": [
+   "Georges Seurat",
+   "Antonio Canova",
+   "René Portocarrero",
+   "Kazimir Malévich"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Antonio Canova.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1053",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es el autor de: El éxtasis de santa Teresa?",
+  "opciones": [
+   "René Magritte",
+   "Frank Lloyd Wright",
+   "Gian Lorenzo Bernini",
+   "Diego Rivera"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Gian Lorenzo Bernini.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1054",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es el autor de: el «David» de bronce del Museo del Bargello?",
+  "opciones": [
+   "Gustav Klimt",
+   "J. M. W. Turner",
+   "Henri Matisse",
+   "Donatello"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Donatello.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1055",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es el autor de: la basílica de la Sagrada Familia?",
+  "opciones": [
+   "Antoni Gaudí",
+   "Pieter Bruegel el Viejo",
+   "Johannes Vermeer",
+   "Diego Velázquez"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Antoni Gaudí.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1056",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es el autor de: la Casa de la Cascada?",
+  "opciones": [
+   "Théodore Géricault",
+   "Grant Wood",
+   "Frank Lloyd Wright",
+   "Diego Rivera"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Frank Lloyd Wright.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1057",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es el autor de: la catedral de Brasilia?",
+  "opciones": [
+   "Marcel Duchamp",
+   "Pierre-Auguste Renoir",
+   "Oscar Niemeyer",
+   "Caravaggio"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Oscar Niemeyer.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1058",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es el autor de: el viaducto de Garabit?",
+  "opciones": [
+   "René Magritte",
+   "Gustave Eiffel",
+   "Rafael",
+   "Gustave Courbet"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Gustave Eiffel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1059",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es el autor de: la cúpula de la catedral de Florencia?",
+  "opciones": [
+   "Paul Cézanne",
+   "Théodore Géricault",
+   "Filippo Brunelleschi",
+   "Auguste Rodin"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Filippo Brunelleschi.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1060",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es el autor de: la Estatua de la Libertad?",
+  "opciones": [
+   "Diego Velázquez",
+   "Gian Lorenzo Bernini",
+   "Sandro Botticelli",
+   "Frédéric Auguste Bartholdi"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Frédéric Auguste Bartholdi.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1061",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es el autor de: la escultura «El gato» de Barcelona?",
+  "opciones": [
+   "Fernando Botero",
+   "Jacques-Louis David",
+   "Eugène Delacroix",
+   "René Magritte"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Fernando Botero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1062",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es el autor de: El carnaval de Arlequín?",
+  "opciones": [
+   "Joan Miró",
+   "J. M. W. Turner",
+   "Sandro Botticelli",
+   "El Bosco"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Joan Miró.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1063",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es el autor de: Jimson Weed?",
+  "opciones": [
+   "Georgia O'Keeffe",
+   "Peter Paul Rubens",
+   "Jackson Pollock",
+   "Gustave Courbet"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Georgia O'Keeffe.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1064",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es el autor de: Los jugadores de cartas?",
+  "opciones": [
+   "Paul Cézanne",
+   "Filippo Brunelleschi",
+   "Bartolomé Esteban Murillo",
+   "Auguste Rodin"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Paul Cézanne.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1065",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es el autor de: ¿De dónde venimos? ¿Quiénes somos? ¿Adónde vamos??",
+  "opciones": [
+   "Gustave Courbet",
+   "Miguel Ángel",
+   "Edvard Munch",
+   "Paul Gauguin"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Paul Gauguin.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1066",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es el autor de: Baile en el Moulin de la Galette?",
+  "opciones": [
+   "Rafael",
+   "Pierre-Auguste Renoir",
+   "Diego Velázquez",
+   "Amelia Peláez"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Pierre-Auguste Renoir.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1067",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Quién es el autor de: La clase de danza?",
+  "opciones": [
+   "Donatello",
+   "Georges Seurat",
+   "Rafael",
+   "Edgar Degas"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Edgar Degas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1068",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién es el autor de: el cartel «Moulin Rouge: La Goulue»?",
+  "opciones": [
+   "Henri de Toulouse-Lautrec",
+   "Grant Wood",
+   "Pieter Bruegel el Viejo",
+   "Georges Seurat"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Henri de Toulouse-Lautrec.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1069",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién es el autor de: Paseo a orillas del mar?",
+  "opciones": [
+   "Frank Lloyd Wright",
+   "J. M. W. Turner",
+   "Joaquín Sorolla",
+   "Gustave Courbet"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Joaquín Sorolla.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1070",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién es el autor de: La dama del armiño?",
+  "opciones": [
+   "Georgia O'Keeffe",
+   "Leonardo da Vinci",
+   "Kazimir Malévich",
+   "Auguste Rodin"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Leonardo da Vinci.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1071",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién es el autor de: la «Piedad» del Vaticano?",
+  "opciones": [
+   "Miguel Ángel",
+   "Kazimir Malévich",
+   "Francisco de Goya",
+   "Salvador Dalí"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Miguel Ángel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1072",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién es el autor de: Los girasoles?",
+  "opciones": [
+   "Katsushika Hokusai",
+   "Kazimir Malévich",
+   "Filippo Brunelleschi",
+   "Vincent van Gogh"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Vincent van Gogh.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1073",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién es el autor de: La rendición de Breda?",
+  "opciones": [
+   "Diego Velázquez",
+   "Kazimir Malévich",
+   "Gian Lorenzo Bernini",
+   "Sandro Botticelli"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Diego Velázquez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1074",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién es el autor de: El tres de mayo de 1808?",
+  "opciones": [
+   "Kazimir Malévich",
+   "Frédéric Auguste Bartholdi",
+   "Francisco de Goya",
+   "El Greco"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Francisco de Goya.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1075",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién es el autor de: La lección de anatomía del Dr. Nicolaes Tulp?",
+  "opciones": [
+   "El Bosco",
+   "Joan Miró",
+   "Rembrandt",
+   "Jackson Pollock"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Rembrandt.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1076",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién es el autor de: La lechera?",
+  "opciones": [
+   "Amelia Peláez",
+   "Johannes Vermeer",
+   "Diego Rivera",
+   "Piet Mondrian"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Johannes Vermeer.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1077",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién es el autor de: La primavera?",
+  "opciones": [
+   "Caravaggio",
+   "Edward Hopper",
+   "Sandro Botticelli",
+   "Edvard Munch"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Sandro Botticelli.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1078",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién es el autor de: la serie «Los nenúfares»?",
+  "opciones": [
+   "Gustav Klimt",
+   "Claude Monet",
+   "Filippo Brunelleschi",
+   "Henri Matisse"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Claude Monet.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1079",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién es el autor de: el «Retrato de Adele Bloch-Bauer I»?",
+  "opciones": [
+   "Caspar David Friedrich",
+   "Piet Mondrian",
+   "Gustav Klimt",
+   "Diego Velázquez"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Gustav Klimt.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1080",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién es el autor de: Los burgueses de Calais?",
+  "opciones": [
+   "Amelia Peláez",
+   "Auguste Rodin",
+   "Kazimir Malévich",
+   "Andy Warhol"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Auguste Rodin.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1081",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién es el autor de: La Madonna Sixtina?",
+  "opciones": [
+   "René Magritte",
+   "Rafael",
+   "Gustav Klimt",
+   "Edvard Munch"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Rafael.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1082",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién es el autor de: El caballero de la mano en el pecho?",
+  "opciones": [
+   "Jan van Eyck",
+   "Vincent van Gogh",
+   "Caravaggio",
+   "El Greco"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es El Greco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1083",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién es el autor de: El juramento de los Horacios?",
+  "opciones": [
+   "Jacques-Louis David",
+   "Sandro Botticelli",
+   "Bartolomé Esteban Murillo",
+   "Vincent van Gogh"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Jacques-Louis David.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1084",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién es el autor de: Almuerzo sobre la hierba?",
+  "opciones": [
+   "Katsushika Hokusai",
+   "Jackson Pollock",
+   "Paul Gauguin",
+   "Édouard Manet"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Édouard Manet.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1085",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién es el autor de: La columna rota?",
+  "opciones": [
+   "Édouard Manet",
+   "Gustav Klimt",
+   "Frida Kahlo",
+   "Pierre-Auguste Renoir"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Frida Kahlo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1086",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién es el autor de: La torre de Babel (Viena)?",
+  "opciones": [
+   "Sandro Botticelli",
+   "Pieter Bruegel el Viejo",
+   "Edgar Degas",
+   "Wifredo Lam"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Pieter Bruegel el Viejo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1087",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién es el autor de: el grabado «Rinoceronte»?",
+  "opciones": [
+   "Édouard Manet",
+   "Jacques-Louis David",
+   "Alberto Durero",
+   "Kazimir Malévich"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Alberto Durero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1088",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién es el autor de: El Ángelus?",
+  "opciones": [
+   "Auguste Rodin",
+   "Jean-François Millet",
+   "Edgar Degas",
+   "Katsushika Hokusai"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Jean-François Millet.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1089",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién es el autor de: Desnudo bajando una escalera?",
+  "opciones": [
+   "Frida Kahlo",
+   "Jacques-Louis David",
+   "Marcel Duchamp",
+   "Salvador Dalí"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Marcel Duchamp.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1090",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién es el autor de: El hijo del hombre?",
+  "opciones": [
+   "Frida Kahlo",
+   "Wifredo Lam",
+   "Katsushika Hokusai",
+   "René Magritte"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es René Magritte.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1091",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién es el autor de: Habitación en Nueva York?",
+  "opciones": [
+   "Georges Seurat",
+   "Francisco de Goya",
+   "Edward Hopper",
+   "Alberto Durero"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Edward Hopper.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1092",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién es el autor de: Apolo y Dafne?",
+  "opciones": [
+   "Johannes Vermeer",
+   "Filippo Brunelleschi",
+   "Gian Lorenzo Bernini",
+   "Oscar Niemeyer"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Gian Lorenzo Bernini.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1093",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién es el autor de: el Parque Güell?",
+  "opciones": [
+   "Gustave Eiffel",
+   "Frédéric Auguste Bartholdi",
+   "Miguel Ángel",
+   "Antoni Gaudí"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Antoni Gaudí.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1094",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién es el autor de: El almuerzo de los remeros?",
+  "opciones": [
+   "René Magritte",
+   "Grant Wood",
+   "Tiziano",
+   "Pierre-Auguste Renoir"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Pierre-Auguste Renoir.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1095",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién es el autor de: la escultura «La pequeña bailarina»?",
+  "opciones": [
+   "Edgar Degas",
+   "Pablo Picasso",
+   "Donatello",
+   "Vincent van Gogh"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Edgar Degas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1096",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién es el autor de: el dibujo «Hombre de Vitruvio»?",
+  "opciones": [
+   "Jackson Pollock",
+   "Leonardo da Vinci",
+   "Jacques-Louis David",
+   "Théodore Géricault"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Leonardo da Vinci.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1097",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién es el autor de: los frescos del techo de la Capilla Sixtina?",
+  "opciones": [
+   "Peter Paul Rubens",
+   "Jean-François Millet",
+   "Antonio Canova",
+   "Miguel Ángel"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Miguel Ángel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1098",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién es el autor de: El dormitorio en Arlés?",
+  "opciones": [
+   "Víctor Manuel",
+   "Gustav Klimt",
+   "Pieter Bruegel el Viejo",
+   "Vincent van Gogh"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Vincent van Gogh.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1099",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién es el autor de: Las hilanderas?",
+  "opciones": [
+   "Leonardo da Vinci",
+   "Víctor Manuel",
+   "Diego Velázquez",
+   "Joaquín Sorolla"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Diego Velázquez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-1100",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién es el autor de: Saturno devorando a su hijo?",
+  "opciones": [
+   "Pierre-Auguste Renoir",
+   "Francisco de Goya",
+   "Gustave Eiffel",
+   "Jan van Eyck"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Francisco de Goya.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2001",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: pintura que aglutina pigmentos en aceite?",
+  "opciones": [
+   "óleo",
+   "retrato",
+   "arbotante",
+   "tapiz"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es óleo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2002",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: pintura de pigmentos diluidos en agua sobre papel?",
+  "opciones": [
+   "perspectiva",
+   "relieve",
+   "capitel",
+   "acuarela"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es acuarela.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2003",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: pintura al agua opaca y espesa?",
+  "opciones": [
+   "arte rupestre",
+   "témpera",
+   "orden dórico",
+   "arte abstracto"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es témpera.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2004",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: pintura sintética de secado rápido soluble en agua?",
+  "opciones": [
+   "porcelana",
+   "columna",
+   "fresco",
+   "acrílico"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es acrílico.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2005",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: pintura sobre revoque de cal aún húmedo?",
+  "opciones": [
+   "fresco",
+   "gótico",
+   "obelisco",
+   "tapiz"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es fresco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2006",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: imagen formada por teselas?",
+  "opciones": [
+   "escenografía",
+   "mosaico",
+   "bizantino",
+   "sfumato"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es mosaico.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2007",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: composición de vidrios de colores en una ventana?",
+  "opciones": [
+   "vitral",
+   "atrio",
+   "escultura",
+   "impresionismo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es vitral.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2008",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: obra hecha pegando materiales diversos?",
+  "opciones": [
+   "collage",
+   "témpera",
+   "acrílico",
+   "orden dórico"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es collage.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2009",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: estampa obtenida de una plancha trabajada?",
+  "opciones": [
+   "arte abstracto",
+   "pantomima",
+   "paleta",
+   "grabado"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es grabado.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2010",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: estampación a partir de una piedra caliza?",
+  "opciones": [
+   "restauración",
+   "litografía",
+   "acrílico",
+   "bóveda"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es litografía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2011",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: grabado hecho sobre madera?",
+  "opciones": [
+   "tapiz",
+   "xilografía",
+   "románico",
+   "capitel"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es xilografía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2012",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: estampación a través de una malla?",
+  "opciones": [
+   "dadaísmo",
+   "serigrafía",
+   "espátula",
+   "ballet"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es serigrafía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2013",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: arte de modelar y cocer arcilla?",
+  "opciones": [
+   "cerámica",
+   "tapiz",
+   "art nouveau",
+   "colores cálidos"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es cerámica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2014",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: loza fina, blanca y translúcida?",
+  "opciones": [
+   "porcelana",
+   "rococó",
+   "contrafuerte",
+   "minarete"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es porcelana.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2015",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: arte de crear figuras en tres dimensiones?",
+  "opciones": [
+   "boceto",
+   "zigurat",
+   "escultura",
+   "restauración"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es escultura.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2016",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: escultura de cabeza y parte superior del pecho?",
+  "opciones": [
+   "relieve",
+   "caligrafía",
+   "cubismo",
+   "busto"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es busto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2017",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: figuras que sobresalen de un fondo?",
+  "opciones": [
+   "fuste",
+   "orden corintio",
+   "relieve",
+   "caricatura"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es relieve.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2018",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: representación de una persona a caballo?",
+  "opciones": [
+   "colores primarios",
+   "atrio",
+   "capitel",
+   "estatua ecuestre"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es estatua ecuestre.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2019",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: obra que representa a una persona concreta?",
+  "opciones": [
+   "atrio",
+   "retrato",
+   "fresco",
+   "minimalismo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es retrato.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2020",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: obra en que el artista se representa?",
+  "opciones": [
+   "caligrafía",
+   "autorretrato",
+   "neoclasicismo",
+   "rococó"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es autorretrato.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2021",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: pintura de objetos y alimentos inanimados?",
+  "opciones": [
+   "fauvismo",
+   "arco ojival",
+   "bodegón",
+   "escenografía"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es bodegón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2022",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: pintura de una vista natural?",
+  "opciones": [
+   "paisaje",
+   "serigrafía",
+   "románico",
+   "orden jónico"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es paisaje.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2023",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: pintura cuyo tema es el mar?",
+  "opciones": [
+   "bodegón",
+   "friso",
+   "marina",
+   "romanticismo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es marina.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2024",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: pintura realizada sobre un muro?",
+  "opciones": [
+   "columna",
+   "mecenas",
+   "acrílico",
+   "mural"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es mural.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2025",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: dibujo preliminar y rápido?",
+  "opciones": [
+   "mosaico",
+   "simetría",
+   "museo",
+   "boceto"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es boceto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2026",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: retrato que exagera rasgos?",
+  "opciones": [
+   "minarete",
+   "caricatura",
+   "paisaje",
+   "fuste"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es caricatura.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2027",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: tela preparada para pintar?",
+  "opciones": [
+   "acuarela",
+   "lienzo",
+   "orfebrería",
+   "caricatura"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es lienzo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2028",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: soporte que sostiene el cuadro mientras se pinta?",
+  "opciones": [
+   "neoclasicismo",
+   "frontón",
+   "caballete",
+   "dadaísmo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es caballete.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2029",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: tabla donde se mezclan los colores?",
+  "opciones": [
+   "paleta",
+   "art nouveau",
+   "sfumato",
+   "orden jónico"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es paleta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2030",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: utensilio de pelos para aplicar pintura?",
+  "opciones": [
+   "realismo",
+   "pincel",
+   "origami",
+   "frontón"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es pincel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2031",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: lámina flexible para aplicar pintura espesa?",
+  "opciones": [
+   "friso",
+   "contrafuerte",
+   "lienzo",
+   "espátula"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es espátula.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2032",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: barrita de madera quemada para dibujar?",
+  "opciones": [
+   "collage",
+   "carboncillo",
+   "minimalismo",
+   "fauvismo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es carboncillo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2033",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: barra rojiza de óxido de hierro para dibujar?",
+  "opciones": [
+   "fuste",
+   "barroco",
+   "sanguina",
+   "columna"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es sanguina.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2034",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de arte corresponde a: técnica que simula profundidad en un plano?",
+  "opciones": [
+   "rococó",
+   "dadaísmo",
+   "perspectiva",
+   "óleo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es perspectiva.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2035",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de arte corresponde a: fuerte contraste entre luces y sombras?",
+  "opciones": [
+   "art nouveau",
+   "claroscuro",
+   "claustro",
+   "acrílico"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es claroscuro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2036",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de arte corresponde a: difuminado suave de contornos usado por Leonardo?",
+  "opciones": [
+   "pagoda",
+   "sfumato",
+   "marina",
+   "arco ojival"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es sfumato.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2037",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de arte corresponde a: técnica de pequeños puntos de color?",
+  "opciones": [
+   "puntillismo",
+   "serigrafía",
+   "arco ojival",
+   "sanguina"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es puntillismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2038",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de arte corresponde a: los que no se obtienen mezclando otros?",
+  "opciones": [
+   "colores primarios",
+   "ballet",
+   "litografía",
+   "xilografía"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es colores primarios.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2039",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de arte corresponde a: la gama de rojos, naranjas y amarillos?",
+  "opciones": [
+   "bizantino",
+   "acuarela",
+   "colores cálidos",
+   "fotografía"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es colores cálidos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2040",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de arte corresponde a: la gama de azules y verdes?",
+  "opciones": [
+   "carboncillo",
+   "colores fríos",
+   "claroscuro",
+   "escultura"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es colores fríos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2041",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de arte corresponde a: correspondencia exacta entre dos mitades?",
+  "opciones": [
+   "dadaísmo",
+   "simetría",
+   "colores primarios",
+   "grabado"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es simetría.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2042",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de arte corresponde a: movimiento que captó la luz del instante al aire libre?",
+  "opciones": [
+   "bodegón",
+   "impresionismo",
+   "sanguina",
+   "bóveda"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es impresionismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2043",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de arte corresponde a: movimiento que deforma la realidad para mostrar emociones?",
+  "opciones": [
+   "orden jónico",
+   "claroscuro",
+   "expresionismo",
+   "minarete"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es expresionismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2044",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de arte corresponde a: movimiento que descompone la forma en planos geométricos?",
+  "opciones": [
+   "art nouveau",
+   "escenografía",
+   "impresionismo",
+   "cubismo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es cubismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2045",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de arte corresponde a: movimiento inspirado en los sueños y el inconsciente?",
+  "opciones": [
+   "arte rupestre",
+   "escultura",
+   "surrealismo",
+   "acrílico"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es surrealismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2046",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de arte corresponde a: movimiento provocador nacido en Zúrich en 1916?",
+  "opciones": [
+   "realismo",
+   "dadaísmo",
+   "cubismo",
+   "rococó"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es dadaísmo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2047",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de arte corresponde a: movimiento italiano que exaltó la velocidad?",
+  "opciones": [
+   "perspectiva",
+   "futurismo",
+   "porcelana",
+   "sanguina"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es futurismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2048",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de arte corresponde a: movimiento de colores violentos encabezado por Matisse?",
+  "opciones": [
+   "obelisco",
+   "fauvismo",
+   "gótico",
+   "témpera"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es fauvismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2049",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de arte corresponde a: movimiento que tomó imágenes del consumo y los medios?",
+  "opciones": [
+   "pop art",
+   "témpera",
+   "romanticismo",
+   "retrato"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es pop art.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2050",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de arte corresponde a: arte que no representa objetos reconocibles?",
+  "opciones": [
+   "restauración",
+   "bodegón",
+   "bizantino",
+   "arte abstracto"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es arte abstracto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2051",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de arte corresponde a: corriente del siglo XIX que pintó la vida común sin idealizar?",
+  "opciones": [
+   "arco de medio punto",
+   "paleta",
+   "zigurat",
+   "realismo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es realismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2052",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de arte corresponde a: corriente que exaltó la emoción y la libertad?",
+  "opciones": [
+   "romanticismo",
+   "paleta",
+   "bóveda",
+   "orden dórico"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es romanticismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2053",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de arte corresponde a: vuelta a los modelos grecorromanos en el siglo XVIII?",
+  "opciones": [
+   "realismo",
+   "ballet",
+   "neoclasicismo",
+   "rosetón"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es neoclasicismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2054",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de arte corresponde a: estilo del siglo XVII de movimiento y dramatismo?",
+  "opciones": [
+   "barroco",
+   "orden jónico",
+   "zigurat",
+   "Renacimiento"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es barroco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2055",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de arte corresponde a: estilo ornamental y ligero del siglo XVIII?",
+  "opciones": [
+   "origami",
+   "rococó",
+   "colores cálidos",
+   "relieve"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es rococó.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2056",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de arte corresponde a: período que recuperó la Antigüedad desde la Italia del siglo XV?",
+  "opciones": [
+   "Renacimiento",
+   "vitral",
+   "colores fríos",
+   "litografía"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Renacimiento.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2057",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de arte corresponde a: estilo medieval de arcos apuntados y grandes vidrieras?",
+  "opciones": [
+   "colores fríos",
+   "gótico",
+   "colores cálidos",
+   "caligrafía"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es gótico.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2058",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de arte corresponde a: estilo medieval de muros gruesos y arco de medio punto?",
+  "opciones": [
+   "barroco",
+   "románico",
+   "arbotante",
+   "sanguina"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es románico.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2059",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de arte corresponde a: arte de iconos y mosaicos dorados del imperio de Oriente?",
+  "opciones": [
+   "acuarela",
+   "bizantino",
+   "contrafuerte",
+   "fresco"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es bizantino.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2060",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de arte corresponde a: estilo de líneas curvas inspiradas en plantas hacia 1900?",
+  "opciones": [
+   "art nouveau",
+   "arbotante",
+   "bizantino",
+   "paisaje"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es art nouveau.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2061",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de arte corresponde a: estilo geométrico y lujoso de los años veinte?",
+  "opciones": [
+   "art déco",
+   "pop art",
+   "caricatura",
+   "surrealismo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es art déco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2062",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de arte corresponde a: pinturas prehistóricas en cuevas?",
+  "opciones": [
+   "lienzo",
+   "rosetón",
+   "ballet",
+   "arte rupestre"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es arte rupestre.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2063",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de arte corresponde a: corriente de formas reducidas al mínimo?",
+  "opciones": [
+   "minimalismo",
+   "atrio",
+   "boceto",
+   "capitel"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es minimalismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2064",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de arte corresponde a: soporte vertical cilíndrico?",
+  "opciones": [
+   "orden corintio",
+   "arte abstracto",
+   "colores primarios",
+   "columna"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es columna.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2065",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de arte corresponde a: parte superior que corona una columna?",
+  "opciones": [
+   "témpera",
+   "impresionismo",
+   "acueducto",
+   "capitel"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es capitel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2066",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de arte corresponde a: cuerpo central de una columna?",
+  "opciones": [
+   "puntillismo",
+   "fuste",
+   "témpera",
+   "bodegón"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es fuste.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2067",
+  "categoria": "Arte",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de arte corresponde a: remate triangular de una fachada clásica?",
+  "opciones": [
+   "impresionismo",
+   "arbotante",
+   "frontón",
+   "estatua ecuestre"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es frontón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2068",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de arte corresponde a: banda horizontal decorada bajo la cornisa?",
+  "opciones": [
+   "friso",
+   "rococó",
+   "caballete",
+   "claroscuro"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es friso.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2069",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de arte corresponde a: techo curvo de fábrica?",
+  "opciones": [
+   "pop art",
+   "arco ojival",
+   "surrealismo",
+   "bóveda"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es bóveda.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2070",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de arte corresponde a: bóveda semiesférica que cubre un espacio?",
+  "opciones": [
+   "cúpula",
+   "orfebrería",
+   "bóveda",
+   "espátula"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es cúpula.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2071",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de arte corresponde a: arco en forma de semicircunferencia?",
+  "opciones": [
+   "restauración",
+   "arco de medio punto",
+   "mosaico",
+   "xilografía"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es arco de medio punto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2072",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de arte corresponde a: arco apuntado típico del gótico?",
+  "opciones": [
+   "paisaje",
+   "bóveda",
+   "arco ojival",
+   "caballete"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es arco ojival.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2073",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de arte corresponde a: refuerzo exterior que sostiene un muro?",
+  "opciones": [
+   "tapiz",
+   "expresionismo",
+   "contrafuerte",
+   "claustro"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es contrafuerte.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2074",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de arte corresponde a: arco exterior que transmite el empuje de una bóveda?",
+  "opciones": [
+   "fauvismo",
+   "cubismo",
+   "arbotante",
+   "escultura"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es arbotante.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2075",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de arte corresponde a: ventana circular calada en una catedral?",
+  "opciones": [
+   "espátula",
+   "obelisco",
+   "curador",
+   "rosetón"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es rosetón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2076",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de arte corresponde a: desagüe esculpido en forma de criatura?",
+  "opciones": [
+   "gárgola",
+   "estatua ecuestre",
+   "rosetón",
+   "arco de medio punto"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es gárgola.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2077",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de arte corresponde a: patio de entrada de una casa o templo?",
+  "opciones": [
+   "atrio",
+   "impresionismo",
+   "mosaico",
+   "neoclasicismo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es atrio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2078",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de arte corresponde a: galería cuadrada alrededor de un patio de convento?",
+  "opciones": [
+   "pop art",
+   "retrato",
+   "claustro",
+   "relieve"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es claustro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2079",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de arte corresponde a: pilar alto de cuatro caras terminado en punta?",
+  "opciones": [
+   "escultura",
+   "acueducto",
+   "gárgola",
+   "obelisco"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es obelisco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2080",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de arte corresponde a: construcción que conduce agua sobre arcos?",
+  "opciones": [
+   "litografía",
+   "acueducto",
+   "arbotante",
+   "arco de medio punto"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es acueducto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2081",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de arte corresponde a: recinto ovalado con gradas para espectáculos romanos?",
+  "opciones": [
+   "contrafuerte",
+   "xilografía",
+   "anfiteatro",
+   "claroscuro"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es anfiteatro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2082",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de arte corresponde a: templo escalonado mesopotámico?",
+  "opciones": [
+   "zigurat",
+   "colores primarios",
+   "contrafuerte",
+   "bóveda"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es zigurat.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2083",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de arte corresponde a: torre de varios tejados propia de Asia oriental?",
+  "opciones": [
+   "pagoda",
+   "bizantino",
+   "sfumato",
+   "porcelana"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es pagoda.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2084",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de arte corresponde a: torre de una mezquita?",
+  "opciones": [
+   "minarete",
+   "colores primarios",
+   "acuarela",
+   "obelisco"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es minarete.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2085",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de arte corresponde a: el orden griego de capitel más sencillo?",
+  "opciones": [
+   "orden dórico",
+   "serigrafía",
+   "neoclasicismo",
+   "escultura"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es orden dórico.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2086",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de arte corresponde a: el orden griego de capitel con volutas?",
+  "opciones": [
+   "boceto",
+   "espátula",
+   "gárgola",
+   "orden jónico"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es orden jónico.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2087",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de arte corresponde a: el orden griego de capitel con hojas de acanto?",
+  "opciones": [
+   "bodegón",
+   "orden corintio",
+   "escultura",
+   "románico"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es orden corintio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2088",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de arte corresponde a: danza escénica con técnica de puntas?",
+  "opciones": [
+   "ballet",
+   "pantomima",
+   "espátula",
+   "bodegón"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es ballet.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2089",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de arte corresponde a: representación con gestos sin palabras?",
+  "opciones": [
+   "Renacimiento",
+   "pop art",
+   "pantomima",
+   "cúpula"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es pantomima.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2090",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de arte corresponde a: diseño de los pasos de una danza?",
+  "opciones": [
+   "arco de medio punto",
+   "sanguina",
+   "curador",
+   "coreografía"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es coreografía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2091",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de arte corresponde a: decorados de una representación?",
+  "opciones": [
+   "simetría",
+   "cerámica",
+   "escenografía",
+   "lienzo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es escenografía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2092",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de arte corresponde a: institución que conserva y exhibe obras?",
+  "opciones": [
+   "mosaico",
+   "acrílico",
+   "museo",
+   "acuarela"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es museo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2093",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de arte corresponde a: persona que concibe y organiza una exposición?",
+  "opciones": [
+   "restauración",
+   "atrio",
+   "simetría",
+   "curador"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es curador.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2094",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de arte corresponde a: recuperación de una obra deteriorada?",
+  "opciones": [
+   "restauración",
+   "realismo",
+   "simetría",
+   "romanticismo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es restauración.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2095",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de arte corresponde a: quien financia a los artistas?",
+  "opciones": [
+   "grabado",
+   "simetría",
+   "atrio",
+   "mecenas"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es mecenas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2096",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de arte corresponde a: arte japonés de plegar papel?",
+  "opciones": [
+   "escultura",
+   "sanguina",
+   "caballete",
+   "origami"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es origami.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2097",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de arte corresponde a: arte de escribir con letra bella?",
+  "opciones": [
+   "orden dórico",
+   "caligrafía",
+   "dadaísmo",
+   "perspectiva"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es caligrafía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2098",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de arte corresponde a: arte de fijar imágenes mediante la luz?",
+  "opciones": [
+   "cúpula",
+   "fotografía",
+   "lienzo",
+   "colores fríos"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es fotografía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2099",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de arte corresponde a: obra textil tejida que decora paredes?",
+  "opciones": [
+   "carboncillo",
+   "futurismo",
+   "tapiz",
+   "xilografía"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es tapiz.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-2100",
+  "categoria": "Arte",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de arte corresponde a: arte de trabajar metales preciosos?",
+  "opciones": [
+   "orfebrería",
+   "serigrafía",
+   "caligrafía",
+   "románico"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es orfebrería.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-3001",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llama quien pinta cuadros?",
+  "opciones": [
+   "Arquitectura",
+   "Pintor",
+   "Gris",
+   "Teatro"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Pintor.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-3002",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llama quien hace estatuas?",
+  "opciones": [
+   "Pintor",
+   "Pincel",
+   "Escultor",
+   "Teatro"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Escultor.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-3003",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué se usa para aplicar la pintura?",
+  "opciones": [
+   "Pincel",
+   "Escultor",
+   "Arquitectura",
+   "Gris"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Pincel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-3004",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué color resulta de mezclar rojo y amarillo?",
+  "opciones": [
+   "Naranja",
+   "Rosado",
+   "Pincel",
+   "Pintor"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Naranja.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-3005",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué color resulta de mezclar blanco y negro?",
+  "opciones": [
+   "Naranja",
+   "Rosado",
+   "Gris",
+   "Escultor"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Gris.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-3006",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué color resulta de mezclar rojo y blanco?",
+  "opciones": [
+   "Rosado",
+   "Plastilina",
+   "Teatro",
+   "Gris"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Rosado.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-3007",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llama la persona que baila ballet?",
+  "opciones": [
+   "Bailarín",
+   "Teatro",
+   "Naranja",
+   "Gris"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Bailarín.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-3008",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué arte se practica sobre un escenario con actores en vivo?",
+  "opciones": [
+   "Plastilina",
+   "Arquitectura",
+   "Escultor",
+   "Teatro"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Teatro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-3009",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué material blando usan los niños para modelar figuras?",
+  "opciones": [
+   "Bailarín",
+   "Rosado",
+   "Escultor",
+   "Plastilina"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Plastilina.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "ART-3010",
+  "categoria": "Arte",
+  "dificultad": "facil",
+  "pregunta": "¿Qué arte consiste en diseñar edificios?",
+  "opciones": [
+   "Arquitectura",
+   "Naranja",
+   "Teatro",
+   "Bailarín"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Arquitectura.",
+  "imagen": null,
+  "fuente": ""
+ }
+]

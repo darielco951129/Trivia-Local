@@ -1,0 +1,3410 @@
+[
+ {
+  "id": "BIO-0001",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué órgano bombea la sangre por el cuerpo humano?",
+  "opciones": [
+   "Pulmón",
+   "Hígado",
+   "Corazón",
+   "Riñón"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "El corazón impulsa la sangre a través del sistema circulatorio.",
+  "imagen": null,
+  "fuente": "MedlinePlus"
+ },
+ {
+  "id": "BIO-0002",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué molécula contiene gran parte de la información hereditaria?",
+  "opciones": [
+   "Almidón",
+   "ADN",
+   "Colágeno",
+   "Glucosa"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "El ADN almacena la información genética de los organismos.",
+  "imagen": null,
+  "fuente": "NHGRI"
+ },
+ {
+  "id": "BIO-0003",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Cómo se llama el proceso por el que una célula se divide en dos células hijas genéticamente muy similares?",
+  "opciones": [
+   "Mitosis",
+   "Meiosis",
+   "Fotosíntesis",
+   "Transcripción"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La mitosis produce dos células hijas con el mismo número de cromosomas que la célula original.",
+  "imagen": null,
+  "fuente": "OpenStax Biology"
+ },
+ {
+  "id": "BIO-5001",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué orgánulo realiza la fotosíntesis?",
+  "opciones": [
+   "Mitocondria",
+   "Ribosoma",
+   "Cloroplasto",
+   "Núcleo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "Respuesta: Cloroplasto.",
+  "imagen": null,
+  "fuente": null
+ },
+ {
+  "id": "BIO-1002",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibe orgánulo que contiene la mayor parte del ADN?",
+  "opciones": [
+   "esófago",
+   "arteria",
+   "núcleo",
+   "polen"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es núcleo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1003",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibe orgánulo de la respiración celular?",
+  "opciones": [
+   "hongo",
+   "mitocondria",
+   "xilema",
+   "estoma"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es mitocondria.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1004",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibe estructura donde se sintetizan proteínas?",
+  "opciones": [
+   "virus",
+   "ribosoma",
+   "ADN",
+   "tallo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es ribosoma.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1005",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibe orgánulo con clorofila?",
+  "opciones": [
+   "cloroplasto",
+   "capilar",
+   "vesícula biliar",
+   "flor"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es cloroplasto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1006",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibe capa que controla lo que entra y sale de la célula?",
+  "opciones": [
+   "pulmón",
+   "membrana plasmática",
+   "estribo",
+   "intestino grueso"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es membrana plasmática.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1007",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibe medio interno donde están los orgánulos?",
+  "opciones": [
+   "citoplasma",
+   "especie",
+   "costillas",
+   "vesícula biliar"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es citoplasma.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1008",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibe cubierta rígida de las células vegetales?",
+  "opciones": [
+   "pared celular",
+   "especie",
+   "protozoo",
+   "parasitismo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es pared celular.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1009",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibe molécula que almacena la información genética?",
+  "opciones": [
+   "bacteria",
+   "ADN",
+   "adrenalina",
+   "meiosis"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es ADN.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1010",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibe ácido nucleico que contiene uracilo?",
+  "opciones": [
+   "ARN",
+   "pared celular",
+   "plaquetas",
+   "vesícula biliar"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es ARN.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1011",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibe segmento hereditario de ADN?",
+  "opciones": [
+   "citoplasma",
+   "estoma",
+   "mitosis",
+   "gen"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es gen.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1012",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibe estructura de ADN condensado y proteínas?",
+  "opciones": [
+   "fémur",
+   "tráquea",
+   "cromosoma",
+   "meiosis"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es cromosoma.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1013",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibe división que da dos células genéticamente iguales?",
+  "opciones": [
+   "mitosis",
+   "membrana plasmática",
+   "respiración celular",
+   "costillas"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es mitosis.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1014",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibe división que produce gametos?",
+  "opciones": [
+   "riñón",
+   "germinación",
+   "respiración celular",
+   "meiosis"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es meiosis.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1015",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibe célula sexual?",
+  "opciones": [
+   "gameto",
+   "herbívoro",
+   "selección natural",
+   "vejiga"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es gameto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1016",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibe célula que resulta de la fecundación?",
+  "opciones": [
+   "cigoto",
+   "simbiosis",
+   "cráneo",
+   "protozoo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es cigoto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1017",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibe proceso que fabrica alimento usando luz?",
+  "opciones": [
+   "bacteria",
+   "corazón",
+   "fotosíntesis",
+   "gen"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es fotosíntesis.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1018",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibe proceso que obtiene energía de la glucosa?",
+  "opciones": [
+   "cloroplasto",
+   "esófago",
+   "respiración celular",
+   "pared celular"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es respiración celular.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1019",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibe obtención de energía sin oxígeno que usan las levaduras?",
+  "opciones": [
+   "médula espinal",
+   "simbiosis",
+   "fermentación",
+   "fotosíntesis"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es fermentación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1020",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibe paso de agua a través de una membrana semipermeable?",
+  "opciones": [
+   "diafragma",
+   "gameto",
+   "ósmosis",
+   "polinización"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es ósmosis.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1021",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibe proteína que acelera reacciones?",
+  "opciones": [
+   "mitosis",
+   "enzima",
+   "vesícula biliar",
+   "virus"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es enzima.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1022",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibe mensajero químico que viaja por la sangre?",
+  "opciones": [
+   "arteria",
+   "vena",
+   "húmero",
+   "hormona"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es hormona.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1023",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibe hormona que reduce la glucosa en sangre?",
+  "opciones": [
+   "raíz",
+   "insulina",
+   "córnea",
+   "meiosis"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es insulina.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1024",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibe hormona de la respuesta de alarma?",
+  "opciones": [
+   "adrenalina",
+   "floema",
+   "vejiga",
+   "cráneo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es adrenalina.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1025",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibe proteína que transporta oxígeno en la sangre?",
+  "opciones": [
+   "cerebro",
+   "hemoglobina",
+   "parasitismo",
+   "enzima"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es hemoglobina.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1026",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibe células sanguíneas que llevan oxígeno?",
+  "opciones": [
+   "tráquea",
+   "esófago",
+   "glóbulos rojos",
+   "tibia"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es glóbulos rojos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1027",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibe células sanguíneas de defensa?",
+  "opciones": [
+   "mitosis",
+   "glóbulos blancos",
+   "intestino grueso",
+   "capilar"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es glóbulos blancos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1028",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibe fragmentos que inician la coagulación?",
+  "opciones": [
+   "cartílago",
+   "ADN",
+   "plaquetas",
+   "membrana plasmática"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es plaquetas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1029",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibe parte líquida de la sangre?",
+  "opciones": [
+   "floema",
+   "costillas",
+   "médula espinal",
+   "plasma"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es plasma.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1030",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibe proteína que reconoce antígenos?",
+  "opciones": [
+   "cerebelo",
+   "médula espinal",
+   "anticuerpo",
+   "pulmón"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es anticuerpo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1031",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibe preparado que entrena al sistema inmunitario?",
+  "opciones": [
+   "vacuna",
+   "corazón",
+   "parasitismo",
+   "tibia"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es vacuna.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1032",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibe sustancia usada contra bacterias?",
+  "opciones": [
+   "cráneo",
+   "cigoto",
+   "antibiótico",
+   "ósmosis"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es antibiótico.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1033",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibe agente que solo se replica dentro de células?",
+  "opciones": [
+   "virus",
+   "hábitat",
+   "corazón",
+   "cartílago"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es virus.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1034",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibe organismo unicelular sin núcleo?",
+  "opciones": [
+   "vejiga",
+   "neurona",
+   "córnea",
+   "bacteria"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es bacteria.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1035",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre recibe ser vivo como la levadura o el champiñón?",
+  "opciones": [
+   "hongo",
+   "alvéolo",
+   "simbiosis",
+   "diafragma"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es hongo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1036",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre recibe organismo unicelular con núcleo como la ameba?",
+  "opciones": [
+   "protozoo",
+   "raíz",
+   "pared celular",
+   "respiración celular"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es protozoo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1037",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre recibe célula que transmite impulsos nerviosos?",
+  "opciones": [
+   "cráneo",
+   "iris",
+   "neurona",
+   "cartílago"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es neurona.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1038",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre recibe unión por la que se comunican dos neuronas?",
+  "opciones": [
+   "antibiótico",
+   "mutación",
+   "sinapsis",
+   "cartílago"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es sinapsis.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1039",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre recibe órgano principal del pensamiento?",
+  "opciones": [
+   "alvéolo",
+   "xilema",
+   "tráquea",
+   "cerebro"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es cerebro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1040",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre recibe parte del encéfalo que coordina el equilibrio?",
+  "opciones": [
+   "bulbo raquídeo",
+   "melanina",
+   "cerebelo",
+   "hoja"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es cerebelo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1041",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre recibe parte del encéfalo que regula la respiración?",
+  "opciones": [
+   "bulbo raquídeo",
+   "costillas",
+   "fémur",
+   "hormona"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es bulbo raquídeo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1042",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre recibe cordón nervioso dentro de la columna?",
+  "opciones": [
+   "fermentación",
+   "médula espinal",
+   "virus",
+   "metamorfosis"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es médula espinal.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1043",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre recibe músculo que bombea la sangre?",
+  "opciones": [
+   "ligamento",
+   "corazón",
+   "respiración celular",
+   "gameto"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es corazón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1044",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre recibe vaso que sale del corazón?",
+  "opciones": [
+   "arteria",
+   "omnívoro",
+   "intestino grueso",
+   "hábitat"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es arteria.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1045",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre recibe vaso que devuelve sangre al corazón?",
+  "opciones": [
+   "mitosis",
+   "rótula",
+   "vena",
+   "metamorfosis"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es vena.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1046",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre recibe vaso sanguíneo más fino?",
+  "opciones": [
+   "especie",
+   "meiosis",
+   "capilar",
+   "glóbulos blancos"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es capilar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1047",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre recibe órgano del intercambio de gases?",
+  "opciones": [
+   "pulmón",
+   "ADN",
+   "polen",
+   "cartílago"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es pulmón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1048",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre recibe pequeño saco donde ocurre el intercambio de gases?",
+  "opciones": [
+   "ARN",
+   "alvéolo",
+   "plaquetas",
+   "xilema"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es alvéolo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1049",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre recibe conducto entre la laringe y los bronquios?",
+  "opciones": [
+   "húmero",
+   "páncreas",
+   "tráquea",
+   "mitocondria"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es tráquea.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1050",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre recibe músculo principal de la respiración?",
+  "opciones": [
+   "iris",
+   "diafragma",
+   "selección natural",
+   "neurona"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es diafragma.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1051",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre recibe tubo que lleva el alimento al estómago?",
+  "opciones": [
+   "glóbulos rojos",
+   "esófago",
+   "hoja",
+   "tímpano"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es esófago.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1052",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre recibe órgano que secreta ácido clorhídrico para digerir?",
+  "opciones": [
+   "vesícula biliar",
+   "vejiga",
+   "estómago",
+   "polinización"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es estómago.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1053",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre recibe donde se absorbe la mayoría de los nutrientes?",
+  "opciones": [
+   "intestino delgado",
+   "rótula",
+   "hemoglobina",
+   "córnea"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es intestino delgado.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1054",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre recibe donde se absorbe agua y se forman las heces?",
+  "opciones": [
+   "intestino grueso",
+   "virus",
+   "intestino delgado",
+   "glóbulos rojos"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es intestino grueso.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1055",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre recibe órgano que produce la bilis?",
+  "opciones": [
+   "parasitismo",
+   "costillas",
+   "omnívoro",
+   "hígado"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es hígado.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1056",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre recibe bolsa que almacena la bilis?",
+  "opciones": [
+   "húmero",
+   "iris",
+   "ARN",
+   "vesícula biliar"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es vesícula biliar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1057",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre recibe órgano que produce insulina?",
+  "opciones": [
+   "fruto",
+   "húmero",
+   "raíz",
+   "páncreas"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es páncreas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1058",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre recibe órgano que filtra la sangre y forma orina?",
+  "opciones": [
+   "riñón",
+   "membrana plasmática",
+   "capilar",
+   "piel"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es riñón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1059",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre recibe bolsa que almacena la orina?",
+  "opciones": [
+   "vejiga",
+   "hemoglobina",
+   "cerebro",
+   "mutación"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es vejiga.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1060",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre recibe órgano que recubre el cuerpo?",
+  "opciones": [
+   "rótula",
+   "cigoto",
+   "piel",
+   "cerebro"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es piel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1061",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre recibe pigmento que da color a la piel?",
+  "opciones": [
+   "rótula",
+   "xilema",
+   "melanina",
+   "cartílago"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es melanina.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1062",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre recibe capa del ojo sensible a la luz?",
+  "opciones": [
+   "cráneo",
+   "intestino delgado",
+   "rótula",
+   "retina"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es retina.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1063",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre recibe capa transparente delantera del ojo?",
+  "opciones": [
+   "flor",
+   "polen",
+   "córnea",
+   "raíz"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es córnea.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1064",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre recibe parte coloreada del ojo?",
+  "opciones": [
+   "riñón",
+   "cerebro",
+   "fotosíntesis",
+   "iris"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es iris.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1065",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre recibe membrana del oído que vibra con el sonido?",
+  "opciones": [
+   "tallo",
+   "tímpano",
+   "respiración celular",
+   "estribo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es tímpano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1066",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre recibe hueso del muslo?",
+  "opciones": [
+   "virus",
+   "estoma",
+   "núcleo",
+   "fémur"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es fémur.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1067",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué nombre recibe hueso del brazo entre hombro y codo?",
+  "opciones": [
+   "húmero",
+   "simbiosis",
+   "clorofila",
+   "ligamento"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es húmero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1068",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe hueso principal de la parte baja de la pierna?",
+  "opciones": [
+   "alvéolo",
+   "intestino grueso",
+   "tibia",
+   "estómago"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es tibia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1069",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe conjunto de huesos que protege el encéfalo?",
+  "opciones": [
+   "cráneo",
+   "clorofila",
+   "depredador",
+   "germinación"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es cráneo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1070",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe huesos que forman la caja torácica?",
+  "opciones": [
+   "cromosoma",
+   "célula",
+   "costillas",
+   "diafragma"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es costillas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1071",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe hueso de la parte delantera de la rodilla?",
+  "opciones": [
+   "piel",
+   "hongo",
+   "alvéolo",
+   "rótula"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es rótula.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1072",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe hueso más pequeño del cuerpo humano?",
+  "opciones": [
+   "omnívoro",
+   "arteria",
+   "diafragma",
+   "estribo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es estribo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1073",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe tejido que une músculo y hueso?",
+  "opciones": [
+   "gameto",
+   "tendón",
+   "retina",
+   "capilar"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es tendón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1074",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe tejido que une hueso con hueso?",
+  "opciones": [
+   "intestino grueso",
+   "ligamento",
+   "fermentación",
+   "mitocondria"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es ligamento.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1075",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe tejido flexible de la oreja?",
+  "opciones": [
+   "bacteria",
+   "alvéolo",
+   "cartílago",
+   "fotosíntesis"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es cartílago.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1076",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe parte de la planta que absorbe agua del suelo?",
+  "opciones": [
+   "intestino delgado",
+   "bacteria",
+   "raíz",
+   "fémur"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es raíz.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1077",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe parte de la planta que sostiene las hojas?",
+  "opciones": [
+   "simbiosis",
+   "intestino grueso",
+   "tallo",
+   "fecundación"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es tallo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1078",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe principal lugar de la fotosíntesis?",
+  "opciones": [
+   "vesícula biliar",
+   "hoja",
+   "corazón",
+   "córnea"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es hoja.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1079",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe estructura reproductora de las angiospermas?",
+  "opciones": [
+   "especie",
+   "córnea",
+   "estómago",
+   "flor"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es flor.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1080",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe estructura que se forma del ovario y encierra semillas?",
+  "opciones": [
+   "cromosoma",
+   "fruto",
+   "ADN",
+   "fotosíntesis"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es fruto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1081",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe estructura que contiene el embrión vegetal?",
+  "opciones": [
+   "semilla",
+   "ósmosis",
+   "anticuerpo",
+   "hábitat"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es semilla.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1082",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe granos que llevan los gametos masculinos de las plantas?",
+  "opciones": [
+   "meiosis",
+   "virus",
+   "ósmosis",
+   "polen"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es polen.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1083",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe poro de la hoja para el intercambio de gases?",
+  "opciones": [
+   "mitosis",
+   "estoma",
+   "estómago",
+   "floema"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es estoma.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1084",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe tejido que sube agua por la planta?",
+  "opciones": [
+   "xilema",
+   "célula",
+   "cromosoma",
+   "hígado"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es xilema.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1085",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe tejido que reparte azúcares en la planta?",
+  "opciones": [
+   "rótula",
+   "plaquetas",
+   "cráneo",
+   "floema"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es floema.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1086",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe pigmento verde de las plantas?",
+  "opciones": [
+   "clorofila",
+   "vena",
+   "citoplasma",
+   "xilema"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es clorofila.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1087",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe inicio del desarrollo de una semilla?",
+  "opciones": [
+   "simbiosis",
+   "rótula",
+   "polinización",
+   "germinación"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es germinación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1088",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe traslado del polen hasta el estigma?",
+  "opciones": [
+   "clorofila",
+   "simbiosis",
+   "polinización",
+   "cigoto"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es polinización.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1089",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe transformación de la larva en adulto?",
+  "opciones": [
+   "polinización",
+   "protozoo",
+   "insulina",
+   "metamorfosis"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es metamorfosis.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1090",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe unión de dos gametos?",
+  "opciones": [
+   "fecundación",
+   "selección natural",
+   "citoplasma",
+   "plaquetas"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es fecundación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1091",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe cambio en el material genético?",
+  "opciones": [
+   "diafragma",
+   "cigoto",
+   "clorofila",
+   "mutación"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es mutación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1092",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe mecanismo evolutivo propuesto por Darwin?",
+  "opciones": [
+   "sinapsis",
+   "polinización",
+   "fémur",
+   "selección natural"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es selección natural.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1093",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe grupo capaz de tener descendencia fértil entre sí?",
+  "opciones": [
+   "esófago",
+   "gameto",
+   "hoja",
+   "especie"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es especie.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1094",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe comunidad de seres vivos y su medio?",
+  "opciones": [
+   "meiosis",
+   "ecosistema",
+   "ósmosis",
+   "diafragma"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es ecosistema.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1095",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe lugar donde vive un organismo?",
+  "opciones": [
+   "hormona",
+   "húmero",
+   "virus",
+   "hábitat"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es hábitat.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1096",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe relación estrecha y prolongada entre especies?",
+  "opciones": [
+   "parasitismo",
+   "cráneo",
+   "neurona",
+   "simbiosis"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es simbiosis.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1097",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe relación en que uno se beneficia dañando al otro?",
+  "opciones": [
+   "polen",
+   "costillas",
+   "parasitismo",
+   "plaquetas"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es parasitismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1098",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe animal que caza a otros?",
+  "opciones": [
+   "córnea",
+   "meiosis",
+   "depredador",
+   "núcleo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es depredador.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1099",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe animal que se alimenta de plantas?",
+  "opciones": [
+   "mutación",
+   "hongo",
+   "pared celular",
+   "herbívoro"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es herbívoro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-1100",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué nombre recibe animal que come plantas y animales?",
+  "opciones": [
+   "cerebro",
+   "omnívoro",
+   "depredador",
+   "mitosis"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es omnívoro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2001",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: orgánulo de la digestión celular?",
+  "opciones": [
+   "tríceps",
+   "colágeno",
+   "lisosoma",
+   "bíceps"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es lisosoma.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2002",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: orgánulo que empaqueta y distribuye proteínas?",
+  "opciones": [
+   "aparato de Golgi",
+   "linfocito",
+   "bazo",
+   "daltonismo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es aparato de Golgi.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2003",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: red de membranas que transporta sustancias en la célula?",
+  "opciones": [
+   "paludismo",
+   "heterocigoto",
+   "retículo endoplasmático",
+   "dengue"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es retículo endoplasmático.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2004",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: saco que almacena agua, grande en plantas?",
+  "opciones": [
+   "vacuola",
+   "antígeno",
+   "tétanos",
+   "nucleótido"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es vacuola.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2005",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: región del núcleo que fabrica ribosomas?",
+  "opciones": [
+   "antígeno",
+   "nucléolo",
+   "cariotipo",
+   "retículo endoplasmático"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es nucléolo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2006",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: estructura que organiza el huso en células animales?",
+  "opciones": [
+   "centríolo",
+   "apéndice",
+   "tejido",
+   "anemia"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es centríolo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2007",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: prolongación larga con que se desplaza el espermatozoide?",
+  "opciones": [
+   "flagelo",
+   "fototropismo",
+   "tejido",
+   "retículo endoplasmático"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es flagelo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2008",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: pelillos celulares cortos y numerosos?",
+  "opciones": [
+   "asma",
+   "genética",
+   "cilios",
+   "homeostasis"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es cilios.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2009",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: célula sin núcleo definido?",
+  "opciones": [
+   "procariota",
+   "válvula",
+   "aorta",
+   "genotipo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es procariota.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2010",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: célula con núcleo definido?",
+  "opciones": [
+   "axón",
+   "biodiversidad",
+   "eucariota",
+   "homeostasis"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es eucariota.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2011",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: conjunto de células con una función común?",
+  "opciones": [
+   "eucariota",
+   "tejido",
+   "dendrita",
+   "angiosperma"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es tejido.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2012",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: estructura formada por varios tejidos?",
+  "opciones": [
+   "homocigoto",
+   "órgano",
+   "biodiversidad",
+   "genotipo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es órgano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2013",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: unidad que forma las proteínas?",
+  "opciones": [
+   "dengue",
+   "daltonismo",
+   "aminoácido",
+   "glucosa"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es aminoácido.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2014",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: unidad que forma los ácidos nucleicos?",
+  "opciones": [
+   "nucleótido",
+   "celulosa",
+   "traducción",
+   "ATP"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es nucleótido.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2015",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: azúcar principal que usan las células?",
+  "opciones": [
+   "biodiversidad",
+   "glucosa",
+   "dengue",
+   "pelvis"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es glucosa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2016",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: reserva de azúcar de las plantas?",
+  "opciones": [
+   "homocigoto",
+   "almidón",
+   "miopía",
+   "faringe"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es almidón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2017",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: reserva de azúcar de los animales?",
+  "opciones": [
+   "flagelo",
+   "glucógeno",
+   "sépalo",
+   "angiosperma"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es glucógeno.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2018",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: principal componente de la pared vegetal?",
+  "opciones": [
+   "alergia",
+   "biodiversidad",
+   "procariota",
+   "celulosa"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es celulosa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2019",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: grupo de moléculas al que pertenecen las grasas?",
+  "opciones": [
+   "faringe",
+   "epidermis",
+   "alergia",
+   "lípido"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es lípido.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2020",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: molécula que suministra energía inmediata?",
+  "opciones": [
+   "cristalino",
+   "uretra",
+   "aparato de Golgi",
+   "ATP"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es ATP.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2021",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: conjunto de genes de un individuo?",
+  "opciones": [
+   "escorbuto",
+   "alelo",
+   "inflamación",
+   "genotipo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es genotipo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2022",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: rasgos observables de un individuo?",
+  "opciones": [
+   "vacuola",
+   "homeostasis",
+   "bíceps",
+   "fenotipo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es fenotipo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2023",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: cada una de las variantes de un gen?",
+  "opciones": [
+   "colágeno",
+   "retículo endoplasmático",
+   "alelo",
+   "cilios"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es alelo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2024",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: que tiene dos alelos iguales?",
+  "opciones": [
+   "clavícula",
+   "homocigoto",
+   "celulosa",
+   "esternón"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es homocigoto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2025",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: que tiene dos alelos distintos?",
+  "opciones": [
+   "celulosa",
+   "inflamación",
+   "diabetes",
+   "heterocigoto"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es heterocigoto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2026",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: copia del ADN?",
+  "opciones": [
+   "replicación",
+   "queratina",
+   "apéndice",
+   "alelo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es replicación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2027",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: síntesis de ARN a partir de ADN?",
+  "opciones": [
+   "linfocito",
+   "transcripción",
+   "aurícula",
+   "lisosoma"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es transcripción.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2028",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: síntesis de proteínas a partir de ARN?",
+  "opciones": [
+   "cóclea",
+   "dengue",
+   "axón",
+   "traducción"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es traducción.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2029",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: copia genéticamente idéntica?",
+  "opciones": [
+   "cotiledón",
+   "clon",
+   "mandíbula",
+   "fototropismo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es clon.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2030",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: ordenación de los cromosomas de una célula?",
+  "opciones": [
+   "fagocito",
+   "dengue",
+   "válvula",
+   "cariotipo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es cariotipo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2031",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: glóbulo blanco responsable de la inmunidad específica?",
+  "opciones": [
+   "clon",
+   "sépalo",
+   "linfocito",
+   "duodeno"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es linfocito.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2032",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: célula que engulle microbios?",
+  "opciones": [
+   "dermis",
+   "cúbito",
+   "fagocito",
+   "fototropismo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es fagocito.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2033",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: sustancia que provoca respuesta inmunitaria?",
+  "opciones": [
+   "antígeno",
+   "bíceps",
+   "clon",
+   "flagelo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es antígeno.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2034",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término de biología designa: reacción exagerada ante una sustancia inofensiva?",
+  "opciones": [
+   "paleontología",
+   "dendrita",
+   "alergia",
+   "bíceps"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es alergia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2035",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de biología designa: respuesta con enrojecimiento, calor e hinchazón?",
+  "opciones": [
+   "genotipo",
+   "inflamación",
+   "dendrita",
+   "cadena alimentaria"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es inflamación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2036",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de biología designa: falta de hemoglobina o glóbulos rojos?",
+  "opciones": [
+   "daltonismo",
+   "miopía",
+   "anemia",
+   "pistilo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es anemia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2037",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de biología designa: enfermedad con glucosa alta por fallo de la insulina?",
+  "opciones": [
+   "epidermis",
+   "hipófisis",
+   "fenotipo",
+   "diabetes"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es diabetes.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2038",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de biología designa: presión arterial persistentemente elevada?",
+  "opciones": [
+   "omóplato",
+   "tejido",
+   "almidón",
+   "hipertensión"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es hipertensión.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2039",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de biología designa: enfermedad que estrecha los bronquios por crisis?",
+  "opciones": [
+   "alelo",
+   "ATP",
+   "antígeno",
+   "asma"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es asma.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2040",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de biología designa: defecto en que se ve mal de lejos?",
+  "opciones": [
+   "miopía",
+   "traducción",
+   "queratina",
+   "transpiración"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es miopía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2041",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de biología designa: dificultad para distinguir colores?",
+  "opciones": [
+   "válvula",
+   "cotiledón",
+   "daltonismo",
+   "timo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es daltonismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2042",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de biología designa: virosis transmitida por el mosquito Aedes?",
+  "opciones": [
+   "dengue",
+   "bazo",
+   "dendrita",
+   "fenotipo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es dengue.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2043",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de biología designa: enfermedad causada por Plasmodium?",
+  "opciones": [
+   "paludismo",
+   "cóclea",
+   "órgano",
+   "antígeno"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es paludismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2044",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de biología designa: infección con rigidez muscular por Clostridium?",
+  "opciones": [
+   "inflamación",
+   "tétanos",
+   "taxonomía",
+   "tejido"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es tétanos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2045",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de biología designa: enfermedad por falta de vitamina C?",
+  "opciones": [
+   "escorbuto",
+   "biodiversidad",
+   "cúbito",
+   "gemelos"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es escorbuto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2046",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de biología designa: enfermedad infantil por falta de vitamina D?",
+  "opciones": [
+   "bronquio",
+   "linfocito",
+   "glándulas suprarrenales",
+   "raquitismo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es raquitismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2047",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de biología designa: aumento de la glándula tiroides?",
+  "opciones": [
+   "timo",
+   "fenotipo",
+   "dengue",
+   "bocio"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es bocio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2048",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de biología designa: glándula del cuello que regula el metabolismo?",
+  "opciones": [
+   "glucógeno",
+   "tiroides",
+   "pelvis",
+   "aurícula"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es tiroides.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2049",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de biología designa: glándula en la base del cerebro que dirige a otras?",
+  "opciones": [
+   "almidón",
+   "faringe",
+   "omóplato",
+   "hipófisis"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es hipófisis.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2050",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de biología designa: las que están sobre los riñones?",
+  "opciones": [
+   "almidón",
+   "gemelos",
+   "glándulas suprarrenales",
+   "hipertensión"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es glándulas suprarrenales.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2051",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de biología designa: órgano que filtra la sangre y recicla glóbulos rojos?",
+  "opciones": [
+   "bazo",
+   "fagocito",
+   "hipófisis",
+   "ecología"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es bazo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2052",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de biología designa: órgano donde maduran los linfocitos T?",
+  "opciones": [
+   "timo",
+   "heterocigoto",
+   "cóclea",
+   "bronquio"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es timo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2053",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de biología designa: pequeña prolongación del intestino grueso?",
+  "opciones": [
+   "vacuola",
+   "apéndice",
+   "vértebra",
+   "radio"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es apéndice.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2054",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de biología designa: primer tramo del intestino delgado?",
+  "opciones": [
+   "alergia",
+   "transcripción",
+   "duodeno",
+   "alelo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es duodeno.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2055",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de biología designa: tramo final del intestino grueso?",
+  "opciones": [
+   "lípido",
+   "pupila",
+   "recto",
+   "replicación"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es recto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2056",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de biología designa: órgano donde están las cuerdas vocales?",
+  "opciones": [
+   "miopía",
+   "clavícula",
+   "laringe",
+   "genética"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es laringe.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2057",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de biología designa: conducto común a los aparatos digestivo y respiratorio?",
+  "opciones": [
+   "cotiledón",
+   "faringe",
+   "uréter",
+   "homeostasis"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es faringe.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2058",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de biología designa: cada rama en que se divide la tráquea?",
+  "opciones": [
+   "pupila",
+   "raquitismo",
+   "aurícula",
+   "bronquio"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es bronquio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2059",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de biología designa: tubo que va del riñón a la vejiga?",
+  "opciones": [
+   "almidón",
+   "cadena alimentaria",
+   "transcripción",
+   "uréter"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es uréter.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2060",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de biología designa: conducto que expulsa la orina al exterior?",
+  "opciones": [
+   "uretra",
+   "transcripción",
+   "diabetes",
+   "nucleótido"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es uretra.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2061",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de biología designa: unidad funcional del riñón?",
+  "opciones": [
+   "nefrona",
+   "almidón",
+   "queratina",
+   "ecología"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es nefrona.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2062",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de biología designa: la mayor arteria del cuerpo?",
+  "opciones": [
+   "pupila",
+   "aorta",
+   "hipertensión",
+   "gimnosperma"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es aorta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2063",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de biología designa: cavidad del corazón que impulsa la sangre?",
+  "opciones": [
+   "eucariota",
+   "axón",
+   "ventrículo",
+   "tiroides"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es ventrículo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2064",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de biología designa: cavidad del corazón que recibe la sangre?",
+  "opciones": [
+   "laringe",
+   "axón",
+   "aurícula",
+   "gimnosperma"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es aurícula.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2065",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de biología designa: estructura que impide que la sangre retroceda?",
+  "opciones": [
+   "válvula",
+   "paleontología",
+   "cóclea",
+   "dengue"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es válvula.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2066",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de biología designa: prolongación larga de la neurona?",
+  "opciones": [
+   "almidón",
+   "faringe",
+   "sépalo",
+   "axón"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es axón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2067",
+  "categoria": "Biología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término de biología designa: ramificación de la neurona que recibe señales?",
+  "opciones": [
+   "escorbuto",
+   "miopía",
+   "pupila",
+   "dendrita"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es dendrita.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2068",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de biología designa: vaina que acelera el impulso nervioso?",
+  "opciones": [
+   "tétanos",
+   "población",
+   "fototropismo",
+   "mielina"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es mielina.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2069",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de biología designa: parte en espiral del oído interno?",
+  "opciones": [
+   "glucosa",
+   "bíceps",
+   "hipófisis",
+   "cóclea"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es cóclea.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2070",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de biología designa: lente del ojo que enfoca?",
+  "opciones": [
+   "transcripción",
+   "dermis",
+   "cristalino",
+   "lisosoma"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es cristalino.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2071",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de biología designa: abertura del ojo que deja pasar la luz?",
+  "opciones": [
+   "mandíbula",
+   "pupila",
+   "omóplato",
+   "transpiración"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es pupila.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2072",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de biología designa: capa más externa de la piel?",
+  "opciones": [
+   "uretra",
+   "omóplato",
+   "dendrita",
+   "epidermis"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es epidermis.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2073",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de biología designa: capa de la piel situada bajo la externa?",
+  "opciones": [
+   "ecología",
+   "dermis",
+   "sépalo",
+   "miopía"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es dermis.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2074",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de biología designa: proteína de uñas y pelo?",
+  "opciones": [
+   "bronquio",
+   "queratina",
+   "pelvis",
+   "angiosperma"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es queratina.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2075",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de biología designa: proteína abundante de huesos y piel?",
+  "opciones": [
+   "bocio",
+   "mielina",
+   "lisosoma",
+   "colágeno"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es colágeno.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2076",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de biología designa: hueso entre el esternón y el hombro?",
+  "opciones": [
+   "colágeno",
+   "recto",
+   "clavícula",
+   "timo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es clavícula.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2077",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de biología designa: hueso plano del centro del pecho?",
+  "opciones": [
+   "esternón",
+   "pelvis",
+   "colágeno",
+   "fototropismo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es esternón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2078",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de biología designa: hueso plano de la parte posterior del hombro?",
+  "opciones": [
+   "aurícula",
+   "ecología",
+   "omóplato",
+   "fagocito"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es omóplato.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2079",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de biología designa: hueso del antebrazo del lado del pulgar?",
+  "opciones": [
+   "vértebra",
+   "radio",
+   "retículo endoplasmático",
+   "apéndice"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es radio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2080",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de biología designa: hueso del antebrazo que forma el codo?",
+  "opciones": [
+   "mandíbula",
+   "biodiversidad",
+   "cúbito",
+   "bazo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es cúbito.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2081",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de biología designa: estructura ósea de la cadera?",
+  "opciones": [
+   "pelvis",
+   "alelo",
+   "cadena alimentaria",
+   "eucariota"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es pelvis.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2082",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de biología designa: cada hueso de la columna?",
+  "opciones": [
+   "escorbuto",
+   "alergia",
+   "pétalo",
+   "vértebra"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es vértebra.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2083",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de biología designa: único hueso móvil grande de la cara?",
+  "opciones": [
+   "cotiledón",
+   "mandíbula",
+   "cristalino",
+   "asma"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es mandíbula.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2084",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de biología designa: músculo que flexiona el brazo?",
+  "opciones": [
+   "uretra",
+   "bíceps",
+   "alergia",
+   "ventrículo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es bíceps.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2085",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de biología designa: músculo que extiende el brazo?",
+  "opciones": [
+   "uretra",
+   "axón",
+   "tríceps",
+   "centríolo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es tríceps.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2086",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de biología designa: músculos de la pantorrilla?",
+  "opciones": [
+   "axón",
+   "aminoácido",
+   "ecología",
+   "gemelos"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es gemelos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2087",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de biología designa: planta con flores y frutos?",
+  "opciones": [
+   "procariota",
+   "raquitismo",
+   "tríceps",
+   "angiosperma"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es angiosperma.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2088",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de biología designa: planta con semillas sin fruto?",
+  "opciones": [
+   "retículo endoplasmático",
+   "gimnosperma",
+   "fenotipo",
+   "válvula"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es gimnosperma.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2089",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de biología designa: hoja primordial del embrión de la semilla?",
+  "opciones": [
+   "pistilo",
+   "órgano",
+   "cotiledón",
+   "timo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es cotiledón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2090",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de biología designa: órgano femenino de la flor?",
+  "opciones": [
+   "omóplato",
+   "pistilo",
+   "asma",
+   "transcripción"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es pistilo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2091",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de biología designa: órgano masculino de la flor?",
+  "opciones": [
+   "estambre",
+   "linfocito",
+   "paludismo",
+   "inflamación"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es estambre.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2092",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de biología designa: pieza vistosa de la corola?",
+  "opciones": [
+   "eucariota",
+   "pistilo",
+   "pétalo",
+   "dendrita"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es pétalo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2093",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de biología designa: pieza verde que protege el capullo?",
+  "opciones": [
+   "sépalo",
+   "uretra",
+   "axón",
+   "epidermis"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es sépalo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2094",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de biología designa: pérdida de vapor de agua por las hojas?",
+  "opciones": [
+   "fenotipo",
+   "asma",
+   "transpiración",
+   "bíceps"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es transpiración.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2095",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de biología designa: crecimiento de la planta hacia la luz?",
+  "opciones": [
+   "raquitismo",
+   "fototropismo",
+   "radio",
+   "taxonomía"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es fototropismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2096",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de biología designa: ciencia que clasifica a los seres vivos?",
+  "opciones": [
+   "bazo",
+   "taxonomía",
+   "epidermis",
+   "timo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es taxonomía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2097",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de biología designa: estudio de los seres vivos y su ambiente?",
+  "opciones": [
+   "aorta",
+   "homeostasis",
+   "ecología",
+   "alergia"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es ecología.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2098",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de biología designa: estudio de la herencia?",
+  "opciones": [
+   "pétalo",
+   "genética",
+   "clon",
+   "alergia"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es genética.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2099",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de biología designa: estudio de la vida a través de los fósiles?",
+  "opciones": [
+   "tríceps",
+   "vacuola",
+   "cúbito",
+   "paleontología"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es paleontología.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-2100",
+  "categoria": "Biología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término de biología designa: secuencia de quién se come a quién?",
+  "opciones": [
+   "daltonismo",
+   "cadena alimentaria",
+   "laringe",
+   "genética"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es cadena alimentaria.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-3001",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué órgano vemos?",
+  "opciones": [
+   "Oído",
+   "Ojo",
+   "Piel",
+   "Flor"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Ojo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-3002",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué órgano oímos?",
+  "opciones": [
+   "Adolescencia",
+   "Oído",
+   "Huesos",
+   "Sangre"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Oído.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-3003",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué líquido rojo circula por nuestro cuerpo?",
+  "opciones": [
+   "Lengua",
+   "Sangre",
+   "Adolescencia",
+   "Dientes"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Sangre.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-3004",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué parte de la boca usamos para saborear?",
+  "opciones": [
+   "Ojo",
+   "Lengua",
+   "Sangre",
+   "Pulmones"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Lengua.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-3005",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué órganos respiramos?",
+  "opciones": [
+   "Lengua",
+   "Pulmones",
+   "Piel",
+   "Sangre"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Pulmones.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-3006",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué protege al cuerpo por fuera?",
+  "opciones": [
+   "Piel",
+   "Lengua",
+   "Ojo",
+   "Oído"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Piel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-3007",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué estructuras sostienen el cuerpo por dentro?",
+  "opciones": [
+   "Huesos",
+   "Ojo",
+   "Adolescencia",
+   "Pulmones"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Huesos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-3008",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué parte de la planta suele tener pétalos de colores?",
+  "opciones": [
+   "Sangre",
+   "Lengua",
+   "Ojo",
+   "Flor"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Flor.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-3009",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llama la etapa de la vida entre la niñez y la adultez?",
+  "opciones": [
+   "Lengua",
+   "Pulmones",
+   "Dientes",
+   "Adolescencia"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Adolescencia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "BIO-3010",
+  "categoria": "Biología",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué parte del cuerpo masticamos?",
+  "opciones": [
+   "Pulmones",
+   "Piel",
+   "Dientes",
+   "Ojo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Dientes.",
+  "imagen": null,
+  "fuente": ""
+ }
+]

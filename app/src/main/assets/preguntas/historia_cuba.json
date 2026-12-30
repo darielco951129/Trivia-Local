@@ -1,0 +1,1586 @@
+[
+ {
+  "id": "HCU-0001",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿Por qué zona del oriente cubano se sitúa la llegada de Colón en 1492?",
+  "opciones": [
+   "Pepe Antonio",
+   "Encomienda",
+   "Bariay",
+   "La incendiaron"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Bariay.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0002",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál fue la primera villa fundada por los españoles en Cuba?",
+  "opciones": [
+   "La Mejorana",
+   "Barbados",
+   "Baracoa",
+   "Panchito Gómez Toro"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Baracoa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0003",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿Qué pueblo aborigen agricultor y ceramista encontraron los españoles en Cuba?",
+  "opciones": [
+   "Rubén Martínez Villena",
+   "Los taínos",
+   "La Trocha",
+   "Cienfuegos"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Los taínos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0004",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo llamaban los aborígenes a sus viviendas?",
+  "opciones": [
+   "Bejucal",
+   "Guerra Chiquita",
+   "Fulgencio Batista",
+   "Bohíos"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Bohíos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0005",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre recibía el jefe de una comunidad taína?",
+  "opciones": [
+   "Los Cayuelos, cerca de Las Coloradas",
+   "Valeriano Weyler",
+   "Manifiesto de Montecristi",
+   "Cacique"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Cacique.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0006",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿Qué sistema entregaba aborígenes a colonos para que trabajaran para ellos?",
+  "opciones": [
+   "Encomienda",
+   "José Antonio Echeverría",
+   "Anexionismo",
+   "Cienfuegos"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Encomienda.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0007",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿Qué nombre completo recibió la villa que hoy es la capital de Cuba?",
+  "opciones": [
+   "Los vegueros",
+   "Mayo",
+   "San Lorenzo",
+   "San Cristóbal de La Habana"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es San Cristóbal de La Habana.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0008",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿Qué ciudad fue sede principal del gobierno colonial antes que La Habana?",
+  "opciones": [
+   "Alegría de Pío",
+   "Bariay",
+   "Ley Moret",
+   "Santiago de Cuba"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Santiago de Cuba.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0009",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿Qué fortaleza habanera cayó ante los ingleses tras un largo asedio en 1762?",
+  "opciones": [
+   "Manifiesto de Montecristi",
+   "El Morro",
+   "Fulgencio Batista",
+   "Cacique"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es El Morro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0010",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿Qué defensor de Guanabacoa combatió a los ingleses en 1762?",
+  "opciones": [
+   "Conrado Benítez",
+   "Patria",
+   "Cacique",
+   "Pepe Antonio"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Pepe Antonio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0011",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿A cambio de qué territorio devolvieron los ingleses La Habana a España?",
+  "opciones": [
+   "Florida",
+   "Bayamo",
+   "Radio Rebelde",
+   "Azúcar"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Florida.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0012",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cultivadores se sublevaron contra el estanco colonial en el siglo XVIII?",
+  "opciones": [
+   "Los vegueros",
+   "Cienfuegos",
+   "Estados Unidos",
+   "Reformismo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Los vegueros.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0013",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cultivo controlaba el estanco impuesto por España en 1717?",
+  "opciones": [
+   "Valeriano Weyler",
+   "Jimaguayú",
+   "Tabaco",
+   "Cienfuegos"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Tabaco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0014",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿Qué producto dominó la economía de plantación cubana en el siglo XIX?",
+  "opciones": [
+   "Azúcar",
+   "Pepe Antonio",
+   "UJC",
+   "Mambises"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Azúcar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0015",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llamaban los esclavos fugitivos refugiados en los montes?",
+  "opciones": [
+   "Bohíos",
+   "Cimarrones",
+   "Bariay",
+   "Joaquín de Agüero"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Cimarrones.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0016",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llamaban los asentamientos ocultos de esclavos fugitivos?",
+  "opciones": [
+   "Palenques",
+   "La incendiaron",
+   "Gerardo Machado",
+   "Enmienda Platt"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Palenques.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0017",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿Entre La Habana y qué localidad se inauguró el primer ferrocarril en 1837?",
+  "opciones": [
+   "Alfabetización",
+   "Período especial",
+   "Joaquín de Agüero",
+   "Bejucal"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Bejucal.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0018",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿Qué periódico habanero comenzó a publicarse en 1790?",
+  "opciones": [
+   "Guerra Chiquita",
+   "Papel Periódico de La Habana",
+   "José Antonio Echeverría",
+   "Valeriano Weyler"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Papel Periódico de La Habana.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0019",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año se fundó la Universidad de La Habana?",
+  "opciones": [
+   "1729",
+   "1728",
+   "1730",
+   "1726"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 1728.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0020",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿Qué corriente del siglo XIX proponía unir Cuba a Estados Unidos?",
+  "opciones": [
+   "Asamblea Nacional del Poder Popular",
+   "Los taínos",
+   "Anexionismo",
+   "Valle de los Ingenios"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Anexionismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0021",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿Qué corriente pedía reformas sin separarse de España?",
+  "opciones": [
+   "Baracoa",
+   "Anexionismo",
+   "El machete",
+   "Reformismo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Reformismo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0022",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿Qué patriota se alzó en Camagüey en 1851 y fue fusilado?",
+  "opciones": [
+   "Valeriano Weyler",
+   "Los vegueros",
+   "Joaquín de Agüero",
+   "Bayamo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Joaquín de Agüero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0023",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llamaba el ingenio de Céspedes donde empezó la Guerra de los Diez Años?",
+  "opciones": [
+   "Estados Unidos",
+   "La Demajagua",
+   "Mal Tiempo",
+   "La historia me absolverá"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es La Demajagua.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0024",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿Qué fecha se conmemora como inicio de las guerras de independencia cubanas?",
+  "opciones": [
+   "24 de febrero",
+   "1 de enero",
+   "20 de mayo",
+   "10 de octubre"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 10 de octubre.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0025",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿Qué ciudad fue la primera capital de la Revolución del 68?",
+  "opciones": [
+   "Bayamo",
+   "La Yaya",
+   "Los CDR",
+   "Elián González"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Bayamo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0026",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿Qué hicieron los bayameses con su ciudad antes de entregarla en 1869?",
+  "opciones": [
+   "Isla de Pinos",
+   "La incendiaron",
+   "Papel Periódico de La Habana",
+   "Barbados"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es La incendiaron.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0027",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿En qué pueblo camagüeyano se reunió la primera asamblea constituyente mambisa en 1869?",
+  "opciones": [
+   "Panchito Gómez Toro",
+   "Guáimaro",
+   "El tren blindado",
+   "José Antonio Echeverría"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Guáimaro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0028",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llamaba a los combatientes del Ejército Libertador?",
+  "opciones": [
+   "Estados Unidos",
+   "Mayo",
+   "Mambises",
+   "Enmienda Platt"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Mambises.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0029",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿Qué arma blanca caracterizó las cargas mambisas?",
+  "opciones": [
+   "Jimaguayú",
+   "Cacique",
+   "Tratado de París",
+   "El machete"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es El machete.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0030",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿En qué combate murió Ignacio Agramonte en 1873?",
+  "opciones": [
+   "Tabaco",
+   "El Palacio Presidencial",
+   "Enmienda Platt",
+   "Jimaguayú"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Jimaguayú.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0031",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿En qué lugar de la Sierra Maestra murió Céspedes en 1874?",
+  "opciones": [
+   "Los taínos",
+   "San Lorenzo",
+   "Baracoa",
+   "Santiago de Cuba"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es San Lorenzo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0032",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿Qué línea fortificada construyó España para aislar el oriente del occidente?",
+  "opciones": [
+   "La Trocha",
+   "Los CDR",
+   "Bahía de Cochinos",
+   "Encomienda"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es La Trocha.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0033",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿En qué lugar protagonizó Maceo su famosa protesta de 1878?",
+  "opciones": [
+   "Mangos de Baraguá",
+   "Santiago de Cuba",
+   "Cinco Palmas",
+   "Los taínos"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Mangos de Baraguá.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0034",
+  "categoria": "Historia de Cuba",
+  "dificultad": "facil",
+  "pregunta": "¿Ante qué general español se realizó la Protesta de Baraguá?",
+  "opciones": [
+   "Barbados",
+   "El machete",
+   "Los CDR",
+   "Arsenio Martínez Campos"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Arsenio Martínez Campos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0035",
+  "categoria": "Historia de Cuba",
+  "dificultad": "medio",
+  "pregunta": "¿Cómo se conoce la contienda de 1879 a 1880?",
+  "opciones": [
+   "La Coubre",
+   "Guerra Chiquita",
+   "Carlos Baliño",
+   "Bayamo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Guerra Chiquita.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0036",
+  "categoria": "Historia de Cuba",
+  "dificultad": "medio",
+  "pregunta": "¿Qué periódico fundó José Martí en 1892 para la causa independentista?",
+  "opciones": [
+   "La Demajagua",
+   "El machete",
+   "El Palacio Presidencial",
+   "Patria"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Patria.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0037",
+  "categoria": "Historia de Cuba",
+  "dificultad": "medio",
+  "pregunta": "¿En qué ciudad estadounidense se publicaba el periódico Patria?",
+  "opciones": [
+   "Asamblea Nacional del Poder Popular",
+   "Joaquín de Agüero",
+   "Nueva York",
+   "La historia me absolverá"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Nueva York.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0038",
+  "categoria": "Historia de Cuba",
+  "dificultad": "medio",
+  "pregunta": "¿Qué fecha marca el reinicio de la guerra de independencia en 1895?",
+  "opciones": [
+   "24 de febrero",
+   "2 de diciembre",
+   "20 de mayo",
+   "10 de octubre"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 24 de febrero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0039",
+  "categoria": "Historia de Cuba",
+  "dificultad": "medio",
+  "pregunta": "¿Qué documento firmaron Martí y Máximo Gómez en marzo de 1895?",
+  "opciones": [
+   "Manifiesto de Montecristi",
+   "Alegría de Pío",
+   "Bayamo",
+   "Guerra Chiquita"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Manifiesto de Montecristi.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0040",
+  "categoria": "Historia de Cuba",
+  "dificultad": "medio",
+  "pregunta": "¿Por qué playa desembarcaron Martí y Gómez en 1895?",
+  "opciones": [
+   "La Mejorana",
+   "Playitas de Cajobabo",
+   "Los taínos",
+   "Carlos Manuel de Céspedes"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Playitas de Cajobabo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0041",
+  "categoria": "Historia de Cuba",
+  "dificultad": "medio",
+  "pregunta": "¿Por qué lugar de Baracoa desembarcó Antonio Maceo en 1895?",
+  "opciones": [
+   "La incendiaron",
+   "La Trocha",
+   "José Antonio Echeverría",
+   "Duaba"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Duaba.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0042",
+  "categoria": "Historia de Cuba",
+  "dificultad": "medio",
+  "pregunta": "¿En qué finca se entrevistaron Martí, Gómez y Maceo en mayo de 1895?",
+  "opciones": [
+   "Bejucal",
+   "La Mejorana",
+   "Bahía de Cochinos",
+   "Miguel Díaz-Canel"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es La Mejorana.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0043",
+  "categoria": "Historia de Cuba",
+  "dificultad": "medio",
+  "pregunta": "¿Qué campaña llevó la guerra mambisa desde Oriente hasta el extremo occidental?",
+  "opciones": [
+   "La historia me absolverá",
+   "La Invasión",
+   "Playitas de Cajobabo",
+   "Manifiesto de Montecristi"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es La Invasión.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0044",
+  "categoria": "Historia de Cuba",
+  "dificultad": "medio",
+  "pregunta": "¿En qué combate de diciembre de 1895 lograron Gómez y Maceo una gran victoria en el centro?",
+  "opciones": [
+   "Mal Tiempo",
+   "La Coubre",
+   "La Trocha",
+   "Miguel Díaz-Canel"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Mal Tiempo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0045",
+  "categoria": "Historia de Cuba",
+  "dificultad": "medio",
+  "pregunta": "¿Qué capitán general español impuso la Reconcentración?",
+  "opciones": [
+   "Tratado de París",
+   "Los Cayuelos, cerca de Las Coloradas",
+   "Florida",
+   "Valeriano Weyler"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Valeriano Weyler.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0046",
+  "categoria": "Historia de Cuba",
+  "dificultad": "medio",
+  "pregunta": "¿Qué joven ayudante murió junto a Maceo en San Pedro?",
+  "opciones": [
+   "Azúcar",
+   "La historia me absolverá",
+   "Asamblea Nacional del Poder Popular",
+   "Panchito Gómez Toro"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Panchito Gómez Toro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0047",
+  "categoria": "Historia de Cuba",
+  "dificultad": "medio",
+  "pregunta": "¿En qué lugar se aprobó la Constitución mambisa de 1897?",
+  "opciones": [
+   "Barbados",
+   "La Yaya",
+   "Baracoa",
+   "Fulgencio Batista"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es La Yaya.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0048",
+  "categoria": "Historia de Cuba",
+  "dificultad": "medio",
+  "pregunta": "¿Qué tratado de 1898 puso fin al dominio español sin representación cubana?",
+  "opciones": [
+   "Barbados",
+   "Santiago de Cuba",
+   "Tratado de París",
+   "La Invasión"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Tratado de París.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0049",
+  "categoria": "Historia de Cuba",
+  "dificultad": "medio",
+  "pregunta": "¿Qué país intervino en la guerra cubana en 1898?",
+  "opciones": [
+   "Estados Unidos",
+   "Guerra Chiquita",
+   "La Invasión",
+   "Tabaco"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Estados Unidos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0050",
+  "categoria": "Historia de Cuba",
+  "dificultad": "medio",
+  "pregunta": "¿Qué enmienda limitó la soberanía cubana desde 1901?",
+  "opciones": [
+   "Guantánamo",
+   "La Coubre",
+   "Enmienda Platt",
+   "Guáimaro"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Enmienda Platt.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0051",
+  "categoria": "Historia de Cuba",
+  "dificultad": "medio",
+  "pregunta": "¿Qué base estadounidense en el oriente cubano surgió de aquellos acuerdos?",
+  "opciones": [
+   "Guantánamo",
+   "Alegría de Pío",
+   "Santiago de Cuba",
+   "UJC"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Guantánamo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0052",
+  "categoria": "Historia de Cuba",
+  "dificultad": "medio",
+  "pregunta": "¿Qué día de 1902 se inauguró la República?",
+  "opciones": [
+   "1 de enero",
+   "10 de octubre",
+   "7 de diciembre",
+   "20 de mayo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 20 de mayo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0053",
+  "categoria": "Historia de Cuba",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año comenzó la segunda intervención estadounidense en Cuba?",
+  "opciones": [
+   "1909",
+   "1907",
+   "1906",
+   "1916"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 1906.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0054",
+  "categoria": "Historia de Cuba",
+  "dificultad": "medio",
+  "pregunta": "¿Qué poeta encabezó la Protesta de los Trece en 1923?",
+  "opciones": [
+   "Mal Tiempo",
+   "Palenques",
+   "Cienfuegos",
+   "Rubén Martínez Villena"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Rubén Martínez Villena.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0055",
+  "categoria": "Historia de Cuba",
+  "dificultad": "medio",
+  "pregunta": "¿Qué veterano de las guerras fundó con Mella el primer Partido Comunista en 1925?",
+  "opciones": [
+   "El machete",
+   "Carlos Baliño",
+   "Alfabetización",
+   "Joaquín de Agüero"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Carlos Baliño.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0056",
+  "categoria": "Historia de Cuba",
+  "dificultad": "medio",
+  "pregunta": "¿Qué presidente prorrogó su poder y gobernó como dictador desde finales de los años veinte?",
+  "opciones": [
+   "Socialista",
+   "Eusebio Leal",
+   "Gerardo Machado",
+   "La Demajagua"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Gerardo Machado.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0057",
+  "categoria": "Historia de Cuba",
+  "dificultad": "medio",
+  "pregunta": "¿Qué sargento encabezó la sublevación del 4 de septiembre de 1933?",
+  "opciones": [
+   "Fulgencio Batista",
+   "Mariana Grajales",
+   "La Yaya",
+   "Santiago de Cuba"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Fulgencio Batista.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0058",
+  "categoria": "Historia de Cuba",
+  "dificultad": "medio",
+  "pregunta": "¿Quién presidió el Gobierno de los Cien Días?",
+  "opciones": [
+   "Papel Periódico de La Habana",
+   "Ramón Grau San Martín",
+   "El tren blindado",
+   "Ley Moret"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Ramón Grau San Martín.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0059",
+  "categoria": "Historia de Cuba",
+  "dificultad": "medio",
+  "pregunta": "¿Qué líder del Partido Ortodoxo usaba la radio para denunciar la corrupción?",
+  "opciones": [
+   "Eduardo Chibás",
+   "Fulgencio Batista",
+   "Los taínos",
+   "Barbados"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Eduardo Chibás.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0061",
+  "categoria": "Historia de Cuba",
+  "dificultad": "medio",
+  "pregunta": "¿Qué fecha se conmemora por el asalto al cuartel Moncada?",
+  "opciones": [
+   "26 de julio",
+   "10 de octubre",
+   "20 de mayo",
+   "1 de enero"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 26 de julio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0062",
+  "categoria": "Historia de Cuba",
+  "dificultad": "medio",
+  "pregunta": "¿Qué cuartel de Bayamo fue atacado el mismo día que el Moncada?",
+  "opciones": [
+   "Guantánamo",
+   "Carlos Manuel de Céspedes",
+   "Tratado de París",
+   "Bayamo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Carlos Manuel de Céspedes.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0063",
+  "categoria": "Historia de Cuba",
+  "dificultad": "medio",
+  "pregunta": "¿Cómo se conoce el alegato de defensa de Fidel Castro tras el Moncada?",
+  "opciones": [
+   "Bohíos",
+   "Los vegueros",
+   "Panchito Gómez Toro",
+   "La historia me absolverá"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es La historia me absolverá.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0064",
+  "categoria": "Historia de Cuba",
+  "dificultad": "medio",
+  "pregunta": "¿En qué isla estuvieron presos los moncadistas?",
+  "opciones": [
+   "El Morro",
+   "Estados Unidos",
+   "Cimarrones",
+   "Isla de Pinos"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Isla de Pinos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0065",
+  "categoria": "Historia de Cuba",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año salieron de prisión los moncadistas por una amnistía?",
+  "opciones": [
+   "1955",
+   "1956",
+   "1957",
+   "1953"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 1955.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0066",
+  "categoria": "Historia de Cuba",
+  "dificultad": "medio",
+  "pregunta": "¿Desde qué puerto mexicano zarpó el yate Granma?",
+  "opciones": [
+   "Isla de Pinos",
+   "Guerra Chiquita",
+   "Tuxpan",
+   "Ramón Grau San Martín"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Tuxpan.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0067",
+  "categoria": "Historia de Cuba",
+  "dificultad": "medio",
+  "pregunta": "¿Por qué lugar desembarcaron los expedicionarios del Granma?",
+  "opciones": [
+   "La Yaya",
+   "Los Cayuelos, cerca de Las Coloradas",
+   "Fulgencio Batista",
+   "Gerardo Machado"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Los Cayuelos, cerca de Las Coloradas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0068",
+  "categoria": "Historia de Cuba",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué fecha recuerda el desembarco del Granma?",
+  "opciones": [
+   "24 de febrero",
+   "2 de diciembre",
+   "10 de octubre",
+   "26 de julio"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 2 de diciembre.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0069",
+  "categoria": "Historia de Cuba",
+  "dificultad": "dificil",
+  "pregunta": "¿Dónde sufrieron los expedicionarios su primer revés tras el desembarco?",
+  "opciones": [
+   "Florida",
+   "Alegría de Pío",
+   "Duaba",
+   "Isla de Pinos"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Alegría de Pío.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0070",
+  "categoria": "Historia de Cuba",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué lugar se reencontraron Fidel y Raúl en diciembre de 1956?",
+  "opciones": [
+   "La Demajagua",
+   "Barbados",
+   "Cinco Palmas",
+   "Los CDR"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Cinco Palmas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0071",
+  "categoria": "Historia de Cuba",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál fue el primer combate victorioso del Ejército Rebelde en enero de 1957?",
+  "opciones": [
+   "Florida",
+   "La Plata",
+   "Papel Periódico de La Habana",
+   "Pepe Antonio"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es La Plata.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0072",
+  "categoria": "Historia de Cuba",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué líder estudiantil cayó el 13 de marzo de 1957?",
+  "opciones": [
+   "José Antonio Echeverría",
+   "Valle de los Ingenios",
+   "Bohíos",
+   "Mayo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es José Antonio Echeverría.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0073",
+  "categoria": "Historia de Cuba",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué edificio fue atacado el 13 de marzo de 1957?",
+  "opciones": [
+   "Cacique",
+   "El Palacio Presidencial",
+   "Alegría de Pío",
+   "Miguel Díaz-Canel"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es El Palacio Presidencial.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0074",
+  "categoria": "Historia de Cuba",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué ciudad se produjo el alzamiento naval y popular del 5 de septiembre de 1957?",
+  "opciones": [
+   "Manifiesto de Montecristi",
+   "La historia me absolverá",
+   "Cienfuegos",
+   "Azúcar"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Cienfuegos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0075",
+  "categoria": "Historia de Cuba",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué emisora fundó la guerrilla en 1958?",
+  "opciones": [
+   "Estados Unidos",
+   "Radio Rebelde",
+   "Carlos Manuel de Céspedes",
+   "Bahía de Cochinos"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Radio Rebelde.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0076",
+  "categoria": "Historia de Cuba",
+  "dificultad": "dificil",
+  "pregunta": "¿Cómo se llamó el pelotón femenino del Ejército Rebelde?",
+  "opciones": [
+   "Mariana Grajales",
+   "Santiago de Cuba",
+   "San Cristóbal de La Habana",
+   "El machete"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Mariana Grajales.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0077",
+  "categoria": "Historia de Cuba",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué convoy militar fue descarrilado en la batalla de Santa Clara?",
+  "opciones": [
+   "La historia me absolverá",
+   "Patria",
+   "El Morro",
+   "El tren blindado"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es El tren blindado.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0078",
+  "categoria": "Historia de Cuba",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué fecha se conmemora como triunfo de la Revolución cubana?",
+  "opciones": [
+   "1 de enero",
+   "26 de julio",
+   "20 de mayo",
+   "10 de octubre"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 1 de enero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0079",
+  "categoria": "Historia de Cuba",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué mes de 1959 se firmó la primera Ley de Reforma Agraria?",
+  "opciones": [
+   "UJC",
+   "Santiago de Cuba",
+   "Mayo",
+   "Tratado de París"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Mayo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0080",
+  "categoria": "Historia de Cuba",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué buque francés explotó en el puerto de La Habana en 1960?",
+  "opciones": [
+   "Encomienda",
+   "Asamblea Nacional del Poder Popular",
+   "La Coubre",
+   "La historia me absolverá"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es La Coubre.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0081",
+  "categoria": "Historia de Cuba",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué organización de barrio se creó el 28 de septiembre de 1960?",
+  "opciones": [
+   "Cinco Palmas",
+   "Azúcar",
+   "Los CDR",
+   "Elián González"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Los CDR.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0082",
+  "categoria": "Historia de Cuba",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién presidió la Federación de Mujeres Cubanas desde su fundación?",
+  "opciones": [
+   "Asamblea Nacional del Poder Popular",
+   "Vilma Espín",
+   "San Lorenzo",
+   "Valeriano Weyler"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Vilma Espín.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0083",
+  "categoria": "Historia de Cuba",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué gran campaña educativa se desarrolló en 1961?",
+  "opciones": [
+   "Anexionismo",
+   "La Demajagua",
+   "Alfabetización",
+   "Los taínos"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Alfabetización.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0084",
+  "categoria": "Historia de Cuba",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué joven maestro voluntario asesinado dio nombre a las brigadas alfabetizadoras?",
+  "opciones": [
+   "Conrado Benítez",
+   "El machete",
+   "Tratado de París",
+   "José Antonio Echeverría"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Conrado Benítez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0085",
+  "categoria": "Historia de Cuba",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué carácter de la Revolución se proclamó el 16 de abril de 1961?",
+  "opciones": [
+   "Elián González",
+   "Asamblea Nacional del Poder Popular",
+   "Palenques",
+   "Socialista"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Socialista.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0086",
+  "categoria": "Historia de Cuba",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué bahía desembarcó la brigada invasora en abril de 1961?",
+  "opciones": [
+   "Bariay",
+   "Los taínos",
+   "Cacique",
+   "Bahía de Cochinos"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Bahía de Cochinos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0087",
+  "categoria": "Historia de Cuba",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué siglas tiene la organización juvenil comunista creada en 1962?",
+  "opciones": [
+   "UJC",
+   "Vilma Espín",
+   "Playitas de Cajobabo",
+   "Conrado Benítez"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es UJC.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0088",
+  "categoria": "Historia de Cuba",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año se constituyó el Comité Central del actual Partido Comunista de Cuba?",
+  "opciones": [
+   "1968",
+   "1963",
+   "1965",
+   "1966"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 1965.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0089",
+  "categoria": "Historia de Cuba",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año se realizó la llamada Zafra de los Diez Millones?",
+  "opciones": [
+   "1971",
+   "1969",
+   "1973",
+   "1970"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 1970.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0090",
+  "categoria": "Historia de Cuba",
+  "dificultad": "dificil",
+  "pregunta": "¿Frente a qué isla caribeña fue saboteado un avión de Cubana en 1976?",
+  "opciones": [
+   "Bahía de Cochinos",
+   "José Antonio Echeverría",
+   "Barbados",
+   "Reformismo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Barbados.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0091",
+  "categoria": "Historia de Cuba",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué órgano legislativo nacional se constituyó en 1976?",
+  "opciones": [
+   "Los vegueros",
+   "Asamblea Nacional del Poder Popular",
+   "Anexionismo",
+   "La Yaya"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Asamblea Nacional del Poder Popular.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0092",
+  "categoria": "Historia de Cuba",
+  "dificultad": "dificil",
+  "pregunta": "¿Cómo se denominó la crisis económica cubana iniciada en los años noventa?",
+  "opciones": [
+   "Período especial",
+   "Ley Moret",
+   "Los CDR",
+   "Elián González"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Período especial.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0093",
+  "categoria": "Historia de Cuba",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué niño centró una batalla por su regreso a Cuba en el año 2000?",
+  "opciones": [
+   "Elián González",
+   "Mambises",
+   "Duaba",
+   "Mal Tiempo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Elián González.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0094",
+  "categoria": "Historia de Cuba",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién asumió la presidencia de Cuba en 2018?",
+  "opciones": [
+   "Bejucal",
+   "Los CDR",
+   "Miguel Díaz-Canel",
+   "Rubén Martínez Villena"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Miguel Díaz-Canel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0095",
+  "categoria": "Historia de Cuba",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año se aprobó en referendo la Constitución cubana más reciente?",
+  "opciones": [
+   "2019",
+   "2020",
+   "2017",
+   "2022"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 2019.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0096",
+  "categoria": "Historia de Cuba",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué historiador de la ciudad impulsó la restauración de La Habana Vieja?",
+  "opciones": [
+   "Bahía de Cochinos",
+   "Radio Rebelde",
+   "Cinco Palmas",
+   "Eusebio Leal"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Eusebio Leal.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0097",
+  "categoria": "Historia de Cuba",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué valle cercano a Trinidad fue un gran centro azucarero colonial?",
+  "opciones": [
+   "Bejucal",
+   "Reformismo",
+   "Valle de los Ingenios",
+   "Tabaco"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Valle de los Ingenios.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0098",
+  "categoria": "Historia de Cuba",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué fecha recuerda la caída en combate de Antonio Maceo?",
+  "opciones": [
+   "26 de julio",
+   "7 de diciembre",
+   "24 de febrero",
+   "10 de octubre"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 7 de diciembre.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0099",
+  "categoria": "Historia de Cuba",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué ley española de 1870 declaró libres a los nacidos de madres esclavas?",
+  "opciones": [
+   "La Mejorana",
+   "Ley Moret",
+   "Guáimaro",
+   "Duaba"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Ley Moret.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HCU-0100",
+  "categoria": "Historia de Cuba",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué régimen de transición sustituyó a la esclavitud entre 1880 y 1886?",
+  "opciones": [
+   "Barbados",
+   "Cacique",
+   "La incendiaron",
+   "Patronato"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Patronato.",
+  "imagen": null,
+  "fuente": ""
+ }
+]

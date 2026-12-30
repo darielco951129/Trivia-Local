@@ -1,0 +1,3426 @@
+[
+ {
+  "id": "HIS-0001",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año llegó Cristóbal Colón a América en su primer viaje transatlántico?",
+  "opciones": [
+   "1453",
+   "1492",
+   "1501",
+   "1519"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "El primer viaje de Colón llegó al Caribe en 1492.",
+  "imagen": null,
+  "fuente": "Archivo General de Indias"
+ },
+ {
+  "id": "HIS-0002",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Qué civilización construyó Machu Picchu?",
+  "opciones": [
+   "Maya",
+   "Inca",
+   "Azteca",
+   "Olmeca"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "Machu Picchu fue construido por los incas en los Andes peruanos.",
+  "imagen": null,
+  "fuente": "UNESCO"
+ },
+ {
+  "id": "HIS-0003",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué acontecimiento suele señalarse como inicio de la Revolución francesa?",
+  "opciones": [
+   "Toma de la Bastilla",
+   "Congreso de Viena",
+   "Batalla de Waterloo",
+   "Caída de Constantinopla"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La toma de la Bastilla, en 1789, es un símbolo del inicio de la Revolución francesa.",
+  "imagen": null,
+  "fuente": "Archives nationales de France"
+ },
+ {
+  "id": "HIS-5001",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año comenzó la Revolución francesa?",
+  "opciones": [
+   "1776",
+   "1789",
+   "1799",
+   "1815"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "Respuesta: 1789.",
+  "imagen": null,
+  "fuente": null
+ },
+ {
+  "id": "HIS-1001",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año fue quemado en la hoguera el cacique Hatuey?",
+  "opciones": [
+   "1512",
+   "1501",
+   "1508",
+   "1514"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 1512.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1002",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año el ser humano pisó la Luna por primera vez?",
+  "opciones": [
+   "1958",
+   "1969",
+   "1971",
+   "1967"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 1969.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1003",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año terminó la Segunda Guerra Mundial?",
+  "opciones": [
+   "1954",
+   "1943",
+   "1948",
+   "1945"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 1945.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1004",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año comenzó la Primera Guerra Mundial?",
+  "opciones": [
+   "1920",
+   "1907",
+   "1914",
+   "1923"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 1914.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1005",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año comenzó la Segunda Guerra Mundial?",
+  "opciones": [
+   "1937",
+   "1928",
+   "1932",
+   "1939"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 1939.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1006",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año triunfó la Revolución cubana?",
+  "opciones": [
+   "1957",
+   "1965",
+   "1959",
+   "1961"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 1959.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1007",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año Carlos Manuel de Céspedes se alzó en La Demajagua?",
+  "opciones": [
+   "1857",
+   "1866",
+   "1871",
+   "1868"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 1868.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1008",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año comenzó la guerra necesaria organizada por Martí?",
+  "opciones": [
+   "1897",
+   "1895",
+   "1888",
+   "1898"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 1895.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1009",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año se proclamó la República de Cuba?",
+  "opciones": [
+   "1902",
+   "1891",
+   "1898",
+   "1895"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 1902.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1010",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año cayó el Muro de Berlín?",
+  "opciones": [
+   "1998",
+   "1989",
+   "1978",
+   "1992"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 1989.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1011",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año terminó la Primera Guerra Mundial?",
+  "opciones": [
+   "1921",
+   "1907",
+   "1916",
+   "1918"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 1918.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1012",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año triunfó la Revolución de Octubre en Rusia?",
+  "opciones": [
+   "1920",
+   "1926",
+   "1915",
+   "1917"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 1917.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1013",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año se disolvió la Unión Soviética?",
+  "opciones": [
+   "1993",
+   "1980",
+   "1991",
+   "1984"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 1991.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1014",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año se dio el Grito de Dolores en México?",
+  "opciones": [
+   "1819",
+   "1812",
+   "1810",
+   "1808"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 1810.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1015",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año se declaró la independencia de Estados Unidos?",
+  "opciones": [
+   "1769",
+   "1772",
+   "1774",
+   "1776"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 1776.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1016",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año fue el asalto al cuartel Moncada?",
+  "opciones": [
+   "1953",
+   "1959",
+   "1962",
+   "1951"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 1953.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1017",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año Yuri Gagarin voló al espacio?",
+  "opciones": [
+   "1950",
+   "1959",
+   "1961",
+   "1963"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 1961.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1018",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año ocurrió la Crisis de los Misiles?",
+  "opciones": [
+   "1955",
+   "1971",
+   "1962",
+   "1965"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 1962.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1019",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año desembarcó el yate Granma?",
+  "opciones": [
+   "1958",
+   "1956",
+   "1959",
+   "1945"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 1956.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1020",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año estalló el acorazado Maine en La Habana?",
+  "opciones": [
+   "1901",
+   "1907",
+   "1898",
+   "1904"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 1898.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1021",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año se abolió definitivamente la esclavitud en Cuba?",
+  "opciones": [
+   "1892",
+   "1888",
+   "1886",
+   "1889"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 1886.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1022",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año se fundó la villa de la Santísima Trinidad?",
+  "opciones": [
+   "1514",
+   "1512",
+   "1510",
+   "1520"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 1514.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1023",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año los otomanos tomaron Constantinopla?",
+  "opciones": [
+   "1459",
+   "1462",
+   "1453",
+   "1455"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 1453.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1024",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año cayó el Imperio romano de Occidente?",
+  "opciones": [
+   "476",
+   "482",
+   "478",
+   "465"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 476.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1025",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año se fundó la ONU?",
+  "opciones": [
+   "1954",
+   "1945",
+   "1948",
+   "1938"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 1945.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1026",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año fue asesinado Abraham Lincoln?",
+  "opciones": [
+   "1865",
+   "1863",
+   "1871",
+   "1868"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 1865.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1027",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año se libró la batalla de Waterloo?",
+  "opciones": [
+   "1815",
+   "1817",
+   "1811",
+   "1824"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 1815.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1028",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año México consumó su independencia?",
+  "opciones": [
+   "1810",
+   "1819",
+   "1824",
+   "1821"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 1821.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1029",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año Haití proclamó su independencia?",
+  "opciones": [
+   "1804",
+   "1797",
+   "1813",
+   "1810"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 1804.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1030",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año se hundió el Titanic?",
+  "opciones": [
+   "1910",
+   "1912",
+   "1918",
+   "1908"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 1912.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1031",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año se produjo el crac de la Bolsa de Nueva York?",
+  "opciones": [
+   "1929",
+   "1918",
+   "1927",
+   "1938"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 1929.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1032",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año fue asesinado John F. Kennedy?",
+  "opciones": [
+   "1972",
+   "1963",
+   "1966",
+   "1965"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 1963.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1033",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año ocurrió el accidente de Chernóbil?",
+  "opciones": [
+   "1992",
+   "1986",
+   "1979",
+   "1989"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 1986.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1034",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué año ocurrieron los atentados del 11 de septiembre?",
+  "opciones": [
+   "1997",
+   "2001",
+   "2003",
+   "1994"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 2001.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1035",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año Nelson Mandela llegó a la presidencia de Sudáfrica?",
+  "opciones": [
+   "1994",
+   "1983",
+   "1987",
+   "2000"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 1994.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1036",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año se proclamó la Declaración Universal de Derechos Humanos?",
+  "opciones": [
+   "1950",
+   "1957",
+   "1948",
+   "1946"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 1948.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1037",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año la URSS lanzó el Sputnik 1?",
+  "opciones": [
+   "1957",
+   "1959",
+   "1963",
+   "1960"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 1957.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1038",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año comenzó la Guerra Civil española?",
+  "opciones": [
+   "1934",
+   "1932",
+   "1936",
+   "1939"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 1936.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1039",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año se proclamó la República Popular China?",
+  "opciones": [
+   "1949",
+   "1947",
+   "1938",
+   "1952"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 1949.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1040",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año comenzó la Revolución mexicana?",
+  "opciones": [
+   "1906",
+   "1910",
+   "1912",
+   "1916"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 1910.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1041",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año se firmó el Pacto del Zanjón?",
+  "opciones": [
+   "1876",
+   "1887",
+   "1867",
+   "1878"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 1878.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1042",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año Martí fundó el Partido Revolucionario Cubano?",
+  "opciones": [
+   "1892",
+   "1888",
+   "1898",
+   "1901"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 1892.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1043",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año ocurrió la Conspiración de la Escalera?",
+  "opciones": [
+   "1842",
+   "1844",
+   "1846",
+   "1853"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 1844.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1044",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año los ingleses tomaron La Habana?",
+  "opciones": [
+   "1758",
+   "1762",
+   "1768",
+   "1771"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 1762.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1045",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año Magallanes inició la primera vuelta al mundo?",
+  "opciones": [
+   "1525",
+   "1515",
+   "1508",
+   "1519"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 1519.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1046",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año cayó Tenochtitlán?",
+  "opciones": [
+   "1524",
+   "1519",
+   "1521",
+   "1523"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 1521.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1047",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año Lutero publicó sus 95 tesis?",
+  "opciones": [
+   "1517",
+   "1510",
+   "1506",
+   "1523"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 1517.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1048",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año se firmó la Carta Magna inglesa?",
+  "opciones": [
+   "1221",
+   "1215",
+   "1217",
+   "1211"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 1215.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1049",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año se libró la batalla de Hastings?",
+  "opciones": [
+   "1072",
+   "1055",
+   "1066",
+   "1062"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 1066.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1050",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año Carlomagno fue coronado emperador?",
+  "opciones": [
+   "800",
+   "802",
+   "789",
+   "803"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 800.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1051",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año ocurrió la Hégira?",
+  "opciones": [
+   "628",
+   "622",
+   "611",
+   "615"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 622.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1052",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año se realizó la primera conexión de ARPANET?",
+  "opciones": [
+   "1969",
+   "1958",
+   "1965",
+   "1978"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 1969.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1053",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año se libró la batalla de Trafalgar?",
+  "opciones": [
+   "1801",
+   "1794",
+   "1803",
+   "1805"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 1805.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1054",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año se libró la batalla de Ayacucho?",
+  "opciones": [
+   "1824",
+   "1830",
+   "1820",
+   "1833"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 1824.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1055",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año se libró la batalla de Boyacá?",
+  "opciones": [
+   "1819",
+   "1828",
+   "1812",
+   "1825"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 1819.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1056",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año San Martín cruzó los Andes?",
+  "opciones": [
+   "1819",
+   "1817",
+   "1810",
+   "1826"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 1817.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1057",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año Japón atacó Pearl Harbor?",
+  "opciones": [
+   "1944",
+   "1941",
+   "1947",
+   "1943"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 1941.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1058",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año fue el desembarco de Normandía?",
+  "opciones": [
+   "1942",
+   "1947",
+   "1946",
+   "1944"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 1944.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1059",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año la India se independizó?",
+  "opciones": [
+   "1950",
+   "1953",
+   "1945",
+   "1947"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 1947.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1060",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año comenzó la guerra de Corea?",
+  "opciones": [
+   "1943",
+   "1950",
+   "1939",
+   "1946"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 1950.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1061",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año terminó la guerra de Vietnam?",
+  "opciones": [
+   "1971",
+   "1981",
+   "1973",
+   "1975"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 1975.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1062",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año fue el golpe de Estado contra Salvador Allende?",
+  "opciones": [
+   "1962",
+   "1973",
+   "1971",
+   "1969"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 1973.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1063",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año triunfó la Revolución sandinista?",
+  "opciones": [
+   "1982",
+   "1981",
+   "1979",
+   "1988"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 1979.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1064",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año se reunificó Alemania?",
+  "opciones": [
+   "1988",
+   "1999",
+   "1990",
+   "1992"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 1990.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1065",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año entró en vigor la Unión Europea?",
+  "opciones": [
+   "2002",
+   "1993",
+   "1986",
+   "1982"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 1993.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1066",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año se inauguró el canal de Suez?",
+  "opciones": [
+   "1858",
+   "1862",
+   "1875",
+   "1869"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 1869.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1067",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿En qué año se inauguró el canal de Panamá?",
+  "opciones": [
+   "1910",
+   "1914",
+   "1917",
+   "1912"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 1914.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1068",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año fueron fusilados los estudiantes de Medicina en La Habana?",
+  "opciones": [
+   "1871",
+   "1873",
+   "1877",
+   "1864"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 1871.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1069",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año cayó en combate Antonio Maceo?",
+  "opciones": [
+   "1898",
+   "1896",
+   "1905",
+   "1889"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 1896.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1070",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año murió José Martí en Dos Ríos?",
+  "opciones": [
+   "1884",
+   "1893",
+   "1898",
+   "1895"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 1895.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1071",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año cayó la dictadura de Gerardo Machado?",
+  "opciones": [
+   "1933",
+   "1939",
+   "1942",
+   "1936"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 1933.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1072",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año se aprobó una célebre Constitución cubana?",
+  "opciones": [
+   "1946",
+   "1929",
+   "1940",
+   "1943"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 1940.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1073",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año Batista dio un golpe de Estado en Cuba?",
+  "opciones": [
+   "1945",
+   "1958",
+   "1954",
+   "1952"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 1952.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1074",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año fue la victoria de Playa Girón?",
+  "opciones": [
+   "1950",
+   "1961",
+   "1957",
+   "1970"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 1961.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1075",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año Che Guevara tomó Santa Clara?",
+  "opciones": [
+   "1964",
+   "1958",
+   "1951",
+   "1954"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 1958.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1076",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año se proclamó la primera Constitución socialista de Cuba?",
+  "opciones": [
+   "1974",
+   "1976",
+   "1978",
+   "1972"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 1976.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1077",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año murió Che Guevara en Bolivia?",
+  "opciones": [
+   "1967",
+   "1960",
+   "1969",
+   "1956"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 1967.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1078",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año ocurrió la Primavera de Praga?",
+  "opciones": [
+   "1961",
+   "1970",
+   "1957",
+   "1968"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 1968.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1079",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año se firmó el Pacto de Varsovia?",
+  "opciones": [
+   "1948",
+   "1955",
+   "1964",
+   "1958"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 1955.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1080",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año se fundó la OTAN?",
+  "opciones": [
+   "1942",
+   "1947",
+   "1938",
+   "1949"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 1949.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1081",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año se firmó el Tratado de Versalles?",
+  "opciones": [
+   "1912",
+   "1922",
+   "1919",
+   "1908"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 1919.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1082",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año cayó la monarquía en Brasil?",
+  "opciones": [
+   "1895",
+   "1882",
+   "1889",
+   "1891"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 1889.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1083",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año comenzó la Guerra de Secesión estadounidense?",
+  "opciones": [
+   "1850",
+   "1861",
+   "1864",
+   "1870"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 1861.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1084",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año Marx y Engels publicaron el Manifiesto comunista?",
+  "opciones": [
+   "1844",
+   "1848",
+   "1850",
+   "1854"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 1848.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1085",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año Francia vendió Luisiana a Estados Unidos?",
+  "opciones": [
+   "1803",
+   "1792",
+   "1812",
+   "1799"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 1803.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1086",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año fue ejecutado Luis XVI?",
+  "opciones": [
+   "1782",
+   "1789",
+   "1793",
+   "1799"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 1793.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1087",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año Napoleón dio el golpe del 18 de brumario?",
+  "opciones": [
+   "1795",
+   "1799",
+   "1792",
+   "1808"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 1799.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1088",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año Napoleón se coronó emperador?",
+  "opciones": [
+   "1802",
+   "1800",
+   "1813",
+   "1804"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 1804.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1089",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año ocurrió la Revolución Gloriosa inglesa?",
+  "opciones": [
+   "1691",
+   "1688",
+   "1684",
+   "1686"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 1688.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1090",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año se firmó la Paz de Westfalia?",
+  "opciones": [
+   "1646",
+   "1641",
+   "1648",
+   "1654"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 1648.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1091",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año fue derrotada la Armada Invencible?",
+  "opciones": [
+   "1594",
+   "1591",
+   "1588",
+   "1597"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 1588.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1092",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año se libró la batalla de Lepanto?",
+  "opciones": [
+   "1577",
+   "1580",
+   "1571",
+   "1573"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 1571.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1093",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año Pizarro capturó a Atahualpa?",
+  "opciones": [
+   "1535",
+   "1532",
+   "1521",
+   "1530"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 1532.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1094",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año se firmó el Tratado de Tordesillas?",
+  "opciones": [
+   "1503",
+   "1487",
+   "1483",
+   "1494"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 1494.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1095",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año los Reyes Católicos tomaron Granada?",
+  "opciones": [
+   "1485",
+   "1494",
+   "1492",
+   "1488"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 1492.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1096",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año murió en la hoguera Juana de Arco?",
+  "opciones": [
+   "1437",
+   "1429",
+   "1427",
+   "1431"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 1431.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1097",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año ya arrasaba Europa la peste negra?",
+  "opciones": [
+   "1344",
+   "1354",
+   "1348",
+   "1350"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 1348.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1098",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año los cruzados tomaron Jerusalén?",
+  "opciones": [
+   "1102",
+   "1095",
+   "1088",
+   "1099"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 1099.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1099",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año los musulmanes cruzaron a la península ibérica?",
+  "opciones": [
+   "713",
+   "709",
+   "717",
+   "711"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 711.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-1100",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué año se promulgó el Edicto de Milán?",
+  "opciones": [
+   "315",
+   "313",
+   "322",
+   "306"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 313.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2001",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue el cacique que resistió la conquista en Cuba y murió en la hoguera?",
+  "opciones": [
+   "Hatuey",
+   "Perucho Figueredo",
+   "Florence Nightingale",
+   "Carlomagno"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Hatuey.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2002",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue el conquistador que fundó las primeras villas cubanas?",
+  "opciones": [
+   "Tutankamón",
+   "Calixto García",
+   "Francisco de Miranda",
+   "Diego Velázquez de Cuéllar"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Diego Velázquez de Cuéllar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2003",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue el navegante que mandó la nao Santa María?",
+  "opciones": [
+   "Antonio José de Sucre",
+   "Cristóbal Colón",
+   "Neil Armstrong",
+   "Ricardo Corazón de León"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Cristóbal Colón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2004",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue el navegante que dio nombre al estrecho al sur de América?",
+  "opciones": [
+   "Antonio Maceo",
+   "José Gervasio Artigas",
+   "Juan Sebastián Elcano",
+   "Fernando de Magallanes"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Fernando de Magallanes.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2005",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue quien completó la primera vuelta al mundo?",
+  "opciones": [
+   "Juan Sebastián Elcano",
+   "Robespierre",
+   "Benito Mussolini",
+   "Carlomagno"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Juan Sebastián Elcano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2006",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue el navegante que llegó a la India rodeando África?",
+  "opciones": [
+   "James Cook",
+   "Vasco da Gama",
+   "Catalina la Grande",
+   "Jean-François Champollion"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Vasco da Gama.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2007",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue el primer europeo que avistó el Pacífico desde América?",
+  "opciones": [
+   "Vasco Núñez de Balboa",
+   "Ana Frank",
+   "Máximo Gómez",
+   "Constantino"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Vasco Núñez de Balboa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2008",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue el conquistador del imperio mexica?",
+  "opciones": [
+   "Hernán Cortés",
+   "Cristóbal Colón",
+   "Fernando de Magallanes",
+   "Neil Armstrong"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Hernán Cortés.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2009",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue el conquistador del imperio inca?",
+  "opciones": [
+   "Ricardo Corazón de León",
+   "Roald Amundsen",
+   "Aníbal",
+   "Francisco Pizarro"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Francisco Pizarro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2010",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue el gobernante mexica cuando llegaron los españoles?",
+  "opciones": [
+   "Agostinho Neto",
+   "Moctezuma II",
+   "Fernando de Magallanes",
+   "Emiliano Zapata"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Moctezuma II.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2011",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue el último gran gobernante mexica?",
+  "opciones": [
+   "Carlomagno",
+   "Cuauhtémoc",
+   "Pedro el Grande",
+   "Francisco de Miranda"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Cuauhtémoc.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2012",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue el inca capturado en Cajamarca?",
+  "opciones": [
+   "Mahoma",
+   "Atahualpa",
+   "Espartaco",
+   "Hiram Bingham"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Atahualpa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2013",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue el líder de la gran rebelión andina de 1780?",
+  "opciones": [
+   "Túpac Amaru II",
+   "Carlomagno",
+   "Horatio Nelson",
+   "Leónidas"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Túpac Amaru II.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2014",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue el general cubano apodado el Titán de Bronce?",
+  "opciones": [
+   "Antonio Maceo",
+   "Luis XIV",
+   "Giuseppe Garibaldi",
+   "Gueorgui Zhúkov"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Antonio Maceo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2015",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue el dominicano que fue general en jefe del Ejército Libertador?",
+  "opciones": [
+   "Frank País",
+   "Harry Truman",
+   "Máximo Gómez",
+   "Agostinho Neto"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Máximo Gómez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2016",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue el patriota camagüeyano llamado El Mayor?",
+  "opciones": [
+   "Calixto García",
+   "Bartolomé de las Casas",
+   "Atila",
+   "Ignacio Agramonte"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Ignacio Agramonte.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2017",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue el general cubano que recibió el mensaje entregado por el teniente Rowan?",
+  "opciones": [
+   "Manuela Sáenz",
+   "Arnaldo Tamayo Méndez",
+   "Calixto García",
+   "Camilo Cienfuegos"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Calixto García.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2018",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue la madre de los Maceo?",
+  "opciones": [
+   "Ciro el Grande",
+   "Ana Frank",
+   "Francisco de Miranda",
+   "Mariana Grajales"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Mariana Grajales.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2019",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue el autor de La Bayamesa, himno nacional de Cuba?",
+  "opciones": [
+   "Ana Frank",
+   "Perucho Figueredo",
+   "Juan Sebastián Elcano",
+   "Bernardo O'Higgins"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Perucho Figueredo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2020",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue quien enarboló la bandera cubana en Cárdenas en 1850?",
+  "opciones": [
+   "Bartolomé de las Casas",
+   "Narciso López",
+   "Enrique VIII",
+   "Luis XIV"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Narciso López.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2021",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue el líder de una conspiración antiesclavista descubierta en 1812?",
+  "opciones": [
+   "Marco Polo",
+   "Farabundo Martí",
+   "José Antonio Aponte",
+   "James Cook"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es José Antonio Aponte.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2022",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue el sacerdote cubano que enseñó a pensar, según se dice?",
+  "opciones": [
+   "Félix Varela",
+   "Atahualpa",
+   "Pedro el Grande",
+   "Valentina Tereshkova"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Félix Varela.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2023",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue el fundador de la Federación Estudiantil Universitaria cubana?",
+  "opciones": [
+   "José Antonio Aponte",
+   "José María Morelos",
+   "Julio Antonio Mella",
+   "Isabel I de Castilla"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Julio Antonio Mella.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2024",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue el revolucionario que impulsó leyes sociales en el Gobierno de los Cien Días?",
+  "opciones": [
+   "José Gervasio Artigas",
+   "Amílcar Cabral",
+   "Fernando de Magallanes",
+   "Antonio Guiteras"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Antonio Guiteras.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2025",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue el jefe de acción clandestina en Santiago asesinado en 1957?",
+  "opciones": [
+   "Vasco da Gama",
+   "Heródoto",
+   "Yasser Arafat",
+   "Frank País"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Frank País.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2026",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue el comandante desaparecido en un vuelo en octubre de 1959?",
+  "opciones": [
+   "Gueorgui Zhúkov",
+   "Camilo Cienfuegos",
+   "Félix Varela",
+   "Manuela Sáenz"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Camilo Cienfuegos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2027",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue la revolucionaria estrecha colaboradora de Fidel en la Sierra?",
+  "opciones": [
+   "Diego Velázquez de Cuéllar",
+   "Celia Sánchez",
+   "Juana de Arco",
+   "Camilo Cienfuegos"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Celia Sánchez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2028",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue el rey macedonio que conquistó el imperio persa?",
+  "opciones": [
+   "Enrique VIII",
+   "Juana Azurduy",
+   "Alejandro Magno",
+   "Mahoma"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Alejandro Magno.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2029",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue el general cartaginés que cruzó los Alpes con elefantes?",
+  "opciones": [
+   "Aníbal",
+   "Horatio Nelson",
+   "Jean-François Champollion",
+   "Valentina Tereshkova"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Aníbal.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2030",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue el romano que venció en Zama?",
+  "opciones": [
+   "Guillermo el Conquistador",
+   "Escipión el Africano",
+   "Thomas Sankara",
+   "Juana Azurduy"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Escipión el Africano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2031",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue el gladiador que encabezó una gran rebelión contra Roma?",
+  "opciones": [
+   "José María Morelos",
+   "Giuseppe Garibaldi",
+   "Celia Sánchez",
+   "Espartaco"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Espartaco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2032",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue la última reina de la dinastía ptolemaica en Egipto?",
+  "opciones": [
+   "Hernán Cortés",
+   "Cleopatra",
+   "Bernardo O'Higgins",
+   "Marco Polo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Cleopatra.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2033",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue el faraón asociado a los templos de Abu Simbel?",
+  "opciones": [
+   "Manuela Sáenz",
+   "Isabel I de Inglaterra",
+   "Ramsés II",
+   "José Gervasio Artigas"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Ramsés II.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2034",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Quién fue el faraón cuya tumba halló Howard Carter?",
+  "opciones": [
+   "Luis XIV",
+   "Mahoma",
+   "Tutankamón",
+   "Hatuey"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Tutankamón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2035",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue el arqueólogo que halló la tumba de Tutankamón?",
+  "opciones": [
+   "Horatio Nelson",
+   "Howard Carter",
+   "Adolf Hitler",
+   "Fernando de Magallanes"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Howard Carter.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2036",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue quien descifró los jeroglíficos egipcios?",
+  "opciones": [
+   "Dwight Eisenhower",
+   "Jean-François Champollion",
+   "Julio Antonio Mella",
+   "Farabundo Martí"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Jean-François Champollion.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2037",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue el rey babilonio de un famoso código de leyes?",
+  "opciones": [
+   "Hammurabi",
+   "Atahualpa",
+   "Farabundo Martí",
+   "Ramsés II"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Hammurabi.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2038",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue el fundador del imperio persa aqueménida?",
+  "opciones": [
+   "Ciro el Grande",
+   "Hiram Bingham",
+   "Moctezuma II",
+   "Cuauhtémoc"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Ciro el Grande.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2039",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue el rey espartano de las Termópilas?",
+  "opciones": [
+   "Catalina la Grande",
+   "Diego Velázquez de Cuéllar",
+   "Leónidas",
+   "Marco Aurelio"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Leónidas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2040",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue el filósofo condenado a beber cicuta?",
+  "opciones": [
+   "Cleopatra",
+   "Sócrates",
+   "Howard Carter",
+   "Máximo Gómez"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Sócrates.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2041",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue el griego llamado padre de la historia?",
+  "opciones": [
+   "Mahoma",
+   "Heródoto",
+   "Ciro el Grande",
+   "Francisco Pizarro"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Heródoto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2042",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue el emperador romano que legalizó el cristianismo?",
+  "opciones": [
+   "José Antonio Aponte",
+   "Constantino",
+   "Ramsés II",
+   "Emiliano Zapata"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Constantino.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2043",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue el emperador que gobernaba cuando ardió Roma en el año 64?",
+  "opciones": [
+   "Valentina Tereshkova",
+   "Howard Carter",
+   "Nerón",
+   "Gueorgui Zhúkov"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Nerón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2044",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue el rey de los hunos?",
+  "opciones": [
+   "Horatio Nelson",
+   "James Cook",
+   "Constantino",
+   "Atila"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Atila.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2045",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue el emperador bizantino que hizo compilar el derecho romano?",
+  "opciones": [
+   "Antonio José de Sucre",
+   "Máximo Gómez",
+   "Justiniano",
+   "Fernando de Magallanes"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Justiniano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2046",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue el profeta fundador del islam?",
+  "opciones": [
+   "Guillermo el Conquistador",
+   "Mahoma",
+   "Atila",
+   "Luis XIV"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Mahoma.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2047",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue el fundador del imperio mongol?",
+  "opciones": [
+   "Tutankamón",
+   "Gengis Kan",
+   "Antonio Maceo",
+   "Ramsés II"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Gengis Kan.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2048",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue el veneciano célebre por su relato sobre Asia?",
+  "opciones": [
+   "Benito Mussolini",
+   "Marco Polo",
+   "Robespierre",
+   "Cristóbal Colón"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Marco Polo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2049",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue el sultán que recuperó Jerusalén en 1187?",
+  "opciones": [
+   "Saladino",
+   "Cristóbal Colón",
+   "Isabel I de Castilla",
+   "Perucho Figueredo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Saladino.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2050",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue el rey inglés rival de Saladino?",
+  "opciones": [
+   "Agostinho Neto",
+   "José Antonio Aponte",
+   "Catalina la Grande",
+   "Ricardo Corazón de León"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Ricardo Corazón de León.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2051",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue el duque normando que venció en Hastings?",
+  "opciones": [
+   "Augusto C. Sandino",
+   "Aníbal",
+   "Harry Truman",
+   "Guillermo el Conquistador"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Guillermo el Conquistador.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2052",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue la reina que apoyó el primer viaje de Colón?",
+  "opciones": [
+   "Isabel I de Castilla",
+   "Aníbal",
+   "Emiliano Zapata",
+   "Neil Armstrong"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Isabel I de Castilla.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2053",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue el rey inglés de las seis esposas?",
+  "opciones": [
+   "Guillermo el Conquistador",
+   "Hiram Bingham",
+   "Enrique VIII",
+   "Rosa Parks"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Enrique VIII.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2054",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue la reina llamada la Reina Virgen?",
+  "opciones": [
+   "Isabel I de Inglaterra",
+   "Valentina Tereshkova",
+   "Harry Truman",
+   "María Antonieta"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Isabel I de Inglaterra.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2055",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue el monarca francés llamado Rey Sol?",
+  "opciones": [
+   "Thomas Sankara",
+   "Luis XIV",
+   "Leónidas",
+   "Calixto García"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Luis XIV.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2056",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue la reina francesa guillotinada en 1793?",
+  "opciones": [
+   "María Antonieta",
+   "Vasco Núñez de Balboa",
+   "Sócrates",
+   "Moctezuma II"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es María Antonieta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2057",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue la figura más conocida del Terror jacobino?",
+  "opciones": [
+   "Sócrates",
+   "Robespierre",
+   "Leónidas",
+   "Bartolomé de las Casas"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Robespierre.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2058",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue el zar que fundó San Petersburgo?",
+  "opciones": [
+   "Isabel I de Inglaterra",
+   "Pedro el Grande",
+   "Florence Nightingale",
+   "Ramsés II"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Pedro el Grande.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2059",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue la emperatriz rusa de origen alemán del siglo XVIII?",
+  "opciones": [
+   "Diego Velázquez de Cuéllar",
+   "Catalina la Grande",
+   "Giuseppe Garibaldi",
+   "Juan Sebastián Elcano"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Catalina la Grande.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2060",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue el almirante británico muerto en Trafalgar?",
+  "opciones": [
+   "Horatio Nelson",
+   "Florence Nightingale",
+   "Catalina la Grande",
+   "Félix Varela"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Horatio Nelson.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2061",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue el jefe británico que venció en Waterloo?",
+  "opciones": [
+   "el duque de Wellington",
+   "Saladino",
+   "Camilo Cienfuegos",
+   "Justiniano"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es el duque de Wellington.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2062",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue el vencedor de Ayacucho?",
+  "opciones": [
+   "Celia Sánchez",
+   "Rosa Parks",
+   "Hiram Bingham",
+   "Antonio José de Sucre"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Antonio José de Sucre.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2063",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue el prócer de la independencia de Chile?",
+  "opciones": [
+   "Bernardo O'Higgins",
+   "Ana Frank",
+   "Frank País",
+   "Francisco de Miranda"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Bernardo O'Higgins.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2064",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue el prócer nacional de Uruguay?",
+  "opciones": [
+   "Arnaldo Tamayo Méndez",
+   "Ricardo Corazón de León",
+   "Ciro el Grande",
+   "José Gervasio Artigas"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es José Gervasio Artigas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2065",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue el precursor venezolano que combatió en la Revolución francesa?",
+  "opciones": [
+   "Cristóbal Colón",
+   "Constantino",
+   "Francisco Franco",
+   "Francisco de Miranda"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Francisco de Miranda.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2066",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue la quiteña llamada Libertadora del Libertador?",
+  "opciones": [
+   "Hammurabi",
+   "Manuela Sáenz",
+   "Cristóbal Colón",
+   "José Antonio Aponte"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Manuela Sáenz.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2067",
+  "categoria": "Historia",
+  "dificultad": "medio",
+  "pregunta": "¿Quién fue la heroína de la independencia del Alto Perú?",
+  "opciones": [
+   "Constantino",
+   "Florence Nightingale",
+   "Juana Azurduy",
+   "Mariana Grajales"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Juana Azurduy.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2068",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue el cura que continuó la lucha de Hidalgo en México?",
+  "opciones": [
+   "José María Morelos",
+   "Luis XIV",
+   "Alejandro Magno",
+   "Howard Carter"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es José María Morelos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2069",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue el revolucionario mexicano del lema de tierra y libertad?",
+  "opciones": [
+   "Saladino",
+   "Farabundo Martí",
+   "Justiniano",
+   "Emiliano Zapata"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Emiliano Zapata.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2070",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue el jefe de la División del Norte mexicana?",
+  "opciones": [
+   "Pancho Villa",
+   "Juana de Arco",
+   "Emiliano Zapata",
+   "Espartaco"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Pancho Villa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2071",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue el nicaragüense que combatió la intervención estadounidense en los años veinte?",
+  "opciones": [
+   "Agostinho Neto",
+   "Augusto C. Sandino",
+   "Vasco da Gama",
+   "Cuauhtémoc"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Augusto C. Sandino.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2072",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue el líder salvadoreño fusilado en 1932?",
+  "opciones": [
+   "Félix Varela",
+   "Emiliano Zapata",
+   "Farabundo Martí",
+   "Alejandro Magno"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Farabundo Martí.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2073",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue el líder de los camisas rojas en Italia?",
+  "opciones": [
+   "Carlomagno",
+   "Nerón",
+   "Giuseppe Garibaldi",
+   "Adolf Hitler"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Giuseppe Garibaldi.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2074",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue la enfermera célebre de la guerra de Crimea?",
+  "opciones": [
+   "Marco Polo",
+   "Atila",
+   "Florence Nightingale",
+   "Máximo Gómez"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Florence Nightingale.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2075",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue quien se negó a ceder su asiento en un autobús de Montgomery?",
+  "opciones": [
+   "Espartaco",
+   "Benito Mussolini",
+   "Indira Gandhi",
+   "Rosa Parks"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Rosa Parks.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2076",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue quien pronunció el discurso de «Tengo un sueño»?",
+  "opciones": [
+   "Martin Luther King",
+   "Mariana Grajales",
+   "Rosa Parks",
+   "Augusto C. Sandino"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Martin Luther King.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2077",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue la joven autora de un diario escrito en la ocupación nazi?",
+  "opciones": [
+   "Ana Frank",
+   "Constantino",
+   "Vasco da Gama",
+   "Enrique VIII"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Ana Frank.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2078",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue el dictador de la Alemania nazi?",
+  "opciones": [
+   "Saladino",
+   "Perucho Figueredo",
+   "Adolf Hitler",
+   "Calixto García"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Adolf Hitler.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2079",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue el dictador fascista de Italia?",
+  "opciones": [
+   "Máximo Gómez",
+   "Francisco Franco",
+   "Martin Luther King",
+   "Benito Mussolini"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Benito Mussolini.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2080",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue el dictador de España tras la Guerra Civil?",
+  "opciones": [
+   "Moctezuma II",
+   "Francisco Franco",
+   "Florence Nightingale",
+   "Augusto C. Sandino"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Francisco Franco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2081",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue quien dirigió la URSS durante la Segunda Guerra Mundial?",
+  "opciones": [
+   "Giuseppe Garibaldi",
+   "Cuauhtémoc",
+   "Iósif Stalin",
+   "Howard Carter"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Iósif Stalin.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2082",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue el presidente que ordenó usar la bomba atómica?",
+  "opciones": [
+   "Harry Truman",
+   "Ciro el Grande",
+   "Giuseppe Garibaldi",
+   "Emiliano Zapata"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Harry Truman.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2083",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue el comandante aliado del desembarco de Normandía?",
+  "opciones": [
+   "Dwight Eisenhower",
+   "Catalina la Grande",
+   "Jean-François Champollion",
+   "Antonio Maceo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Dwight Eisenhower.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2084",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue el mariscal soviético que dirigió la toma de Berlín?",
+  "opciones": [
+   "Gueorgui Zhúkov",
+   "Ciro el Grande",
+   "Diego Velázquez de Cuéllar",
+   "Benito Mussolini"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Gueorgui Zhúkov.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2085",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue la primera persona que caminó sobre la Luna?",
+  "opciones": [
+   "Neil Armstrong",
+   "Atahualpa",
+   "Enrique VIII",
+   "Máximo Gómez"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Neil Armstrong.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2086",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue la primera mujer en el espacio?",
+  "opciones": [
+   "Frank País",
+   "Espartaco",
+   "Martin Luther King",
+   "Valentina Tereshkova"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Valentina Tereshkova.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2087",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue el primer cosmonauta cubano?",
+  "opciones": [
+   "José Antonio Aponte",
+   "Arnaldo Tamayo Méndez",
+   "Máximo Gómez",
+   "Pedro el Grande"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Arnaldo Tamayo Méndez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2088",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue quien dio a conocer Machu Picchu al mundo en 1911?",
+  "opciones": [
+   "Hiram Bingham",
+   "Roald Amundsen",
+   "Espartaco",
+   "José Antonio Aponte"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Hiram Bingham.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2089",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue el primero en llegar al polo sur?",
+  "opciones": [
+   "María Antonieta",
+   "Saladino",
+   "Roald Amundsen",
+   "Pancho Villa"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Roald Amundsen.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2090",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue quien coronó el Everest junto a Tenzing Norgay?",
+  "opciones": [
+   "Augusto C. Sandino",
+   "Ramsés II",
+   "Indira Gandhi",
+   "Edmund Hillary"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Edmund Hillary.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2091",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue el navegante británico que exploró el Pacífico en el siglo XVIII?",
+  "opciones": [
+   "Heródoto",
+   "Túpac Amaru II",
+   "James Cook",
+   "Celia Sánchez"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es James Cook.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2092",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue el dirigente histórico de la OLP?",
+  "opciones": [
+   "Vasco da Gama",
+   "Fernando de Magallanes",
+   "Yasser Arafat",
+   "Diego Velázquez de Cuéllar"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Yasser Arafat.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2093",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue la primera mujer jefa de gobierno de la India?",
+  "opciones": [
+   "Agostinho Neto",
+   "Ana Frank",
+   "Heródoto",
+   "Indira Gandhi"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Indira Gandhi.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2094",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue el primer presidente de Angola?",
+  "opciones": [
+   "Agostinho Neto",
+   "Guillermo el Conquistador",
+   "Heródoto",
+   "Isabel I de Castilla"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Agostinho Neto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2095",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue el líder independentista de Guinea-Bisáu y Cabo Verde?",
+  "opciones": [
+   "Francisco Pizarro",
+   "Heródoto",
+   "Ana Frank",
+   "Amílcar Cabral"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Amílcar Cabral.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2096",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue el dirigente que dio a Burkina Faso su nombre actual?",
+  "opciones": [
+   "Máximo Gómez",
+   "Ramsés II",
+   "Alejandro Magno",
+   "Thomas Sankara"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Thomas Sankara.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2097",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue el fraile que denunció los abusos contra los indígenas?",
+  "opciones": [
+   "Neil Armstrong",
+   "Bartolomé de las Casas",
+   "Mahoma",
+   "Tutankamón"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Bartolomé de las Casas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2098",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue el emperador romano autor de las «Meditaciones»?",
+  "opciones": [
+   "Pancho Villa",
+   "Marco Aurelio",
+   "Celia Sánchez",
+   "Sócrates"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Marco Aurelio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2099",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue el rey franco coronado emperador en el año 800?",
+  "opciones": [
+   "Cleopatra",
+   "Gengis Kan",
+   "Carlomagno",
+   "Cuauhtémoc"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Carlomagno.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-2100",
+  "categoria": "Historia",
+  "dificultad": "dificil",
+  "pregunta": "¿Quién fue la joven francesa que ayudó a levantar el sitio de Orleans?",
+  "opciones": [
+   "Juana de Arco",
+   "Atahualpa",
+   "Bartolomé de las Casas",
+   "Pedro el Grande"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Juana de Arco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-3001",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué país se construyeron las pirámides de Guiza?",
+  "opciones": [
+   "Faraones",
+   "Egipto",
+   "Castillo",
+   "Prehistoria"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Egipto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-3002",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llamaban los gobernantes del antiguo Egipto?",
+  "opciones": [
+   "Museo",
+   "Castillo",
+   "La Gran Muralla",
+   "Faraones"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Faraones.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-3003",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Qué pueblo de la Antigüedad construyó el Coliseo?",
+  "opciones": [
+   "Castillo",
+   "Los romanos",
+   "Museo",
+   "Vikingos"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Los romanos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-3004",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Qué fortificación famosa se levantó en el norte de China?",
+  "opciones": [
+   "Vikingos",
+   "Faraones",
+   "Castillo",
+   "La Gran Muralla"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es La Gran Muralla.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-3005",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llama el período anterior a la escritura?",
+  "opciones": [
+   "Prehistoria",
+   "Egipto",
+   "Los romanos",
+   "La Gran Muralla"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Prehistoria.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-3006",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Qué guerreros nórdicos navegaban en drakkars?",
+  "opciones": [
+   "Egipto",
+   "Los romanos",
+   "Museo",
+   "Vikingos"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Vikingos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-3007",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿En qué tipo de edificio fortificado vivían los señores feudales?",
+  "opciones": [
+   "Los romanos",
+   "Prehistoria",
+   "Castillo",
+   "Egipto"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Castillo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-3008",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Qué civilización antigua celebraba los primeros Juegos Olímpicos?",
+  "opciones": [
+   "La Gran Muralla",
+   "Griega",
+   "Museo",
+   "Egipto"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Griega.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-3009",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Cuántos años tiene un siglo?",
+  "opciones": [
+   "103",
+   "110",
+   "101",
+   "100"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 100.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "HIS-3010",
+  "categoria": "Historia",
+  "dificultad": "facil",
+  "pregunta": "¿Qué lugar guarda y exhibe objetos históricos?",
+  "opciones": [
+   "Prehistoria",
+   "Castillo",
+   "Museo",
+   "Griega"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Museo.",
+  "imagen": null,
+  "fuente": ""
+ }
+]

@@ -1,0 +1,3426 @@
+[
+ {
+  "id": "CUL-0001",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el idioma con más hablantes nativos del mundo, según estimaciones lingüísticas ampliamente utilizadas?",
+  "opciones": [
+   "Inglés",
+   "Español",
+   "Chino mandarín",
+   "Francés"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "El mandarín encabeza habitualmente las estimaciones por hablantes nativos.",
+  "imagen": null,
+  "fuente": "Ethnologue"
+ },
+ {
+  "id": "CUL-0002",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra principalmente el desierto del Sahara?",
+  "opciones": [
+   "Asia",
+   "África",
+   "Oceanía",
+   "América"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "El Sahara se extiende por el norte de África.",
+  "imagen": null,
+  "fuente": "National Geographic"
+ },
+ {
+  "id": "CUL-0003",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué organismo internacional tiene su sede principal en Nueva York?",
+  "opciones": [
+   "UNESCO",
+   "ONU",
+   "OMS",
+   "OIT"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La sede principal de Naciones Unidas está en Nueva York.",
+  "imagen": null,
+  "fuente": "Naciones Unidas"
+ },
+ {
+  "id": "CUL-5001",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuántos días tiene un año bisiesto?",
+  "opciones": [
+   "364",
+   "365",
+   "366",
+   "367"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "Respuesta: 366.",
+  "imagen": null,
+  "fuente": null
+ },
+ {
+  "id": "CUL-5002",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuántos colores se citan tradicionalmente en el arcoíris?",
+  "opciones": [
+   "5",
+   "6",
+   "8",
+   "7"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "Respuesta: 7.",
+  "imagen": null,
+  "fuente": null
+ },
+ {
+  "id": "CUL-1001",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la moneda de Japón?",
+  "opciones": [
+   "la libra esterlina",
+   "la rupia india",
+   "el yen",
+   "la corona sueca"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es el yen.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1002",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Qué idioma tiene carácter oficial y predominante en Brasil?",
+  "opciones": [
+   "sueco",
+   "español",
+   "portugués",
+   "persa"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es portugués.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1003",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿En qué país está la torre Eiffel?",
+  "opciones": [
+   "Francia",
+   "Portugal",
+   "China",
+   "Bélgica"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Francia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1004",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llama el miedo a los espacios cerrados?",
+  "opciones": [
+   "palíndromo",
+   "milenio",
+   "claustrofobia",
+   "numismático"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es claustrofobia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1005",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuántos meses tiene un año?",
+  "opciones": [
+   "10",
+   "16",
+   "11",
+   "12"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 12.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1006",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la moneda de Reino Unido?",
+  "opciones": [
+   "el rand",
+   "el baht",
+   "la lira turca",
+   "la libra esterlina"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es la libra esterlina.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1007",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Qué idioma tiene carácter oficial y predominante en Austria?",
+  "opciones": [
+   "tailandés",
+   "español",
+   "neerlandés",
+   "alemán"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es alemán.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1008",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿En qué país está el Coliseo?",
+  "opciones": [
+   "China",
+   "Italia",
+   "Japón",
+   "Rusia"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Italia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1009",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llama el miedo a las arañas?",
+  "opciones": [
+   "entomología",
+   "aracnofobia",
+   "dermatólogo",
+   "palíndromo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es aracnofobia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1010",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuántos lados tiene un triángulo?",
+  "opciones": [
+   "1",
+   "5",
+   "3",
+   "2"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 3.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1011",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la moneda de Estados Unidos?",
+  "opciones": [
+   "el baht",
+   "la rupia india",
+   "el dólar estadounidense",
+   "el dong"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es el dólar estadounidense.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1012",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Qué idioma tiene carácter oficial y predominante en Egipto?",
+  "opciones": [
+   "árabe",
+   "turco",
+   "vietnamita",
+   "islandés"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es árabe.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1013",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿En qué país está el Taj Mahal?",
+  "opciones": [
+   "Portugal",
+   "Japón",
+   "India",
+   "Italia"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es India.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1014",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llama la persona que estudia las estrellas?",
+  "opciones": [
+   "astrónomo",
+   "pentágono",
+   "milenio",
+   "ornitología"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es astrónomo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1015",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuántos jugadores por equipo hay en cancha en el baloncesto?",
+  "opciones": [
+   "7",
+   "5",
+   "3",
+   "9"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 5.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1016",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la moneda de China?",
+  "opciones": [
+   "el yuan",
+   "la corona sueca",
+   "el esloti",
+   "el rublo ruso"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es el yuan.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1017",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Qué idioma tiene carácter oficial y predominante en Irán?",
+  "opciones": [
+   "persa",
+   "turco",
+   "albanés",
+   "portugués"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es persa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1018",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿En qué país está Machu Picchu?",
+  "opciones": [
+   "Portugal",
+   "Egipto",
+   "Camboya",
+   "Perú"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Perú.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1019",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llama la persona que estudia los fósiles?",
+  "opciones": [
+   "paleontólogo",
+   "numismático",
+   "ornitología",
+   "aracnofobia"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es paleontólogo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1020",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuántos jugadores por equipo hay en cancha en el voleibol?",
+  "opciones": [
+   "10",
+   "6",
+   "4",
+   "8"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 6.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1021",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la moneda de India?",
+  "opciones": [
+   "la rupia india",
+   "el lempira",
+   "el sol",
+   "el rublo ruso"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es la rupia india.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1022",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Qué idioma tiene carácter oficial y predominante en Israel?",
+  "opciones": [
+   "rumano",
+   "hebreo",
+   "turco",
+   "islandés"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es hebreo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1023",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿En qué país está la Gran Pirámide de Guiza?",
+  "opciones": [
+   "Perú",
+   "Egipto",
+   "Jordania",
+   "Italia"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Egipto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1024",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llama el médico del corazón?",
+  "opciones": [
+   "milenio",
+   "cardiólogo",
+   "antónimo",
+   "pediatra"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es cardiólogo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1025",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuántos continentes se cuentan en el modelo usado habitualmente en Hispanoamérica que une América?",
+  "opciones": [
+   "6",
+   "8",
+   "7",
+   "10"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 6.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1026",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la moneda de Rusia?",
+  "opciones": [
+   "el guaraní",
+   "el yen",
+   "el rublo ruso",
+   "el sol"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es el rublo ruso.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1027",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Qué idioma tiene carácter oficial y predominante en Grecia?",
+  "opciones": [
+   "griego",
+   "italiano",
+   "albanés",
+   "sueco"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es griego.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1028",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿En qué país está Petra?",
+  "opciones": [
+   "Reino Unido",
+   "Rusia",
+   "Jordania",
+   "China"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Jordania.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1029",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llama el médico de los niños?",
+  "opciones": [
+   "pediatra",
+   "palíndromo",
+   "astrónomo",
+   "entomología"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es pediatra.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1030",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuántos minutos tiene una hora?",
+  "opciones": [
+   "58",
+   "60",
+   "62",
+   "59"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 60.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1031",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la moneda de Suiza?",
+  "opciones": [
+   "el balboa",
+   "la corona sueca",
+   "el boliviano",
+   "el franco suizo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es el franco suizo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1032",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Qué idioma tiene carácter oficial y predominante en Países Bajos?",
+  "opciones": [
+   "neerlandés",
+   "sueco",
+   "albanés",
+   "español"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es neerlandés.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1033",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿En qué país está Chichén Itzá?",
+  "opciones": [
+   "Alemania",
+   "México",
+   "Francia",
+   "España"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es México.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1034",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llama el médico de la piel?",
+  "opciones": [
+   "petrología",
+   "dermatólogo",
+   "cardiólogo",
+   "filatélico"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es dermatólogo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1035",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuántas horas tiene un día?",
+  "opciones": [
+   "23",
+   "22",
+   "28",
+   "24"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 24.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1036",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la moneda de México?",
+  "opciones": [
+   "el córdoba",
+   "el lempira",
+   "el peso mexicano",
+   "el franco suizo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es el peso mexicano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1037",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Qué idioma tiene carácter oficial y predominante en Hungría?",
+  "opciones": [
+   "húngaro",
+   "vietnamita",
+   "español",
+   "hebreo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es húngaro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1038",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿En qué país está el Partenón?",
+  "opciones": [
+   "China",
+   "Grecia",
+   "Portugal",
+   "Francia"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Grecia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1039",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cómo se llama la persona que hace mapas?",
+  "opciones": [
+   "filatélico",
+   "siglo",
+   "cartógrafo",
+   "sinónimo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es cartógrafo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1040",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuántos segundos tiene una hora?",
+  "opciones": [
+   "3600",
+   "3598",
+   "3604",
+   "3602"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 3600.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1041",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la moneda de Brasil?",
+  "opciones": [
+   "el quetzal",
+   "el real",
+   "el franco suizo",
+   "la libra esterlina"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es el real.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1042",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Qué idioma tiene carácter oficial y predominante en Japón?",
+  "opciones": [
+   "japonés",
+   "tailandés",
+   "vietnamita",
+   "persa"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es japonés.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1043",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿En qué país está la Alhambra?",
+  "opciones": [
+   "Alemania",
+   "India",
+   "Bélgica",
+   "España"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es España.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1044",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cómo se llama la persona que colecciona sellos?",
+  "opciones": [
+   "filatélico",
+   "octágono",
+   "numismático",
+   "lustro"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es filatélico.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1045",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuántos gramos tiene un kilogramo?",
+  "opciones": [
+   "1000",
+   "998",
+   "1004",
+   "999"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 1000.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1046",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la moneda de Perú?",
+  "opciones": [
+   "el dong",
+   "el sol",
+   "el bolívar",
+   "el esloti"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es el sol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1047",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Qué idioma tiene carácter oficial y predominante en Turquía?",
+  "opciones": [
+   "tailandés",
+   "turco",
+   "húngaro",
+   "italiano"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es turco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1048",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿En qué país está Stonehenge?",
+  "opciones": [
+   "Alemania",
+   "España",
+   "Japón",
+   "Reino Unido"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Reino Unido.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1049",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cómo se llama la persona que estudia las monedas?",
+  "opciones": [
+   "antónimo",
+   "cartógrafo",
+   "milenio",
+   "numismático"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es numismático.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1050",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuántos centímetros tiene un metro?",
+  "opciones": [
+   "99",
+   "100",
+   "102",
+   "101"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 100.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1051",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la moneda de Venezuela?",
+  "opciones": [
+   "la lira turca",
+   "el balboa",
+   "el dong",
+   "el bolívar"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es el bolívar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1052",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Qué idioma tiene carácter oficial y predominante en Polonia?",
+  "opciones": [
+   "rumano",
+   "polaco",
+   "sueco",
+   "turco"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es polaco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1053",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿En qué país está el templo de Angkor Wat?",
+  "opciones": [
+   "Francia",
+   "Reino Unido",
+   "Camboya",
+   "Portugal"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Camboya.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1054",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cómo se llama el estudio de las aves?",
+  "opciones": [
+   "octágono",
+   "palíndromo",
+   "ornitología",
+   "década"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es ornitología.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1056",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la moneda de Guatemala?",
+  "opciones": [
+   "el nuevo séquel",
+   "el baht",
+   "el yuan",
+   "el quetzal"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es el quetzal.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1057",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Qué idioma tiene carácter oficial y predominante en Vietnam?",
+  "opciones": [
+   "árabe",
+   "vietnamita",
+   "portugués",
+   "neerlandés"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es vietnamita.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1058",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿En qué país está el Cristo Redentor del Corcovado?",
+  "opciones": [
+   "Brasil",
+   "India",
+   "Australia",
+   "China"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Brasil.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1059",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cómo se llama el estudio de los insectos?",
+  "opciones": [
+   "hexágono",
+   "entomología",
+   "dermatólogo",
+   "aracnofobia"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es entomología.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1060",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuántas teclas tiene un piano estándar?",
+  "opciones": [
+   "90",
+   "87",
+   "92",
+   "88"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 88.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1061",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la moneda de Honduras?",
+  "opciones": [
+   "el lempira",
+   "la lira turca",
+   "el franco suizo",
+   "el boliviano"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es el lempira.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1062",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Qué idioma tiene carácter oficial y predominante en Tailandia?",
+  "opciones": [
+   "hebreo",
+   "portugués",
+   "tailandés",
+   "italiano"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es tailandés.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1063",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿En qué país está la puerta de Brandeburgo?",
+  "opciones": [
+   "Australia",
+   "Brasil",
+   "China",
+   "Alemania"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Alemania.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1064",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cómo se llama el estudio de las rocas?",
+  "opciones": [
+   "pediatra",
+   "petrología",
+   "dermatólogo",
+   "octágono"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es petrología.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1065",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuántas casillas tiene un tablero de ajedrez?",
+  "opciones": [
+   "66",
+   "64",
+   "63",
+   "68"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 64.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1066",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la moneda de Nicaragua?",
+  "opciones": [
+   "la rupia india",
+   "el córdoba",
+   "la libra esterlina",
+   "el dong"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es el córdoba.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1067",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Qué idioma tiene carácter oficial y predominante en Islandia?",
+  "opciones": [
+   "islandés",
+   "alemán",
+   "turco",
+   "portugués"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es islandés.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1068",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué país está la torre de Belém?",
+  "opciones": [
+   "Bélgica",
+   "Indonesia",
+   "Egipto",
+   "Portugal"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Portugal.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1069",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cómo se llama el estudio de los terremotos?",
+  "opciones": [
+   "pediatra",
+   "sismología",
+   "dermatólogo",
+   "siglo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es sismología.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1070",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuántas piezas tiene cada jugador al empezar una partida de ajedrez?",
+  "opciones": [
+   "15",
+   "14",
+   "17",
+   "16"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 16.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1071",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la moneda de Costa Rica?",
+  "opciones": [
+   "el dólar estadounidense",
+   "el quetzal",
+   "el colón costarricense",
+   "el won surcoreano"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es el colón costarricense.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1072",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué idioma tiene carácter oficial y predominante en Albania?",
+  "opciones": [
+   "tailandés",
+   "portugués",
+   "albanés",
+   "griego"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es albanés.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1073",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué país está el castillo de Himeji?",
+  "opciones": [
+   "Portugal",
+   "Japón",
+   "Perú",
+   "Grecia"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Japón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1074",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cómo se llama una palabra que se lee igual al revés?",
+  "opciones": [
+   "hexágono",
+   "palíndromo",
+   "petrología",
+   "antónimo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es palíndromo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1075",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuántas fichas tiene el dominó doble seis?",
+  "opciones": [
+   "28",
+   "26",
+   "32",
+   "30"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 28.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1076",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la moneda de Panamá (su moneda propia)?",
+  "opciones": [
+   "el baht",
+   "el guaraní",
+   "el balboa",
+   "el peso mexicano"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es el balboa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1077",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué idioma tiene carácter oficial y predominante en Rumanía?",
+  "opciones": [
+   "hebreo",
+   "rumano",
+   "húngaro",
+   "neerlandés"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es rumano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1078",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué país está la Ciudad Prohibida?",
+  "opciones": [
+   "Indonesia",
+   "Rusia",
+   "Camboya",
+   "China"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es China.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1079",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cómo se llama una palabra de significado opuesto a otra?",
+  "opciones": [
+   "filatélico",
+   "antónimo",
+   "década",
+   "octágono"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es antónimo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1080",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuántas fichas tiene el dominó doble nueve?",
+  "opciones": [
+   "59",
+   "56",
+   "55",
+   "53"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 55.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1081",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la moneda de Paraguay?",
+  "opciones": [
+   "el bolívar",
+   "la corona sueca",
+   "el guaraní",
+   "el peso mexicano"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es el guaraní.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1082",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué idioma tiene carácter oficial y predominante en Suecia?",
+  "opciones": [
+   "persa",
+   "vietnamita",
+   "sueco",
+   "tailandés"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es sueco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1083",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué país está el Kremlin de Moscú?",
+  "opciones": [
+   "Brasil",
+   "Rusia",
+   "España",
+   "Portugal"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Rusia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1084",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cómo se llama una palabra de significado parecido a otra?",
+  "opciones": [
+   "astrónomo",
+   "cartógrafo",
+   "aracnofobia",
+   "sinónimo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es sinónimo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1085",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuántas cartas tiene una baraja francesa sin comodines?",
+  "opciones": [
+   "54",
+   "56",
+   "52",
+   "53"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 52.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1086",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la moneda de Bolivia?",
+  "opciones": [
+   "el dólar estadounidense",
+   "el dong",
+   "el sol",
+   "el boliviano"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es el boliviano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1087",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué idioma tiene carácter oficial y predominante en Italia?",
+  "opciones": [
+   "persa",
+   "turco",
+   "italiano",
+   "japonés"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es italiano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1088",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué país está la Ópera de Sídney?",
+  "opciones": [
+   "Grecia",
+   "Indonesia",
+   "Italia",
+   "Australia"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Australia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1089",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cómo se llama un período de cien años?",
+  "opciones": [
+   "filatélico",
+   "hexágono",
+   "cardiólogo",
+   "siglo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es siglo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1090",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuántas letras tiene el alfabeto español actual?",
+  "opciones": [
+   "31",
+   "27",
+   "26",
+   "28"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 27.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1091",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la moneda de Sudáfrica?",
+  "opciones": [
+   "la rupia india",
+   "el yen",
+   "el rand",
+   "el dólar estadounidense"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es el rand.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1092",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué idioma tiene carácter oficial y predominante en Francia?",
+  "opciones": [
+   "hebreo",
+   "francés",
+   "tailandés",
+   "griego"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es francés.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1093",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué país está el templo de Borobudur?",
+  "opciones": [
+   "Indonesia",
+   "Jordania",
+   "Australia",
+   "India"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Indonesia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1094",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cómo se llama un período de diez años?",
+  "opciones": [
+   "astrónomo",
+   "numismático",
+   "cartógrafo",
+   "década"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es década.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1095",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuántas provincias tiene Cuba desde 2011?",
+  "opciones": [
+   "15",
+   "19",
+   "16",
+   "17"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 15.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1096",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la moneda de Polonia?",
+  "opciones": [
+   "el esloti",
+   "el bolívar",
+   "el colón costarricense",
+   "el lempira"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es el esloti.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1097",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué idioma tiene carácter oficial y predominante en Argentina?",
+  "opciones": [
+   "portugués",
+   "francés",
+   "español",
+   "árabe"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es español.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1098",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué país está el Atomium?",
+  "opciones": [
+   "Rusia",
+   "Bélgica",
+   "Francia",
+   "Reino Unido"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Bélgica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1099",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cómo se llama un período de cinco años?",
+  "opciones": [
+   "astrónomo",
+   "pentágono",
+   "entomología",
+   "lustro"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es lustro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-1100",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuántos huesos tiene normalmente un adulto?",
+  "opciones": [
+   "204",
+   "206",
+   "208",
+   "205"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 206.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2001",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de España?",
+  "opciones": [
+   "español",
+   "boliviano",
+   "croata",
+   "andorrano"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es español.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2004",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Portugal?",
+  "opciones": [
+   "chileno",
+   "saudí",
+   "alemán",
+   "portugués"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es portugués.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2005",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Alemania?",
+  "opciones": [
+   "alemán",
+   "mongol",
+   "rumano",
+   "andorrano"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es alemán.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2006",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Inglaterra?",
+  "opciones": [
+   "islandés",
+   "inglés",
+   "iraquí",
+   "argelino"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es inglés.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2008",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de China?",
+  "opciones": [
+   "chino",
+   "italiano",
+   "portugués",
+   "letón"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es chino.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2009",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Rusia?",
+  "opciones": [
+   "nepalí",
+   "noruego",
+   "nicaragüense",
+   "ruso"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es ruso.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2010",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de México?",
+  "opciones": [
+   "neerlandés",
+   "mexicano",
+   "portugués",
+   "griego"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es mexicano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2011",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Argentina?",
+  "opciones": [
+   "andorrano",
+   "argentino",
+   "iraní",
+   "yemení"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es argentino.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2012",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Perú?",
+  "opciones": [
+   "mozambiqueño",
+   "peruano",
+   "panameño",
+   "sueco"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es peruano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2013",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Colombia?",
+  "opciones": [
+   "colombiano",
+   "andorrano",
+   "sirio",
+   "etíope"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es colombiano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2014",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Chile?",
+  "opciones": [
+   "chileno",
+   "malasio",
+   "serbio",
+   "lituano"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es chileno.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2015",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Venezuela?",
+  "opciones": [
+   "puertorriqueño",
+   "ucraniano",
+   "venezolano",
+   "neerlandés"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es venezolano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2016",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Ecuador?",
+  "opciones": [
+   "uruguayo",
+   "luxemburgués",
+   "ghanés",
+   "ecuatoriano"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es ecuatoriano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2017",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Uruguay?",
+  "opciones": [
+   "catarí",
+   "finlandés",
+   "uruguayo",
+   "guatemalteco"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es uruguayo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2018",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Paraguay?",
+  "opciones": [
+   "libio",
+   "checo",
+   "yemení",
+   "paraguayo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es paraguayo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2019",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Bolivia?",
+  "opciones": [
+   "checo",
+   "boliviano",
+   "alemán",
+   "jordano"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es boliviano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2020",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Brasil?",
+  "opciones": [
+   "luxemburgués",
+   "brasileño",
+   "filipino",
+   "malasio"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es brasileño.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2021",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Cuba?",
+  "opciones": [
+   "pakistaní",
+   "albanés",
+   "cubano",
+   "islandés"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es cubano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2022",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Haití?",
+  "opciones": [
+   "haitiano",
+   "peruano",
+   "iraní",
+   "estonio"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es haitiano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2023",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Jamaica?",
+  "opciones": [
+   "cubano",
+   "turco",
+   "jamaicano",
+   "vietnamita"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es jamaicano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2024",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de República Dominicana?",
+  "opciones": [
+   "saudí",
+   "suizo",
+   "portugués",
+   "dominicano"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es dominicano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2025",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Puerto Rico?",
+  "opciones": [
+   "inglés",
+   "angoleño",
+   "irlandés",
+   "puertorriqueño"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es puertorriqueño.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2026",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Guatemala?",
+  "opciones": [
+   "lituano",
+   "guatemalteco",
+   "haitiano",
+   "catarí"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es guatemalteco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2027",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Honduras?",
+  "opciones": [
+   "francés",
+   "hondureño",
+   "neozelandés",
+   "guatemalteco"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es hondureño.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2028",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de El Salvador?",
+  "opciones": [
+   "filipino",
+   "kuwaití",
+   "salvadoreño",
+   "mozambiqueño"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es salvadoreño.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2029",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Nicaragua?",
+  "opciones": [
+   "nicaragüense",
+   "sirio",
+   "argelino",
+   "estonio"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es nicaragüense.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2030",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Costa Rica?",
+  "opciones": [
+   "tailandés",
+   "costarricense",
+   "austriaco",
+   "kuwaití"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es costarricense.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2031",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Panamá?",
+  "opciones": [
+   "turco",
+   "serbio",
+   "hondureño",
+   "panameño"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es panameño.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2032",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Canadá?",
+  "opciones": [
+   "chino",
+   "canadiense",
+   "jordano",
+   "pakistaní"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es canadiense.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2033",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Estados Unidos?",
+  "opciones": [
+   "catarí",
+   "indonesio",
+   "estadounidense",
+   "saudí"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es estadounidense.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2034",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Egipto?",
+  "opciones": [
+   "malasio",
+   "mozambiqueño",
+   "egipcio",
+   "español"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es egipcio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2035",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Marruecos?",
+  "opciones": [
+   "sirio",
+   "marroquí",
+   "húngaro",
+   "portugués"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es marroquí.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2036",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Argelia?",
+  "opciones": [
+   "bielorruso",
+   "argelino",
+   "jamaicano",
+   "albanés"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es argelino.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2037",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Túnez?",
+  "opciones": [
+   "tunecino",
+   "peruano",
+   "albanés",
+   "estadounidense"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es tunecino.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2038",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Libia?",
+  "opciones": [
+   "libio",
+   "sueco",
+   "mexicano",
+   "argentino"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es libio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2039",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Etiopía?",
+  "opciones": [
+   "iraquí",
+   "francés",
+   "etíope",
+   "monegasco"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es etíope.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2040",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Kenia?",
+  "opciones": [
+   "canadiense",
+   "keniano",
+   "marroquí",
+   "venezolano"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es keniano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2041",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Angola?",
+  "opciones": [
+   "mozambiqueño",
+   "angoleño",
+   "libio",
+   "ruso"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es angoleño.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2042",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Nigeria?",
+  "opciones": [
+   "cubano",
+   "nigeriano",
+   "estadounidense",
+   "griego"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es nigeriano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2043",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Senegal?",
+  "opciones": [
+   "estonio",
+   "marroquí",
+   "senegalés",
+   "lituano"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es senegalés.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2044",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Ghana?",
+  "opciones": [
+   "sirio",
+   "islandés",
+   "nigeriano",
+   "ghanés"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es ghanés.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2045",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Sudáfrica?",
+  "opciones": [
+   "israelí",
+   "venezolano",
+   "sudafricano",
+   "portugués"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es sudafricano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2046",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Mozambique?",
+  "opciones": [
+   "tailandés",
+   "mozambiqueño",
+   "ghanés",
+   "malasio"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es mozambiqueño.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2047",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de India?",
+  "opciones": [
+   "egipcio",
+   "indio",
+   "chileno",
+   "estadounidense"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es indio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2048",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Pakistán?",
+  "opciones": [
+   "rumano",
+   "pakistaní",
+   "mongol",
+   "italiano"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es pakistaní.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2049",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Bangladés?",
+  "opciones": [
+   "bangladesí",
+   "italiano",
+   "vietnamita",
+   "boliviano"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es bangladesí.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2050",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Nepal?",
+  "opciones": [
+   "neerlandés",
+   "cubano",
+   "iraquí",
+   "nepalí"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es nepalí.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2053",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Filipinas?",
+  "opciones": [
+   "tailandés",
+   "sueco",
+   "filipino",
+   "esloveno"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es filipino.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2054",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Indonesia?",
+  "opciones": [
+   "indonesio",
+   "estonio",
+   "ucraniano",
+   "surcoreano"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es indonesio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2055",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Malasia?",
+  "opciones": [
+   "austriaco",
+   "malasio",
+   "etíope",
+   "uruguayo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es malasio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2056",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Corea del Sur?",
+  "opciones": [
+   "surcoreano",
+   "japonés",
+   "keniano",
+   "mexicano"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es surcoreano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2057",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Mongolia?",
+  "opciones": [
+   "keniano",
+   "mongol",
+   "etíope",
+   "luxemburgués"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es mongol.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2058",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Irán?",
+  "opciones": [
+   "indonesio",
+   "iraní",
+   "croata",
+   "estadounidense"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es iraní.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2059",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Irak?",
+  "opciones": [
+   "francés",
+   "iraquí",
+   "serbio",
+   "alemán"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es iraquí.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2060",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Siria?",
+  "opciones": [
+   "sirio",
+   "croata",
+   "iraquí",
+   "haitiano"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es sirio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2061",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Líbano?",
+  "opciones": [
+   "libanés",
+   "bangladesí",
+   "guatemalteco",
+   "sudafricano"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es libanés.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2062",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Israel?",
+  "opciones": [
+   "hondureño",
+   "esloveno",
+   "sueco",
+   "israelí"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es israelí.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2063",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Jordania?",
+  "opciones": [
+   "jordano",
+   "checo",
+   "puertorriqueño",
+   "yemení"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es jordano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2064",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Arabia Saudita?",
+  "opciones": [
+   "finlandés",
+   "nepalí",
+   "libio",
+   "saudí"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es saudí.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2065",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Yemen?",
+  "opciones": [
+   "italiano",
+   "nigeriano",
+   "búlgaro",
+   "yemení"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es yemení.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2066",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Catar?",
+  "opciones": [
+   "tunecino",
+   "catarí",
+   "italiano",
+   "cubano"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es catarí.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2067",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Kuwait?",
+  "opciones": [
+   "nigeriano",
+   "croata",
+   "kuwaití",
+   "paraguayo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es kuwaití.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2070",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Chipre?",
+  "opciones": [
+   "chipriota",
+   "neozelandés",
+   "griego",
+   "panameño"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es chipriota.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2071",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Malta?",
+  "opciones": [
+   "neerlandés",
+   "maltés",
+   "inglés",
+   "argentino"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es maltés.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2073",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Serbia?",
+  "opciones": [
+   "andorrano",
+   "senegalés",
+   "serbio",
+   "húngaro"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es serbio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2074",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Croacia?",
+  "opciones": [
+   "pakistaní",
+   "ghanés",
+   "croata",
+   "venezolano"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es croata.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2075",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Eslovenia?",
+  "opciones": [
+   "panameño",
+   "rumano",
+   "belga",
+   "esloveno"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es esloveno.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2076",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Eslovaquia?",
+  "opciones": [
+   "eslovaco",
+   "paraguayo",
+   "esloveno",
+   "maltés"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es eslovaco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2077",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Chequia?",
+  "opciones": [
+   "checo",
+   "nigeriano",
+   "inglés",
+   "filipino"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es checo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2080",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Bulgaria?",
+  "opciones": [
+   "mexicano",
+   "búlgaro",
+   "croata",
+   "maltés"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es búlgaro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2082",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Ucrania?",
+  "opciones": [
+   "ucraniano",
+   "libio",
+   "serbio",
+   "griego"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es ucraniano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2083",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Bielorrusia?",
+  "opciones": [
+   "bielorruso",
+   "iraquí",
+   "argelino",
+   "chileno"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es bielorruso.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2084",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Lituania?",
+  "opciones": [
+   "lituano",
+   "libio",
+   "francés",
+   "rumano"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es lituano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2085",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Letonia?",
+  "opciones": [
+   "letón",
+   "peruano",
+   "filipino",
+   "venezolano"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es letón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2086",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Estonia?",
+  "opciones": [
+   "puertorriqueño",
+   "panameño",
+   "eslovaco",
+   "estonio"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es estonio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2087",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Finlandia?",
+  "opciones": [
+   "cubano",
+   "finlandés",
+   "venezolano",
+   "iraní"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es finlandés.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2089",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Noruega?",
+  "opciones": [
+   "surcoreano",
+   "bangladesí",
+   "noruego",
+   "chipriota"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es noruego.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2090",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Dinamarca?",
+  "opciones": [
+   "maltés",
+   "estadounidense",
+   "belga",
+   "danés"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es danés.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2092",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Irlanda?",
+  "opciones": [
+   "inglés",
+   "portugués",
+   "irlandés",
+   "francés"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es irlandés.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2093",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Bélgica?",
+  "opciones": [
+   "neerlandés",
+   "checo",
+   "angoleño",
+   "belga"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es belga.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2095",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Suiza?",
+  "opciones": [
+   "ruso",
+   "angoleño",
+   "checo",
+   "suizo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es suizo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2096",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Austria?",
+  "opciones": [
+   "venezolano",
+   "estadounidense",
+   "salvadoreño",
+   "austriaco"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es austriaco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2097",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Luxemburgo?",
+  "opciones": [
+   "letón",
+   "luxemburgués",
+   "mozambiqueño",
+   "egipcio"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es luxemburgués.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2098",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Mónaco?",
+  "opciones": [
+   "chipriota",
+   "monegasco",
+   "hondureño",
+   "keniano"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es monegasco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2099",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Andorra?",
+  "opciones": [
+   "canadiense",
+   "indio",
+   "andorrano",
+   "argentino"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es andorrano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2100",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Nueva Zelanda?",
+  "opciones": [
+   "neozelandés",
+   "peruano",
+   "luxemburgués",
+   "iraní"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es neozelandés.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-3001",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿De qué color es el cielo despejado de día?",
+  "opciones": [
+   "Fin de año",
+   "Verde",
+   "Azul",
+   "Martes"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Azul.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-3002",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Qué día viene después del lunes?",
+  "opciones": [
+   "Diciembre",
+   "Este",
+   "Martes",
+   "Fin de año"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Martes.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-3003",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el primer mes del año?",
+  "opciones": [
+   "Roja",
+   "Fin de año",
+   "Este",
+   "Enero"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Enero.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-3004",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el último mes del año?",
+  "opciones": [
+   "Enero",
+   "Diciembre",
+   "Verde",
+   "Azul"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Diciembre.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-3005",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Qué color se obtiene al mezclar azul y amarillo?",
+  "opciones": [
+   "Verde",
+   "Diciembre",
+   "Roja",
+   "Martes"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Verde.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-3006",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuántas vocales tiene el español?",
+  "opciones": [
+   "7",
+   "8",
+   "5",
+   "4"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 5.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-3007",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Por qué punto cardinal sale aproximadamente el Sol?",
+  "opciones": [
+   "Enero",
+   "Azul",
+   "Diciembre",
+   "Este"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Este.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-3008",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Qué fiesta se celebra el 31 de diciembre por la noche?",
+  "opciones": [
+   "Martes",
+   "Enero",
+   "Fin de año",
+   "Verde"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Fin de año.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-3009",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Qué luz del semáforo indica detenerse?",
+  "opciones": [
+   "Roja",
+   "Diciembre",
+   "Martes",
+   "Fin de año"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Roja.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-3010",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuántos dedos tiene normalmente una mano?",
+  "opciones": [
+   "7",
+   "8",
+   "15",
+   "5"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 5.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2002",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Francia?",
+  "opciones": [
+   "egipcio",
+   "uruguayo",
+   "yemení",
+   "francés"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es francés.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2003",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Italia?",
+  "opciones": [
+   "israelí",
+   "italiano",
+   "letón",
+   "nepalí"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es italiano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2007",
+  "categoria": "Cultura general",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Japón?",
+  "opciones": [
+   "japonés",
+   "checo",
+   "venezolano",
+   "nigeriano"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es japonés.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2051",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Tailandia?",
+  "opciones": [
+   "maltés",
+   "nicaragüense",
+   "ucraniano",
+   "tailandés"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es tailandés.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2052",
+  "categoria": "Cultura general",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Vietnam?",
+  "opciones": [
+   "vietnamita",
+   "nicaragüense",
+   "griego",
+   "letón"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es vietnamita.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2068",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Turquía?",
+  "opciones": [
+   "turco",
+   "malasio",
+   "salvadoreño",
+   "marroquí"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es turco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2069",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Grecia?",
+  "opciones": [
+   "bangladesí",
+   "albanés",
+   "sudafricano",
+   "griego"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es griego.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2072",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Albania?",
+  "opciones": [
+   "haitiano",
+   "griego",
+   "albanés",
+   "salvadoreño"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es albanés.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2078",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Hungría?",
+  "opciones": [
+   "bangladesí",
+   "boliviano",
+   "húngaro",
+   "uruguayo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es húngaro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2079",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Rumanía?",
+  "opciones": [
+   "venezolano",
+   "búlgaro",
+   "eslovaco",
+   "rumano"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es rumano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2081",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Polonia?",
+  "opciones": [
+   "serbio",
+   "argentino",
+   "polaco",
+   "marroquí"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es polaco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2088",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Suecia?",
+  "opciones": [
+   "sueco",
+   "noruego",
+   "panameño",
+   "cubano"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es sueco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2091",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Islandia?",
+  "opciones": [
+   "angoleño",
+   "colombiano",
+   "islandés",
+   "hondureño"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es islandés.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "CUL-2094",
+  "categoria": "Cultura general",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es el gentilicio masculino de las personas de Países Bajos?",
+  "opciones": [
+   "neerlandés",
+   "tailandés",
+   "angoleño",
+   "vietnamita"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es neerlandés.",
+  "imagen": null,
+  "fuente": ""
+ }
+]

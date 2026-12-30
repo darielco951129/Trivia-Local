@@ -1,0 +1,3394 @@
+[
+ {
+  "id": "GEO-0001",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el océano más extenso de la Tierra?",
+  "opciones": [
+   "Atlántico",
+   "Índico",
+   "Pacífico",
+   "Ártico"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "El Pacífico es el mayor océano por superficie.",
+  "imagen": null,
+  "fuente": "NOAA"
+ },
+ {
+  "id": "GEO-0002",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de Japón?",
+  "opciones": [
+   "Kioto",
+   "Osaka",
+   "Tokio",
+   "Nagoya"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "Tokio es la capital de Japón.",
+  "imagen": null,
+  "fuente": "Gobierno de Japón"
+ },
+ {
+  "id": "GEO-0003",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué cordillera forma una larga frontera natural entre Francia y España?",
+  "opciones": [
+   "Alpes",
+   "Pirineos",
+   "Apeninos",
+   "Cárpatos"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "Los Pirineos se extienden entre la península ibérica y el resto de Europa.",
+  "imagen": null,
+  "fuente": "Encyclopaedia Britannica"
+ },
+ {
+  "id": "GEO-5001",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de Australia?",
+  "opciones": [
+   "Sídney",
+   "Melbourne",
+   "Canberra",
+   "Perth"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "Respuesta: Canberra.",
+  "imagen": null,
+  "fuente": null
+ },
+ {
+  "id": "GEO-5002",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué océano está Madagascar?",
+  "opciones": [
+   "Atlántico",
+   "Pacífico",
+   "Ártico",
+   "Índico"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "Respuesta: Índico.",
+  "imagen": null,
+  "fuente": null
+ },
+ {
+  "id": "GEO-1001",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de España?",
+  "opciones": [
+   "Madrid",
+   "Asunción",
+   "Riga",
+   "Windhoek"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Madrid.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1002",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de Francia?",
+  "opciones": [
+   "Kingston",
+   "Quito",
+   "Nairobi",
+   "París"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es París.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1003",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de Italia?",
+  "opciones": [
+   "Túnez",
+   "Roma",
+   "Ulán Bator",
+   "Bangkok"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Roma.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1004",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de Portugal?",
+  "opciones": [
+   "Santiago",
+   "Adís Abeba",
+   "Berlín",
+   "Lisboa"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Lisboa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1005",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de Alemania?",
+  "opciones": [
+   "Berlín",
+   "Ammán",
+   "Nicosia",
+   "Windhoek"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Berlín.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1006",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de Reino Unido?",
+  "opciones": [
+   "Taskent",
+   "Londres",
+   "Damasco",
+   "Ciudad de Guatemala"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Londres.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1008",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de China?",
+  "opciones": [
+   "Pekín",
+   "Roma",
+   "Lisboa",
+   "Ulán Bator"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Pekín.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1009",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de Rusia?",
+  "opciones": [
+   "Bangkok",
+   "Mascate",
+   "Oslo",
+   "Moscú"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Moscú.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1010",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de México?",
+  "opciones": [
+   "Tiflis",
+   "Ciudad de México",
+   "Lisboa",
+   "Dakar"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Ciudad de México.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1011",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de Argentina?",
+  "opciones": [
+   "Windhoek",
+   "Buenos Aires",
+   "Beirut",
+   "Nairobi"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Buenos Aires.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1012",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de Perú?",
+  "opciones": [
+   "Belgrado",
+   "Lima",
+   "Helsinki",
+   "Doha"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Lima.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1013",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de Colombia?",
+  "opciones": [
+   "Bogotá",
+   "Windhoek",
+   "Rabat",
+   "Managua"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Bogotá.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1014",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de Chile?",
+  "opciones": [
+   "Santiago",
+   "Bagdad",
+   "Vilna",
+   "Katmandú"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Santiago.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1015",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de Cuba?",
+  "opciones": [
+   "Viena",
+   "Islamabad",
+   "La Habana",
+   "Tiflis"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es La Habana.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1016",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de Venezuela?",
+  "opciones": [
+   "Quito",
+   "Kampala",
+   "Bucarest",
+   "Caracas"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Caracas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1017",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de Ecuador?",
+  "opciones": [
+   "Luanda",
+   "Vientián",
+   "Quito",
+   "Bruselas"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Quito.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1018",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de Uruguay?",
+  "opciones": [
+   "San Salvador",
+   "Liubliana",
+   "Nairobi",
+   "Montevideo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Montevideo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1019",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de Paraguay?",
+  "opciones": [
+   "Liubliana",
+   "Asunción",
+   "Berlín",
+   "Trípoli"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Asunción.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1020",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de Estados Unidos?",
+  "opciones": [
+   "Kampala",
+   "Washington D. C.",
+   "Manila",
+   "Bagdad"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Washington D. C..",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1021",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de Canadá?",
+  "opciones": [
+   "Reikiavik",
+   "Minsk",
+   "Ottawa",
+   "Taskent"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Ottawa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1022",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de Egipto?",
+  "opciones": [
+   "El Cairo",
+   "Lima",
+   "Beirut",
+   "Nom Pen"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es El Cairo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1023",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de Grecia?",
+  "opciones": [
+   "Georgetown",
+   "Ottawa",
+   "Acra",
+   "Atenas"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Atenas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1024",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de Irlanda?",
+  "opciones": [
+   "Dublín",
+   "Seúl",
+   "Adís Abeba",
+   "Lusaka"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Dublín.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1025",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de Austria?",
+  "opciones": [
+   "Túnez",
+   "Londres",
+   "Ciudad de Panamá",
+   "Viena"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Viena.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1026",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de Bélgica?",
+  "opciones": [
+   "Katmandú",
+   "Bruselas",
+   "El Cairo",
+   "Luanda"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Bruselas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1027",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de Polonia?",
+  "opciones": [
+   "París",
+   "Varsovia",
+   "Paramaribo",
+   "Bruselas"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Varsovia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1028",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de Suecia?",
+  "opciones": [
+   "Manila",
+   "Maputo",
+   "Estocolmo",
+   "Belgrado"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Estocolmo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1029",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de Noruega?",
+  "opciones": [
+   "Oslo",
+   "Rabat",
+   "Ciudad de Guatemala",
+   "Nom Pen"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Oslo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1030",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de Dinamarca?",
+  "opciones": [
+   "Hanói",
+   "Copenhague",
+   "Harare",
+   "Maputo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Copenhague.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1031",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de Finlandia?",
+  "opciones": [
+   "Acra",
+   "Helsinki",
+   "Georgetown",
+   "Vilna"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Helsinki.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1032",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de India?",
+  "opciones": [
+   "Riad",
+   "Pekín",
+   "Nueva Delhi",
+   "Trípoli"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Nueva Delhi.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1033",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de Haití?",
+  "opciones": [
+   "Riga",
+   "Minsk",
+   "Bruselas",
+   "Puerto Príncipe"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Puerto Príncipe.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1034",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la capital de Jamaica?",
+  "opciones": [
+   "Adís Abeba",
+   "Zagreb",
+   "Kingston",
+   "Bagdad"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Kingston.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1035",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de República Dominicana?",
+  "opciones": [
+   "Madrid",
+   "Wellington",
+   "Santo Domingo",
+   "Kiev"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Santo Domingo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1036",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de Guatemala?",
+  "opciones": [
+   "Rabat",
+   "Ciudad de Guatemala",
+   "Tirana",
+   "Lisboa"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Ciudad de Guatemala.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1037",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de Honduras?",
+  "opciones": [
+   "Daca",
+   "Tegucigalpa",
+   "Atenas",
+   "Minsk"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Tegucigalpa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1038",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de El Salvador?",
+  "opciones": [
+   "San Salvador",
+   "Lima",
+   "Minsk",
+   "Puerto Príncipe"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es San Salvador.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1039",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de Nicaragua?",
+  "opciones": [
+   "Managua",
+   "Doha",
+   "Ciudad de México",
+   "Buenos Aires"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Managua.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1040",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de Costa Rica?",
+  "opciones": [
+   "Damasco",
+   "París",
+   "San José",
+   "Kigali"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es San José.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1041",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de Panamá?",
+  "opciones": [
+   "Nueva Delhi",
+   "Ciudad de Panamá",
+   "Santo Domingo",
+   "La Habana"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Ciudad de Panamá.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1042",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de Hungría?",
+  "opciones": [
+   "Belgrado",
+   "Budapest",
+   "San Salvador",
+   "Moscú"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Budapest.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1043",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de Chequia?",
+  "opciones": [
+   "Ottawa",
+   "Praga",
+   "Puerto Príncipe",
+   "Dakar"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Praga.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1044",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de Rumanía?",
+  "opciones": [
+   "Nom Pen",
+   "Santo Domingo",
+   "Bucarest",
+   "Katmandú"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Bucarest.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1045",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de Bulgaria?",
+  "opciones": [
+   "Rabat",
+   "Taskent",
+   "Budapest",
+   "Sofía"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Sofía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1046",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de Serbia?",
+  "opciones": [
+   "Túnez",
+   "La Habana",
+   "Belgrado",
+   "Lisboa"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Belgrado.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1047",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de Croacia?",
+  "opciones": [
+   "Hanói",
+   "Zagreb",
+   "Bucarest",
+   "Bagdad"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Zagreb.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1048",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de Islandia?",
+  "opciones": [
+   "Kingston",
+   "Reikiavik",
+   "Santiago",
+   "Puerto Príncipe"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Reikiavik.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1049",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de Corea del Sur?",
+  "opciones": [
+   "Nicosia",
+   "Seúl",
+   "Ammán",
+   "Roma"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Seúl.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1050",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de Tailandia?",
+  "opciones": [
+   "Bangkok",
+   "Roma",
+   "Yakarta",
+   "Asunción"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Bangkok.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1051",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de Vietnam?",
+  "opciones": [
+   "Tiflis",
+   "Ottawa",
+   "Damasco",
+   "Hanói"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Hanói.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1052",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de Indonesia?",
+  "opciones": [
+   "Kiev",
+   "Oslo",
+   "Islamabad",
+   "Yakarta"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Yakarta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1053",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de Filipinas?",
+  "opciones": [
+   "Manila",
+   "Oslo",
+   "Dakar",
+   "Ulán Bator"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Manila.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1054",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de Irán?",
+  "opciones": [
+   "Hanói",
+   "Doha",
+   "Teherán",
+   "Tallin"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Teherán.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1055",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de Irak?",
+  "opciones": [
+   "Bagdad",
+   "Nom Pen",
+   "Islamabad",
+   "Riad"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Bagdad.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1056",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de Arabia Saudita?",
+  "opciones": [
+   "Harare",
+   "Riad",
+   "Managua",
+   "Quito"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Riad.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1057",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de Jordania?",
+  "opciones": [
+   "Ammán",
+   "Tokio",
+   "San José",
+   "Ciudad de México"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Ammán.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1058",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de Líbano?",
+  "opciones": [
+   "San José",
+   "Beirut",
+   "Managua",
+   "Kampala"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Beirut.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1059",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de Siria?",
+  "opciones": [
+   "Teherán",
+   "Damasco",
+   "Riga",
+   "Puerto Príncipe"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Damasco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1060",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de Marruecos?",
+  "opciones": [
+   "París",
+   "Rabat",
+   "Vilna",
+   "Berlín"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Rabat.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1061",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de Argelia?",
+  "opciones": [
+   "Argel",
+   "Riga",
+   "Damasco",
+   "El Cairo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Argel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1062",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de Túnez?",
+  "opciones": [
+   "Túnez",
+   "Seúl",
+   "Bruselas",
+   "Sofía"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Túnez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1063",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de Libia?",
+  "opciones": [
+   "Varsovia",
+   "Tallin",
+   "Doha",
+   "Trípoli"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Trípoli.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1064",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de Etiopía?",
+  "opciones": [
+   "Adís Abeba",
+   "Liubliana",
+   "Viena",
+   "Nairobi"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Adís Abeba.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1065",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de Kenia?",
+  "opciones": [
+   "Vientián",
+   "Bangkok",
+   "San Salvador",
+   "Nairobi"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Nairobi.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1066",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de Angola?",
+  "opciones": [
+   "Roma",
+   "Budapest",
+   "La Valeta",
+   "Luanda"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Luanda.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1067",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la capital de Mozambique?",
+  "opciones": [
+   "Tegucigalpa",
+   "Maputo",
+   "Roma",
+   "Ottawa"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Maputo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1068",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la capital de Ghana?",
+  "opciones": [
+   "Budapest",
+   "Riga",
+   "Acra",
+   "Montevideo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Acra.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1069",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la capital de Senegal?",
+  "opciones": [
+   "Dakar",
+   "Bagdad",
+   "Estocolmo",
+   "Santo Domingo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Dakar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1070",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la capital de Nueva Zelanda?",
+  "opciones": [
+   "Seúl",
+   "Minsk",
+   "Sofía",
+   "Wellington"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Wellington.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1071",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la capital de Ucrania?",
+  "opciones": [
+   "Kiev",
+   "Paramaribo",
+   "Dakar",
+   "Helsinki"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Kiev.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1072",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la capital de Bielorrusia?",
+  "opciones": [
+   "Tiflis",
+   "Minsk",
+   "Londres",
+   "Buenos Aires"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Minsk.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1073",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la capital de Lituania?",
+  "opciones": [
+   "El Cairo",
+   "Dakar",
+   "Vilna",
+   "Estocolmo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Vilna.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1074",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la capital de Letonia?",
+  "opciones": [
+   "Windhoek",
+   "Praga",
+   "Riga",
+   "Tirana"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Riga.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1075",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la capital de Estonia?",
+  "opciones": [
+   "Reikiavik",
+   "Bucarest",
+   "Tallin",
+   "La Habana"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Tallin.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1076",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la capital de Eslovaquia?",
+  "opciones": [
+   "Helsinki",
+   "Nicosia",
+   "Georgetown",
+   "Bratislava"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Bratislava.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1077",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la capital de Eslovenia?",
+  "opciones": [
+   "Liubliana",
+   "Montevideo",
+   "Tallin",
+   "Kiev"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Liubliana.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1078",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la capital de Albania?",
+  "opciones": [
+   "Tirana",
+   "Budapest",
+   "Londres",
+   "Manila"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Tirana.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1079",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la capital de Chipre?",
+  "opciones": [
+   "Seúl",
+   "Asunción",
+   "Nicosia",
+   "Quito"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Nicosia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1080",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la capital de Malta?",
+  "opciones": [
+   "La Habana",
+   "Nicosia",
+   "Bratislava",
+   "La Valeta"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es La Valeta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1081",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la capital de Afganistán?",
+  "opciones": [
+   "Ciudad de México",
+   "Kabul",
+   "Riga",
+   "Kiev"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Kabul.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1082",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la capital de Pakistán?",
+  "opciones": [
+   "Vilna",
+   "Buenos Aires",
+   "Islamabad",
+   "Santo Domingo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Islamabad.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1083",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la capital de Bangladés?",
+  "opciones": [
+   "Daca",
+   "San Salvador",
+   "Vilna",
+   "Dakar"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Daca.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1084",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la capital de Nepal?",
+  "opciones": [
+   "Katmandú",
+   "Damasco",
+   "Ciudad de Guatemala",
+   "Santiago"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Katmandú.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1085",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la capital de Mongolia?",
+  "opciones": [
+   "Ulán Bator",
+   "San Salvador",
+   "París",
+   "Nicosia"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Ulán Bator.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1086",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la capital de Camboya?",
+  "opciones": [
+   "Nom Pen",
+   "Lima",
+   "Manila",
+   "La Habana"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Nom Pen.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1087",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la capital de Laos?",
+  "opciones": [
+   "Viena",
+   "Helsinki",
+   "Bratislava",
+   "Vientián"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Vientián.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1088",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la capital de Catar?",
+  "opciones": [
+   "Ottawa",
+   "Doha",
+   "La Habana",
+   "Beirut"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Doha.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1089",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la capital de Omán?",
+  "opciones": [
+   "Mascate",
+   "Doha",
+   "Helsinki",
+   "Ottawa"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Mascate.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1090",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la capital de Yemen?",
+  "opciones": [
+   "Riad",
+   "Seúl",
+   "Saná",
+   "Wellington"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Saná.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1091",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la capital de Uzbekistán?",
+  "opciones": [
+   "Kiev",
+   "Puerto Príncipe",
+   "Ereván",
+   "Taskent"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Taskent.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1092",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la capital de Azerbaiyán?",
+  "opciones": [
+   "Ciudad de Panamá",
+   "Bogotá",
+   "Bakú",
+   "Varsovia"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Bakú.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1093",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la capital de Armenia?",
+  "opciones": [
+   "Londres",
+   "Lisboa",
+   "Ereván",
+   "París"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Ereván.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1094",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la capital de Georgia?",
+  "opciones": [
+   "Ereván",
+   "Liubliana",
+   "Ciudad de Panamá",
+   "Tiflis"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Tiflis.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1095",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la capital de Zambia?",
+  "opciones": [
+   "Lusaka",
+   "Hanói",
+   "Ciudad de Panamá",
+   "Yakarta"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Lusaka.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1096",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la capital de Zimbabue?",
+  "opciones": [
+   "Moscú",
+   "Ciudad de Panamá",
+   "Liubliana",
+   "Harare"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Harare.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1097",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la capital de Uganda?",
+  "opciones": [
+   "La Habana",
+   "Puerto Príncipe",
+   "Estocolmo",
+   "Kampala"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Kampala.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1098",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la capital de Ruanda?",
+  "opciones": [
+   "Ulán Bator",
+   "Kigali",
+   "Belgrado",
+   "Kingston"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Kigali.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1099",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la capital de Namibia?",
+  "opciones": [
+   "Wellington",
+   "Windhoek",
+   "Varsovia",
+   "San José"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Windhoek.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-1100",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la capital de Surinam?",
+  "opciones": [
+   "Nueva Delhi",
+   "Zagreb",
+   "Paramaribo",
+   "Buenos Aires"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Paramaribo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2001",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Belice?",
+  "opciones": [
+   "Asia",
+   "Europa",
+   "África",
+   "América"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es América.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2002",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Andorra?",
+  "opciones": [
+   "África",
+   "Europa",
+   "Asia",
+   "Oceanía"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Europa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2003",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Bután?",
+  "opciones": [
+   "América",
+   "África",
+   "Asia",
+   "Oceanía"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Asia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2004",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Botsuana?",
+  "opciones": [
+   "América",
+   "Oceanía",
+   "Asia",
+   "África"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es África.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2005",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Fiyi?",
+  "opciones": [
+   "Asia",
+   "Oceanía",
+   "Europa",
+   "América"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Oceanía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2006",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Bahamas?",
+  "opciones": [
+   "Europa",
+   "América",
+   "Oceanía",
+   "África"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es América.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2007",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Mónaco?",
+  "opciones": [
+   "América",
+   "Asia",
+   "Europa",
+   "África"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Europa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2008",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Nepal?",
+  "opciones": [
+   "Asia",
+   "África",
+   "América",
+   "Oceanía"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Asia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2009",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Namibia?",
+  "opciones": [
+   "Europa",
+   "Oceanía",
+   "América",
+   "África"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es África.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2010",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Samoa?",
+  "opciones": [
+   "África",
+   "Oceanía",
+   "Europa",
+   "América"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Oceanía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2011",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Barbados?",
+  "opciones": [
+   "Asia",
+   "Oceanía",
+   "África",
+   "América"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es América.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2012",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado San Marino?",
+  "opciones": [
+   "Asia",
+   "Oceanía",
+   "Europa",
+   "África"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Europa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2013",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Laos?",
+  "opciones": [
+   "Oceanía",
+   "Asia",
+   "África",
+   "América"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Asia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2014",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Lesoto?",
+  "opciones": [
+   "África",
+   "América",
+   "Oceanía",
+   "Asia"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es África.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2015",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Tonga?",
+  "opciones": [
+   "África",
+   "Europa",
+   "Oceanía",
+   "Asia"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Oceanía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2016",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Trinidad y Tobago?",
+  "opciones": [
+   "Asia",
+   "América",
+   "Oceanía",
+   "Europa"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es América.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2017",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Liechtenstein?",
+  "opciones": [
+   "América",
+   "Europa",
+   "Oceanía",
+   "Asia"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Europa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2018",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Camboya?",
+  "opciones": [
+   "América",
+   "África",
+   "Asia",
+   "Europa"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Asia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2019",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Esuatini?",
+  "opciones": [
+   "Europa",
+   "América",
+   "África",
+   "Oceanía"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es África.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2020",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Vanuatu?",
+  "opciones": [
+   "América",
+   "Oceanía",
+   "África",
+   "Asia"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Oceanía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2021",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Granada?",
+  "opciones": [
+   "Europa",
+   "Asia",
+   "Oceanía",
+   "América"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es América.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2022",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Luxemburgo?",
+  "opciones": [
+   "América",
+   "Oceanía",
+   "África",
+   "Europa"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Europa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2023",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Myanmar?",
+  "opciones": [
+   "Europa",
+   "Asia",
+   "África",
+   "Oceanía"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Asia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2024",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Malaui?",
+  "opciones": [
+   "Oceanía",
+   "Europa",
+   "África",
+   "Asia"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es África.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2025",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Kiribati?",
+  "opciones": [
+   "Asia",
+   "Oceanía",
+   "África",
+   "América"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Oceanía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2026",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Dominica?",
+  "opciones": [
+   "Europa",
+   "África",
+   "América",
+   "Oceanía"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es América.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2027",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Moldavia?",
+  "opciones": [
+   "Oceanía",
+   "África",
+   "Europa",
+   "América"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Europa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2028",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Mongolia?",
+  "opciones": [
+   "Oceanía",
+   "África",
+   "América",
+   "Asia"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Asia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2029",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Zambia?",
+  "opciones": [
+   "África",
+   "América",
+   "Asia",
+   "Europa"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es África.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2030",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Tuvalu?",
+  "opciones": [
+   "Asia",
+   "Oceanía",
+   "América",
+   "África"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Oceanía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2031",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Santa Lucía?",
+  "opciones": [
+   "América",
+   "Europa",
+   "Oceanía",
+   "Asia"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es América.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2032",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Montenegro?",
+  "opciones": [
+   "América",
+   "África",
+   "Oceanía",
+   "Europa"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Europa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2033",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Sri Lanka?",
+  "opciones": [
+   "Asia",
+   "África",
+   "América",
+   "Europa"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Asia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2034",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Zimbabue?",
+  "opciones": [
+   "Europa",
+   "Asia",
+   "América",
+   "África"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es África.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2035",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra el país llamado Nauru?",
+  "opciones": [
+   "Oceanía",
+   "Europa",
+   "África",
+   "Asia"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Oceanía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2036",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra el país llamado Antigua y Barbuda?",
+  "opciones": [
+   "África",
+   "Europa",
+   "América",
+   "Asia"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es América.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2037",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra el país llamado Macedonia del Norte?",
+  "opciones": [
+   "América",
+   "Asia",
+   "Oceanía",
+   "Europa"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Europa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2038",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra el país llamado Maldivas?",
+  "opciones": [
+   "América",
+   "África",
+   "Asia",
+   "Europa"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Asia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2039",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra el país llamado Ruanda?",
+  "opciones": [
+   "África",
+   "Europa",
+   "Oceanía",
+   "Asia"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es África.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2040",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra el país llamado Palaos?",
+  "opciones": [
+   "Asia",
+   "Oceanía",
+   "América",
+   "Europa"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Oceanía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2041",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra el país llamado Surinam?",
+  "opciones": [
+   "Asia",
+   "Oceanía",
+   "África",
+   "América"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es América.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2042",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra el país llamado Bosnia y Herzegovina?",
+  "opciones": [
+   "Oceanía",
+   "América",
+   "África",
+   "Europa"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Europa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2043",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra el país llamado Brunéi?",
+  "opciones": [
+   "América",
+   "Asia",
+   "Europa",
+   "Oceanía"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Asia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2044",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra el país llamado Burundi?",
+  "opciones": [
+   "África",
+   "Asia",
+   "Europa",
+   "Oceanía"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es África.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2045",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra el país llamado Islas Marshall?",
+  "opciones": [
+   "Oceanía",
+   "África",
+   "Europa",
+   "América"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Oceanía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2046",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra el país llamado Guyana?",
+  "opciones": [
+   "Europa",
+   "Asia",
+   "África",
+   "América"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es América.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2047",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra el país llamado Eslovenia?",
+  "opciones": [
+   "África",
+   "Asia",
+   "Europa",
+   "Oceanía"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Europa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2048",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra el país llamado Kirguistán?",
+  "opciones": [
+   "Asia",
+   "África",
+   "Oceanía",
+   "América"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Asia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2049",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra el país llamado Yibuti?",
+  "opciones": [
+   "Europa",
+   "Oceanía",
+   "África",
+   "Asia"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es África.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2050",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra el país llamado Islas Salomón?",
+  "opciones": [
+   "América",
+   "Europa",
+   "Asia",
+   "Oceanía"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Oceanía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2051",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra el país llamado Bolivia?",
+  "opciones": [
+   "América",
+   "Oceanía",
+   "Asia",
+   "África"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es América.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2052",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra el país llamado Letonia?",
+  "opciones": [
+   "América",
+   "Oceanía",
+   "África",
+   "Europa"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Europa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2053",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra el país llamado Tayikistán?",
+  "opciones": [
+   "África",
+   "América",
+   "Asia",
+   "Europa"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Asia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2054",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra el país llamado Eritrea?",
+  "opciones": [
+   "Asia",
+   "Europa",
+   "Oceanía",
+   "África"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es África.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2055",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra el país llamado Micronesia?",
+  "opciones": [
+   "Oceanía",
+   "Asia",
+   "África",
+   "América"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Oceanía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2056",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra el país llamado Uruguay?",
+  "opciones": [
+   "Asia",
+   "América",
+   "Oceanía",
+   "Europa"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es América.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2057",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra el país llamado Lituania?",
+  "opciones": [
+   "Europa",
+   "América",
+   "Oceanía",
+   "Asia"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Europa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2058",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra el país llamado Turkmenistán?",
+  "opciones": [
+   "Asia",
+   "América",
+   "África",
+   "Europa"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Asia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2059",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra el país llamado Somalia?",
+  "opciones": [
+   "África",
+   "Europa",
+   "Oceanía",
+   "América"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es África.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2060",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra el país llamado Nueva Zelanda?",
+  "opciones": [
+   "América",
+   "África",
+   "Asia",
+   "Oceanía"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Oceanía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2061",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra el país llamado Honduras?",
+  "opciones": [
+   "Europa",
+   "África",
+   "Asia",
+   "América"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es América.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2062",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra el país llamado Estonia?",
+  "opciones": [
+   "África",
+   "América",
+   "Oceanía",
+   "Europa"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Europa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2063",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra el país llamado Uzbekistán?",
+  "opciones": [
+   "Europa",
+   "Oceanía",
+   "Asia",
+   "África"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Asia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2064",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra el país llamado Sudán?",
+  "opciones": [
+   "Europa",
+   "Oceanía",
+   "África",
+   "América"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es África.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2065",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra el país llamado Australia?",
+  "opciones": [
+   "África",
+   "América",
+   "Asia",
+   "Oceanía"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Oceanía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2066",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra el país llamado Jamaica?",
+  "opciones": [
+   "Oceanía",
+   "Europa",
+   "Asia",
+   "América"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es América.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2067",
+  "categoria": "Geografía",
+  "dificultad": "medio",
+  "pregunta": "¿En qué continente se encuentra el país llamado Islandia?",
+  "opciones": [
+   "Europa",
+   "América",
+   "Asia",
+   "África"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Europa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2068",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Omán?",
+  "opciones": [
+   "Asia",
+   "Europa",
+   "Oceanía",
+   "América"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Asia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2069",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Chad?",
+  "opciones": [
+   "Asia",
+   "Oceanía",
+   "África",
+   "Europa"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es África.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2070",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Papúa Nueva Guinea?",
+  "opciones": [
+   "África",
+   "Asia",
+   "Oceanía",
+   "Europa"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Oceanía.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2071",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Haití?",
+  "opciones": [
+   "Oceanía",
+   "Asia",
+   "Europa",
+   "América"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es América.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2072",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Malta?",
+  "opciones": [
+   "Asia",
+   "África",
+   "Europa",
+   "América"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Europa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2073",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Catar?",
+  "opciones": [
+   "América",
+   "Europa",
+   "Asia",
+   "Oceanía"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Asia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2074",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Níger?",
+  "opciones": [
+   "África",
+   "Oceanía",
+   "Europa",
+   "Asia"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es África.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2075",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Paraguay?",
+  "opciones": [
+   "Europa",
+   "Oceanía",
+   "África",
+   "América"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es América.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2076",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Albania?",
+  "opciones": [
+   "África",
+   "Asia",
+   "Europa",
+   "Oceanía"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Europa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2077",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Baréin?",
+  "opciones": [
+   "Oceanía",
+   "Europa",
+   "África",
+   "Asia"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Asia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2078",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Malí?",
+  "opciones": [
+   "América",
+   "África",
+   "Europa",
+   "Asia"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es África.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2079",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Nicaragua?",
+  "opciones": [
+   "Oceanía",
+   "América",
+   "Europa",
+   "África"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es América.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2080",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Eslovaquia?",
+  "opciones": [
+   "África",
+   "Asia",
+   "Europa",
+   "América"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Europa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2081",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Kuwait?",
+  "opciones": [
+   "Oceanía",
+   "Europa",
+   "África",
+   "Asia"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Asia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2082",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Mauritania?",
+  "opciones": [
+   "Asia",
+   "Europa",
+   "Oceanía",
+   "África"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es África.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2083",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Ecuador?",
+  "opciones": [
+   "Asia",
+   "África",
+   "Oceanía",
+   "América"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es América.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2084",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Bélgica?",
+  "opciones": [
+   "Oceanía",
+   "Europa",
+   "América",
+   "África"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Europa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2085",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Yemen?",
+  "opciones": [
+   "Asia",
+   "Europa",
+   "América",
+   "África"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Asia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2086",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Burkina Faso?",
+  "opciones": [
+   "América",
+   "Europa",
+   "Oceanía",
+   "África"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es África.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2087",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Croacia?",
+  "opciones": [
+   "Europa",
+   "América",
+   "Asia",
+   "Oceanía"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Europa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2088",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Jordania?",
+  "opciones": [
+   "América",
+   "Asia",
+   "Europa",
+   "Oceanía"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Asia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2089",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Benín?",
+  "opciones": [
+   "África",
+   "Oceanía",
+   "Europa",
+   "América"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es África.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2090",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Serbia?",
+  "opciones": [
+   "Oceanía",
+   "África",
+   "Europa",
+   "América"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Europa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2091",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Bangladés?",
+  "opciones": [
+   "Asia",
+   "África",
+   "América",
+   "Europa"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Asia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2092",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Togo?",
+  "opciones": [
+   "Europa",
+   "Asia",
+   "América",
+   "África"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es África.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2093",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Singapur?",
+  "opciones": [
+   "América",
+   "África",
+   "Asia",
+   "Europa"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Asia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2094",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Gabón?",
+  "opciones": [
+   "Oceanía",
+   "Europa",
+   "América",
+   "África"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es África.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2095",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Vietnam?",
+  "opciones": [
+   "América",
+   "Asia",
+   "Oceanía",
+   "Europa"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Asia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2096",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Camerún?",
+  "opciones": [
+   "Europa",
+   "Asia",
+   "Oceanía",
+   "África"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es África.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2097",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Filipinas?",
+  "opciones": [
+   "África",
+   "Europa",
+   "Asia",
+   "América"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Asia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2098",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Gambia?",
+  "opciones": [
+   "Oceanía",
+   "América",
+   "África",
+   "Asia"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es África.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2099",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Sierra Leona?",
+  "opciones": [
+   "Asia",
+   "América",
+   "África",
+   "Europa"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es África.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-2100",
+  "categoria": "Geografía",
+  "dificultad": "dificil",
+  "pregunta": "¿En qué continente se encuentra el país llamado Liberia?",
+  "opciones": [
+   "América",
+   "Oceanía",
+   "África",
+   "Europa"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es África.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-3001",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué continente está Cuba?",
+  "opciones": [
+   "Sur",
+   "América",
+   "Italia",
+   "Antártida"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es América.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-3003",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿En qué país está la ciudad de Santiago de Cuba?",
+  "opciones": [
+   "Antártida",
+   "Caribe",
+   "Cuba",
+   "Italia"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Cuba.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-3004",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué mar baña la costa sur de Cuba?",
+  "opciones": [
+   "Cuba",
+   "Ibérica",
+   "Antártida",
+   "Caribe"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Caribe.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-3005",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cómo se llama la representación esférica de la Tierra?",
+  "opciones": [
+   "Cuba",
+   "Antártida",
+   "África",
+   "Globo terráqueo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Globo terráqueo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-3007",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el punto cardinal opuesto al norte?",
+  "opciones": [
+   "África",
+   "Italia",
+   "Caribe",
+   "Sur"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Sur.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-3008",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué país tiene forma de bota?",
+  "opciones": [
+   "Italia",
+   "Cuba",
+   "Ibérica",
+   "Caribe"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Italia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-3009",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué continente está casi totalmente cubierto de hielo en el sur?",
+  "opciones": [
+   "Italia",
+   "América",
+   "Cuba",
+   "Antártida"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Antártida.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GEO-3010",
+  "categoria": "Geografía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué península comparten España y Portugal?",
+  "opciones": [
+   "Sur",
+   "América",
+   "Ibérica",
+   "Cuba"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Ibérica.",
+  "imagen": null,
+  "fuente": ""
+ }
+]

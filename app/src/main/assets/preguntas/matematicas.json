@@ -1,0 +1,3410 @@
+[
+ {
+  "id": "MAT-0001",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 7 × 8?",
+  "opciones": [
+   "54",
+   "56",
+   "64",
+   "58"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "Siete por ocho es cincuenta y seis.",
+  "imagen": null,
+  "fuente": "Aritmética básica"
+ },
+ {
+  "id": "MAT-0002",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la raíz cuadrada principal de 144?",
+  "opciones": [
+   "10",
+   "11",
+   "12",
+   "14"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "12 × 12 = 144.",
+  "imagen": null,
+  "fuente": "Aritmética"
+ },
+ {
+  "id": "MAT-0003",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la suma de los ángulos interiores de un triángulo euclidiano?",
+  "opciones": [
+   "90°",
+   "180°",
+   "270°",
+   "360°"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "En geometría euclidiana suman 180 grados.",
+  "imagen": null,
+  "fuente": "Geometría euclidiana"
+ },
+ {
+  "id": "MAT-1001",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 45 + 18?",
+  "opciones": [
+   "63",
+   "73",
+   "62",
+   "65"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 63.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1002",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 61 + 45?",
+  "opciones": [
+   "105",
+   "116",
+   "106",
+   "108"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 106.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1003",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 46 + 37?",
+  "opciones": [
+   "84",
+   "83",
+   "93",
+   "85"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 83.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1004",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 52 + 51?",
+  "opciones": [
+   "104",
+   "105",
+   "103",
+   "102"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 103.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1005",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 34 + 19?",
+  "opciones": [
+   "55",
+   "51",
+   "53",
+   "54"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 53.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1006",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 51 + 60?",
+  "opciones": [
+   "111",
+   "110",
+   "101",
+   "109"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 111.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1007",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 44 + 58?",
+  "opciones": [
+   "92",
+   "104",
+   "112",
+   "102"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 102.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1008",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 41 + 37?",
+  "opciones": [
+   "77",
+   "68",
+   "79",
+   "78"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 78.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1009",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 24 + 16?",
+  "opciones": [
+   "40",
+   "39",
+   "30",
+   "41"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 40.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1010",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 49 + 28?",
+  "opciones": [
+   "78",
+   "76",
+   "87",
+   "77"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 77.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1011",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 45 + 40?",
+  "opciones": [
+   "86",
+   "75",
+   "84",
+   "85"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 85.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1012",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 31 + 37?",
+  "opciones": [
+   "66",
+   "58",
+   "78",
+   "68"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 68.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1013",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 39 + 34?",
+  "opciones": [
+   "72",
+   "73",
+   "71",
+   "75"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 73.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1014",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 50 + 27?",
+  "opciones": [
+   "76",
+   "78",
+   "79",
+   "77"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 77.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1015",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 69 + 28?",
+  "opciones": [
+   "107",
+   "96",
+   "98",
+   "97"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 97.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1016",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 39 + 56?",
+  "opciones": [
+   "97",
+   "96",
+   "105",
+   "95"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 95.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1017",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 32 + 15?",
+  "opciones": [
+   "57",
+   "45",
+   "47",
+   "49"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 47.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1018",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 42 + 57?",
+  "opciones": [
+   "89",
+   "98",
+   "109",
+   "99"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 99.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1019",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 38 + 41?",
+  "opciones": [
+   "79",
+   "80",
+   "69",
+   "77"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 79.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1020",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 30 + 16?",
+  "opciones": [
+   "47",
+   "48",
+   "46",
+   "36"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 46.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1021",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 66 + 24?",
+  "opciones": [
+   "92",
+   "89",
+   "90",
+   "91"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 90.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1022",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 35 + 52?",
+  "opciones": [
+   "77",
+   "87",
+   "89",
+   "88"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 87.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1023",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 75 + 58?",
+  "opciones": [
+   "135",
+   "133",
+   "132",
+   "123"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 133.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1024",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 45 + 41?",
+  "opciones": [
+   "76",
+   "96",
+   "86",
+   "84"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 86.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1025",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 78 + 52?",
+  "opciones": [
+   "140",
+   "130",
+   "120",
+   "131"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 130.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1026",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 78 + 39?",
+  "opciones": [
+   "116",
+   "117",
+   "119",
+   "118"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 117.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1027",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 62 + 18?",
+  "opciones": [
+   "81",
+   "80",
+   "82",
+   "70"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 80.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1028",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 47 + 35?",
+  "opciones": [
+   "92",
+   "84",
+   "80",
+   "82"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 82.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1029",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 72 + 27?",
+  "opciones": [
+   "101",
+   "100",
+   "98",
+   "99"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 99.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1030",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 71 + 51?",
+  "opciones": [
+   "122",
+   "124",
+   "121",
+   "120"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 122.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1031",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 72 + 17?",
+  "opciones": [
+   "89",
+   "91",
+   "79",
+   "88"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 89.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1032",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 45 + 45?",
+  "opciones": [
+   "91",
+   "89",
+   "100",
+   "90"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 90.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1033",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 91 + 17?",
+  "opciones": [
+   "106",
+   "107",
+   "110",
+   "108"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 108.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1034",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 61 + 56?",
+  "opciones": [
+   "127",
+   "118",
+   "115",
+   "117"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 117.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1035",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 3 × 11?",
+  "opciones": [
+   "43",
+   "32",
+   "31",
+   "33"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 33.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1036",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 4 × 11?",
+  "opciones": [
+   "46",
+   "34",
+   "44",
+   "45"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 44.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1037",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 5 × 11?",
+  "opciones": [
+   "55",
+   "53",
+   "65",
+   "57"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 55.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1038",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 6 × 12?",
+  "opciones": [
+   "74",
+   "72",
+   "71",
+   "73"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 72.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1039",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 7 × 12?",
+  "opciones": [
+   "83",
+   "86",
+   "84",
+   "85"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 84.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1040",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 8 × 12?",
+  "opciones": [
+   "96",
+   "94",
+   "106",
+   "97"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 96.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1041",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 9 × 13?",
+  "opciones": [
+   "116",
+   "117",
+   "118",
+   "119"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 117.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1042",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 10 × 13?",
+  "opciones": [
+   "128",
+   "140",
+   "129",
+   "130"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 130.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1043",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 11 × 13?",
+  "opciones": [
+   "144",
+   "145",
+   "141",
+   "143"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 143.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1044",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 12 × 14?",
+  "opciones": [
+   "168",
+   "166",
+   "170",
+   "158"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 168.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1045",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 3 × 14?",
+  "opciones": [
+   "44",
+   "40",
+   "41",
+   "42"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 42.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1046",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 4 × 14?",
+  "opciones": [
+   "54",
+   "56",
+   "55",
+   "66"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 56.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1047",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 5 × 15?",
+  "opciones": [
+   "85",
+   "77",
+   "76",
+   "75"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 75.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1048",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 6 × 15?",
+  "opciones": [
+   "89",
+   "80",
+   "88",
+   "90"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 90.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1049",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 7 × 15?",
+  "opciones": [
+   "104",
+   "103",
+   "105",
+   "115"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 105.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1050",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 8 × 16?",
+  "opciones": [
+   "138",
+   "118",
+   "130",
+   "128"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 128.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1051",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 9 × 16?",
+  "opciones": [
+   "134",
+   "142",
+   "144",
+   "146"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 144.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1052",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 10 × 16?",
+  "opciones": [
+   "158",
+   "162",
+   "160",
+   "170"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 160.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1053",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 11 × 17?",
+  "opciones": [
+   "186",
+   "189",
+   "197",
+   "187"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 187.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1054",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 12 × 17?",
+  "opciones": [
+   "203",
+   "205",
+   "204",
+   "194"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 204.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1055",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 3 × 17?",
+  "opciones": [
+   "51",
+   "41",
+   "49",
+   "50"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 51.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1056",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 4 × 18?",
+  "opciones": [
+   "70",
+   "62",
+   "71",
+   "72"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 72.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1057",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 5 × 18?",
+  "opciones": [
+   "100",
+   "90",
+   "92",
+   "89"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 90.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1058",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 6 × 18?",
+  "opciones": [
+   "108",
+   "109",
+   "118",
+   "110"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 108.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1059",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 7 × 19?",
+  "opciones": [
+   "123",
+   "133",
+   "143",
+   "132"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 133.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1060",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 8 × 19?",
+  "opciones": [
+   "150",
+   "152",
+   "151",
+   "142"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 152.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1061",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 9 × 19?",
+  "opciones": [
+   "169",
+   "161",
+   "170",
+   "171"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 171.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1062",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 10 × 20?",
+  "opciones": [
+   "190",
+   "200",
+   "202",
+   "199"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 200.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1063",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 11 × 20?",
+  "opciones": [
+   "220",
+   "230",
+   "219",
+   "210"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 220.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1064",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 12 × 20?",
+  "opciones": [
+   "238",
+   "239",
+   "240",
+   "250"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 240.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1065",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 3 × 21?",
+  "opciones": [
+   "63",
+   "65",
+   "62",
+   "53"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 63.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1066",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 4 × 21?",
+  "opciones": [
+   "94",
+   "84",
+   "82",
+   "74"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 84.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1067",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 5 × 21?",
+  "opciones": [
+   "103",
+   "106",
+   "105",
+   "104"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 105.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1068",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuánto es 12 × 3 − 5?",
+  "opciones": [
+   "31",
+   "21",
+   "33",
+   "30"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 31.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1069",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuánto es 13 × 4 − 6?",
+  "opciones": [
+   "46",
+   "48",
+   "36",
+   "45"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 46.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1070",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuánto es 14 × 5 − 7?",
+  "opciones": [
+   "61",
+   "53",
+   "63",
+   "62"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 63.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1071",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuánto es 15 × 6 − 8?",
+  "opciones": [
+   "81",
+   "84",
+   "83",
+   "82"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 82.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1072",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuánto es 16 × 7 − 9?",
+  "opciones": [
+   "93",
+   "105",
+   "104",
+   "103"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 103.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1073",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuánto es 17 × 8 − 10?",
+  "opciones": [
+   "126",
+   "127",
+   "136",
+   "128"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 126.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1074",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuánto es 18 × 9 − 11?",
+  "opciones": [
+   "161",
+   "149",
+   "150",
+   "151"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 151.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1075",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuánto es 19 × 3 − 12?",
+  "opciones": [
+   "43",
+   "35",
+   "45",
+   "47"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 45.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1076",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuánto es 20 × 4 − 13?",
+  "opciones": [
+   "69",
+   "77",
+   "57",
+   "67"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 67.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1077",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuánto es 21 × 5 − 14?",
+  "opciones": [
+   "91",
+   "93",
+   "89",
+   "101"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 91.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1078",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuánto es 22 × 6 − 15?",
+  "opciones": [
+   "107",
+   "118",
+   "117",
+   "116"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 117.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1079",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuánto es 23 × 7 − 16?",
+  "opciones": [
+   "147",
+   "155",
+   "145",
+   "144"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 145.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1080",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuánto es 24 × 8 − 17?",
+  "opciones": [
+   "175",
+   "176",
+   "177",
+   "174"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 175.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1081",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuánto es 25 × 9 − 18?",
+  "opciones": [
+   "207",
+   "197",
+   "208",
+   "205"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 207.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1082",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuánto es 26 × 3 − 19?",
+  "opciones": [
+   "69",
+   "59",
+   "58",
+   "49"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 59.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1083",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuánto es 27 × 4 − 20?",
+  "opciones": [
+   "98",
+   "87",
+   "90",
+   "88"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 88.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1084",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuánto es 28 × 5 − 21?",
+  "opciones": [
+   "129",
+   "109",
+   "119",
+   "121"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 119.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1085",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuánto es 29 × 6 − 22?",
+  "opciones": [
+   "152",
+   "151",
+   "153",
+   "154"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 152.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1086",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuánto es 30 × 7 − 23?",
+  "opciones": [
+   "189",
+   "197",
+   "185",
+   "187"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 187.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1087",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuánto es 31 × 8 − 24?",
+  "opciones": [
+   "224",
+   "222",
+   "226",
+   "214"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 224.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1088",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuánto es 32 × 9 − 25?",
+  "opciones": [
+   "264",
+   "273",
+   "261",
+   "263"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 263.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1089",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuánto es 33 × 3 − 26?",
+  "opciones": [
+   "72",
+   "75",
+   "73",
+   "83"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 73.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1090",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuánto es 34 × 4 − 27?",
+  "opciones": [
+   "107",
+   "110",
+   "109",
+   "119"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 109.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1091",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuánto es 35 × 5 − 28?",
+  "opciones": [
+   "137",
+   "157",
+   "147",
+   "148"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 147.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1092",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuánto es 36 × 6 − 29?",
+  "opciones": [
+   "189",
+   "186",
+   "187",
+   "185"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 187.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1093",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuánto es 37 × 7 − 30?",
+  "opciones": [
+   "231",
+   "228",
+   "219",
+   "229"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 229.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1094",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuánto es 38 × 8 − 31?",
+  "opciones": [
+   "263",
+   "275",
+   "273",
+   "271"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 273.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1095",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuánto es 39 × 9 − 32?",
+  "opciones": [
+   "321",
+   "320",
+   "309",
+   "319"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 319.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1096",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuánto es 40 × 3 − 33?",
+  "opciones": [
+   "87",
+   "88",
+   "97",
+   "77"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 87.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1097",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuánto es 41 × 4 − 34?",
+  "opciones": [
+   "129",
+   "132",
+   "130",
+   "131"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 130.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1098",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuánto es 42 × 5 − 35?",
+  "opciones": [
+   "176",
+   "174",
+   "175",
+   "177"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 175.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1099",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuánto es 43 × 6 − 36?",
+  "opciones": [
+   "223",
+   "222",
+   "212",
+   "224"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 222.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-1100",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuánto es 44 × 7 − 37?",
+  "opciones": [
+   "281",
+   "261",
+   "272",
+   "271"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 271.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2001",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es el 10 % de 40?",
+  "opciones": [
+   "4",
+   "2",
+   "6",
+   "1"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 4.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2002",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es el 50 % de 60?",
+  "opciones": [
+   "30",
+   "20",
+   "31",
+   "29"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 30.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2003",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es el 25 % de 80?",
+  "opciones": [
+   "19",
+   "30",
+   "20",
+   "22"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 20.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2004",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es el 20 % de 100?",
+  "opciones": [
+   "23",
+   "20",
+   "30",
+   "17"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 20.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2005",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es el 5 % de 120?",
+  "opciones": [
+   "16",
+   "3",
+   "6",
+   "7"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 6.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2006",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es el 10 % de 140?",
+  "opciones": [
+   "13",
+   "17",
+   "14",
+   "15"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 14.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2007",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es el 50 % de 160?",
+  "opciones": [
+   "80",
+   "70",
+   "79",
+   "82"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 80.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2008",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es el 25 % de 180?",
+  "opciones": [
+   "42",
+   "46",
+   "47",
+   "45"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 45.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2009",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es el 20 % de 200?",
+  "opciones": [
+   "37",
+   "40",
+   "30",
+   "38"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 40.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2010",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es el 5 % de 220?",
+  "opciones": [
+   "11",
+   "13",
+   "21",
+   "1"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 11.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2011",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es el 10 % de 240?",
+  "opciones": [
+   "23",
+   "24",
+   "14",
+   "26"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 24.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2012",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es el 50 % de 260?",
+  "opciones": [
+   "132",
+   "129",
+   "140",
+   "130"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 130.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2013",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es el 25 % de 280?",
+  "opciones": [
+   "67",
+   "71",
+   "60",
+   "70"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 70.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2014",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es el 20 % de 300?",
+  "opciones": [
+   "59",
+   "70",
+   "60",
+   "61"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 60.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2015",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es el 5 % de 320?",
+  "opciones": [
+   "15",
+   "13",
+   "16",
+   "14"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 16.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2016",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es el 10 % de 340?",
+  "opciones": [
+   "44",
+   "37",
+   "33",
+   "34"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 34.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2017",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es el 50 % de 360?",
+  "opciones": [
+   "180",
+   "170",
+   "179",
+   "181"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 180.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2018",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es el 25 % de 380?",
+  "opciones": [
+   "105",
+   "97",
+   "95",
+   "92"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 95.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2019",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es el 20 % de 400?",
+  "opciones": [
+   "81",
+   "70",
+   "80",
+   "82"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 80.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2020",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es el 5 % de 420?",
+  "opciones": [
+   "23",
+   "21",
+   "24",
+   "31"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 21.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2021",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es el 10 % de 440?",
+  "opciones": [
+   "47",
+   "45",
+   "44",
+   "46"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 44.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2022",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es el 50 % de 460?",
+  "opciones": [
+   "229",
+   "228",
+   "230",
+   "233"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 230.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2023",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es el 25 % de 480?",
+  "opciones": [
+   "120",
+   "130",
+   "123",
+   "121"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 120.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2024",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es el 20 % de 500?",
+  "opciones": [
+   "101",
+   "103",
+   "100",
+   "90"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 100.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2025",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es el 5 % de 520?",
+  "opciones": [
+   "26",
+   "36",
+   "23",
+   "28"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 26.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2026",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 36 ÷ 3?",
+  "opciones": [
+   "15",
+   "12",
+   "14",
+   "11"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 12.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2027",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 52 ÷ 4?",
+  "opciones": [
+   "13",
+   "23",
+   "11",
+   "14"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 13.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2028",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 70 ÷ 5?",
+  "opciones": [
+   "14",
+   "13",
+   "16",
+   "4"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 14.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2029",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 90 ÷ 6?",
+  "opciones": [
+   "18",
+   "25",
+   "12",
+   "15"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 15.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2030",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 112 ÷ 7?",
+  "opciones": [
+   "16",
+   "19",
+   "15",
+   "14"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 16.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2031",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 136 ÷ 8?",
+  "opciones": [
+   "27",
+   "17",
+   "7",
+   "16"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 17.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2032",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 162 ÷ 9?",
+  "opciones": [
+   "18",
+   "19",
+   "20",
+   "28"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 18.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2033",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 190 ÷ 10?",
+  "opciones": [
+   "16",
+   "19",
+   "21",
+   "22"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 19.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2034",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 220 ÷ 11?",
+  "opciones": [
+   "18",
+   "20",
+   "17",
+   "21"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 20.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2035",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 63 ÷ 3?",
+  "opciones": [
+   "11",
+   "21",
+   "24",
+   "18"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 21.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2036",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 88 ÷ 4?",
+  "opciones": [
+   "22",
+   "21",
+   "23",
+   "32"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 22.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2037",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 115 ÷ 5?",
+  "opciones": [
+   "24",
+   "26",
+   "23",
+   "25"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 23.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2038",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 144 ÷ 6?",
+  "opciones": [
+   "24",
+   "22",
+   "23",
+   "26"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 24.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2039",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 175 ÷ 7?",
+  "opciones": [
+   "24",
+   "27",
+   "25",
+   "15"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 25.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2040",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 208 ÷ 8?",
+  "opciones": [
+   "26",
+   "27",
+   "24",
+   "29"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 26.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2041",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 243 ÷ 9?",
+  "opciones": [
+   "26",
+   "27",
+   "37",
+   "17"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 27.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2042",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 280 ÷ 10?",
+  "opciones": [
+   "38",
+   "31",
+   "26",
+   "28"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 28.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2043",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 319 ÷ 11?",
+  "opciones": [
+   "29",
+   "39",
+   "30",
+   "28"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 29.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2044",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 90 ÷ 3?",
+  "opciones": [
+   "40",
+   "30",
+   "33",
+   "28"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 30.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2045",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 124 ÷ 4?",
+  "opciones": [
+   "21",
+   "31",
+   "29",
+   "34"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 31.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2046",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 160 ÷ 5?",
+  "opciones": [
+   "34",
+   "31",
+   "33",
+   "32"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 32.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2047",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 198 ÷ 6?",
+  "opciones": [
+   "23",
+   "36",
+   "33",
+   "30"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 33.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2048",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 238 ÷ 7?",
+  "opciones": [
+   "34",
+   "37",
+   "32",
+   "35"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 34.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2049",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 280 ÷ 8?",
+  "opciones": [
+   "25",
+   "35",
+   "38",
+   "33"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 35.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2050",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 324 ÷ 9?",
+  "opciones": [
+   "26",
+   "38",
+   "36",
+   "37"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 36.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2051",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 13²?",
+  "opciones": [
+   "169",
+   "166",
+   "159",
+   "172"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 169.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2052",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 14²?",
+  "opciones": [
+   "194",
+   "196",
+   "186",
+   "206"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 196.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2053",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 15²?",
+  "opciones": [
+   "225",
+   "223",
+   "215",
+   "224"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 225.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2054",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 16²?",
+  "opciones": [
+   "266",
+   "259",
+   "254",
+   "256"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 256.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2055",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 17²?",
+  "opciones": [
+   "289",
+   "292",
+   "286",
+   "299"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 289.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2056",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 18²?",
+  "opciones": [
+   "324",
+   "334",
+   "325",
+   "321"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 324.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2057",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 19²?",
+  "opciones": [
+   "362",
+   "361",
+   "364",
+   "363"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 361.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2058",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 20²?",
+  "opciones": [
+   "399",
+   "400",
+   "402",
+   "401"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 400.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2059",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 21²?",
+  "opciones": [
+   "440",
+   "444",
+   "443",
+   "441"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 441.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2060",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 22²?",
+  "opciones": [
+   "481",
+   "482",
+   "474",
+   "484"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 484.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2061",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 23²?",
+  "opciones": [
+   "532",
+   "529",
+   "527",
+   "528"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 529.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2062",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 24²?",
+  "opciones": [
+   "574",
+   "575",
+   "566",
+   "576"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 576.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2063",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuánto es 25²?",
+  "opciones": [
+   "635",
+   "625",
+   "626",
+   "627"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 625.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2064",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la raíz cuadrada de 196?",
+  "opciones": [
+   "15",
+   "13",
+   "14",
+   "24"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 14.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2065",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la raíz cuadrada de 225?",
+  "opciones": [
+   "5",
+   "25",
+   "15",
+   "12"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 15.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2066",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la raíz cuadrada de 256?",
+  "opciones": [
+   "6",
+   "16",
+   "13",
+   "19"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 16.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2067",
+  "categoria": "Matemáticas",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál es la raíz cuadrada de 289?",
+  "opciones": [
+   "19",
+   "16",
+   "15",
+   "17"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 17.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2068",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la raíz cuadrada de 324?",
+  "opciones": [
+   "21",
+   "18",
+   "15",
+   "19"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 18.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2069",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la raíz cuadrada de 361?",
+  "opciones": [
+   "19",
+   "16",
+   "29",
+   "20"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 19.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2070",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la raíz cuadrada de 400?",
+  "opciones": [
+   "22",
+   "20",
+   "10",
+   "19"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 20.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2071",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la raíz cuadrada de 441?",
+  "opciones": [
+   "23",
+   "31",
+   "24",
+   "21"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 21.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2072",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la raíz cuadrada de 484?",
+  "opciones": [
+   "22",
+   "24",
+   "12",
+   "25"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 22.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2073",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la raíz cuadrada de 529?",
+  "opciones": [
+   "24",
+   "20",
+   "23",
+   "26"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 23.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2074",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la raíz cuadrada de 576?",
+  "opciones": [
+   "22",
+   "34",
+   "14",
+   "24"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 24.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2075",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "¿Cuál es la raíz cuadrada de 625?",
+  "opciones": [
+   "22",
+   "25",
+   "23",
+   "28"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 25.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2076",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "Si 2x + 5 = 13, ¿cuánto vale x?",
+  "opciones": [
+   "5",
+   "4",
+   "7",
+   "2"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 4.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2077",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "Si 3x + 7 = 22, ¿cuánto vale x?",
+  "opciones": [
+   "4",
+   "5",
+   "3",
+   "7"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 5.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2078",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "Si 4x + 9 = 33, ¿cuánto vale x?",
+  "opciones": [
+   "6",
+   "8",
+   "3",
+   "16"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 6.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2079",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "Si 5x + 11 = 46, ¿cuánto vale x?",
+  "opciones": [
+   "17",
+   "5",
+   "9",
+   "7"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 7.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2080",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "Si 6x + 13 = 61, ¿cuánto vale x?",
+  "opciones": [
+   "6",
+   "8",
+   "9",
+   "10"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 8.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2081",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "Si 7x + 15 = 78, ¿cuánto vale x?",
+  "opciones": [
+   "10",
+   "6",
+   "11",
+   "9"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 9.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2082",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "Si 8x + 17 = 97, ¿cuánto vale x?",
+  "opciones": [
+   "7",
+   "8",
+   "10",
+   "9"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 10.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2083",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "Si 2x + 19 = 41, ¿cuánto vale x?",
+  "opciones": [
+   "10",
+   "13",
+   "11",
+   "12"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 11.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2084",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "Si 3x + 21 = 57, ¿cuánto vale x?",
+  "opciones": [
+   "13",
+   "12",
+   "9",
+   "15"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 12.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2085",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "Si 4x + 23 = 75, ¿cuánto vale x?",
+  "opciones": [
+   "3",
+   "13",
+   "15",
+   "23"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 13.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2086",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "Si 5x + 25 = 95, ¿cuánto vale x?",
+  "opciones": [
+   "14",
+   "12",
+   "17",
+   "15"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 14.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2087",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "Si 6x + 27 = 117, ¿cuánto vale x?",
+  "opciones": [
+   "13",
+   "5",
+   "15",
+   "25"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 15.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2088",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "Si 7x + 29 = 141, ¿cuánto vale x?",
+  "opciones": [
+   "19",
+   "16",
+   "14",
+   "6"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 16.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2089",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "Si 8x + 31 = 167, ¿cuánto vale x?",
+  "opciones": [
+   "27",
+   "15",
+   "14",
+   "17"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 17.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2090",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "Si 2x + 33 = 69, ¿cuánto vale x?",
+  "opciones": [
+   "17",
+   "18",
+   "28",
+   "16"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 18.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2091",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "Si 3x + 35 = 92, ¿cuánto vale x?",
+  "opciones": [
+   "21",
+   "18",
+   "19",
+   "17"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 19.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2092",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "Si 4x + 37 = 117, ¿cuánto vale x?",
+  "opciones": [
+   "23",
+   "17",
+   "20",
+   "19"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 20.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2093",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "Si 5x + 39 = 144, ¿cuánto vale x?",
+  "opciones": [
+   "24",
+   "23",
+   "21",
+   "31"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 21.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2094",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "Si 6x + 41 = 173, ¿cuánto vale x?",
+  "opciones": [
+   "23",
+   "22",
+   "25",
+   "32"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 22.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2095",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "Si 7x + 43 = 204, ¿cuánto vale x?",
+  "opciones": [
+   "13",
+   "25",
+   "22",
+   "23"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 23.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2096",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "Si 8x + 45 = 237, ¿cuánto vale x?",
+  "opciones": [
+   "34",
+   "21",
+   "24",
+   "14"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 24.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2097",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "Si 2x + 47 = 97, ¿cuánto vale x?",
+  "opciones": [
+   "26",
+   "23",
+   "22",
+   "25"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 25.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2098",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "Si 3x + 49 = 127, ¿cuánto vale x?",
+  "opciones": [
+   "24",
+   "29",
+   "26",
+   "25"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 26.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2099",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "Si 4x + 51 = 159, ¿cuánto vale x?",
+  "opciones": [
+   "28",
+   "30",
+   "25",
+   "27"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 27.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-2100",
+  "categoria": "Matemáticas",
+  "dificultad": "dificil",
+  "pregunta": "Si 5x + 53 = 193, ¿cuánto vale x?",
+  "opciones": [
+   "26",
+   "30",
+   "18",
+   "28"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 28.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-3001",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 5 + 3?",
+  "opciones": [
+   "11",
+   "18",
+   "8",
+   "9"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 8.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-3002",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 10 − 4?",
+  "opciones": [
+   "16",
+   "7",
+   "8",
+   "6"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 6.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-3003",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 2 × 6?",
+  "opciones": [
+   "2",
+   "22",
+   "11",
+   "12"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 12.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-3004",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 20 ÷ 4?",
+  "opciones": [
+   "15",
+   "3",
+   "5",
+   "8"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 5.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-3005",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuántos lados tiene un cuadrado?",
+  "opciones": [
+   "14",
+   "7",
+   "4",
+   "6"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 4.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-3006",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Qué número sigue al 99?",
+  "opciones": [
+   "100",
+   "103",
+   "101",
+   "99"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 100.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-3007",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el doble de 15?",
+  "opciones": [
+   "30",
+   "31",
+   "29",
+   "28"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es 30.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-3008",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es la mitad de 50?",
+  "opciones": [
+   "26",
+   "15",
+   "25",
+   "23"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es 25.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-3009",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuántas unidades hay en una docena?",
+  "opciones": [
+   "10",
+   "15",
+   "22",
+   "12"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es 12.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "MAT-3010",
+  "categoria": "Matemáticas",
+  "dificultad": "facil",
+  "pregunta": "¿Cuánto es 9 × 0?",
+  "opciones": [
+   "10",
+   "0",
+   "2",
+   "1"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es 0.",
+  "imagen": null,
+  "fuente": ""
+ }
+]

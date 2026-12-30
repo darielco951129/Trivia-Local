@@ -1,0 +1,3410 @@
+[
+ {
+  "id": "GAS-0001",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el ingrediente principal del guacamole tradicional?",
+  "opciones": [
+   "Tomate",
+   "Aguacate",
+   "Pepino",
+   "Calabaza"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "El aguacate es la base del guacamole.",
+  "imagen": null,
+  "fuente": "Larousse Gastronomique"
+ },
+ {
+  "id": "GAS-0002",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿De qué país es originaria la paella?",
+  "opciones": [
+   "Italia",
+   "España",
+   "Grecia",
+   "Portugal"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La paella es un plato originario de la Comunidad Valenciana, España.",
+  "imagen": null,
+  "fuente": "Turismo de España"
+ },
+ {
+  "id": "GAS-0003",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué proceso transforma la leche en yogur mediante microorganismos?",
+  "opciones": [
+   "Destilación",
+   "Fermentación láctica",
+   "Caramelización",
+   "Congelación"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "Bacterias lácticas fermentan la lactosa y acidifican la leche.",
+  "imagen": null,
+  "fuente": "FAO"
+ },
+ {
+  "id": "GAS-1001",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: alimento horneado de harina, agua y levadura?",
+  "opciones": [
+   "pan",
+   "ravioli",
+   "albahaca",
+   "pimienta"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es pan.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1002",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: leche fermentada de textura cremosa?",
+  "opciones": [
+   "cuscús",
+   "espagueti",
+   "bechamel",
+   "yogur"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es yogur.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1003",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: alimento sólido obtenido al cuajar la leche?",
+  "opciones": [
+   "sake",
+   "queso",
+   "malanga",
+   "cacao"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es queso.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1004",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: grasa que se obtiene al batir la nata?",
+  "opciones": [
+   "tortilla",
+   "mayonesa",
+   "miel",
+   "mantequilla"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es mantequilla.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1005",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: dulce que elaboran las abejas?",
+  "opciones": [
+   "miel",
+   "vino",
+   "sal",
+   "pimienta"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es miel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1006",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: plato cubano de arroz cocido junto con frijoles?",
+  "opciones": [
+   "coco",
+   "arroz congrí",
+   "sidra",
+   "feta"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es arroz congrí.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1007",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: caldo espeso cubano de viandas y carnes?",
+  "opciones": [
+   "ajiaco",
+   "jengibre",
+   "taco",
+   "crepe"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es ajiaco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1008",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: rodajas de plátano verde fritas, aplastadas y vueltas a freír?",
+  "opciones": [
+   "tostones",
+   "queso",
+   "mantequilla",
+   "malanga"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es tostones.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1009",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: carne deshebrada en salsa, típica de Cuba?",
+  "opciones": [
+   "cacao",
+   "mamey",
+   "kimchi",
+   "ropa vieja"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es ropa vieja.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1010",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: aliño cubano de ajo y naranja agria?",
+  "opciones": [
+   "garbanzo",
+   "mojo",
+   "mantequilla",
+   "azafrán"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es mojo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1011",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: torta seca hecha de yuca?",
+  "opciones": [
+   "pimienta",
+   "casabe",
+   "cerveza",
+   "bechamel"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es casabe.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1012",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: masa de maíz cocida envuelta en hojas?",
+  "opciones": [
+   "flan",
+   "tamal",
+   "hummus",
+   "guayaba"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es tamal.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1013",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: salsa mexicana de aguacate?",
+  "opciones": [
+   "guacamole",
+   "pimienta",
+   "tequila",
+   "roquefort"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es guacamole.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1014",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: disco fino de maíz o trigo usado en los tacos?",
+  "opciones": [
+   "tortilla",
+   "guarapo",
+   "orégano",
+   "boniato"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es tortilla.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1015",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: tortilla doblada con relleno, típica de México?",
+  "opciones": [
+   "sushi",
+   "gluten",
+   "taco",
+   "garbanzo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es taco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1016",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: masa plana horneada con salsa y queso, de origen napolitano?",
+  "opciones": [
+   "espagueti",
+   "quimbombó",
+   "suflé",
+   "pizza"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es pizza.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1017",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: pasta italiana larga, fina y redonda?",
+  "opciones": [
+   "pesto",
+   "mango",
+   "espagueti",
+   "sashimi"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es espagueti.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1018",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: pasta en láminas alternadas con rellenos?",
+  "opciones": [
+   "parmesano",
+   "jengibre",
+   "bechamel",
+   "lasaña"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es lasaña.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1019",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: pasta italiana en forma de sobrecitos rellenos?",
+  "opciones": [
+   "jengibre",
+   "ravioli",
+   "miel",
+   "vinagre"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es ravioli.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1020",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: arroz cremoso italiano?",
+  "opciones": [
+   "quimbombó",
+   "risotto",
+   "mojito",
+   "guarapo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es risotto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1021",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: postre italiano de bizcochos con café y mascarpone?",
+  "opciones": [
+   "mermelada",
+   "comino",
+   "tiramisú",
+   "coco"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es tiramisú.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1022",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: arroz valenciano cocinado en una sartén ancha?",
+  "opciones": [
+   "paella",
+   "tamal",
+   "cerveza",
+   "plátano"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es paella.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1023",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: sopa fría española de tomate y hortalizas?",
+  "opciones": [
+   "tiramisú",
+   "mostaza",
+   "gazpacho",
+   "té"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es gazpacho.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1024",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: masa frita alargada que suele tomarse con chocolate?",
+  "opciones": [
+   "mayonesa",
+   "berenjena",
+   "mantequilla",
+   "churro"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es churro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1025",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: plato japonés a base de arroz avinagrado?",
+  "opciones": [
+   "arroz congrí",
+   "baguette",
+   "aguacate",
+   "sushi"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es sushi.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1026",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: láminas de pescado crudo servidas sin arroz?",
+  "opciones": [
+   "boniato",
+   "sashimi",
+   "paella",
+   "pesto"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es sashimi.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1027",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: sopa japonesa de fideos en caldo?",
+  "opciones": [
+   "yogur",
+   "ramen",
+   "almíbar",
+   "sashimi"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es ramen.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1028",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: cuajada de soja?",
+  "opciones": [
+   "mojito",
+   "kétchup",
+   "tofu",
+   "flan"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es tofu.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1029",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: col fermentada y picante de Corea?",
+  "opciones": [
+   "kimchi",
+   "tequila",
+   "feta",
+   "plátano"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es kimchi.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1030",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: guiso especiado muy asociado a la India?",
+  "opciones": [
+   "café",
+   "curry",
+   "calabaza",
+   "kétchup"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es curry.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1031",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: crema de garbanzos con tahini?",
+  "opciones": [
+   "mostaza",
+   "orégano",
+   "ramen",
+   "hummus"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es hummus.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1032",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: pasta de sésamo?",
+  "opciones": [
+   "tostones",
+   "tahini",
+   "vinagre",
+   "mermelada"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es tahini.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1033",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: croquetas fritas de garbanzos o habas?",
+  "opciones": [
+   "pesto",
+   "daiquirí",
+   "falafel",
+   "mayonesa"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es falafel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1034",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento o preparación es: granos de sémola típicos del Magreb?",
+  "opciones": [
+   "guarapo",
+   "flan",
+   "cuscús",
+   "pan"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es cuscús.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1035",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué alimento o preparación es: dulce de hojaldre, frutos secos y miel?",
+  "opciones": [
+   "tequila",
+   "baklava",
+   "pimentón",
+   "mantequilla"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es baklava.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1036",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué alimento o preparación es: queso griego en salmuera?",
+  "opciones": [
+   "yuca",
+   "feta",
+   "gazpacho",
+   "comino"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es feta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1037",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué alimento o preparación es: queso italiano de pasta hilada?",
+  "opciones": [
+   "mozzarella",
+   "tamal",
+   "comino",
+   "falafel"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es mozzarella.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1038",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué alimento o preparación es: queso italiano duro y curado muy usado rallado?",
+  "opciones": [
+   "parmesano",
+   "guayaba",
+   "mojo",
+   "casabe"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es parmesano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1039",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué alimento o preparación es: queso azul francés de leche de oveja?",
+  "opciones": [
+   "sidra",
+   "yogur",
+   "roquefort",
+   "nuez moscada"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es roquefort.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1040",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué alimento o preparación es: bollo hojaldrado en forma de media luna?",
+  "opciones": [
+   "tahini",
+   "cruasán",
+   "baklava",
+   "taco"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es cruasán.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1041",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué alimento o preparación es: pan francés largo y crujiente?",
+  "opciones": [
+   "flan",
+   "baguette",
+   "parmesano",
+   "ropa vieja"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es baguette.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1042",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué alimento o preparación es: torta muy fina francesa?",
+  "opciones": [
+   "tiramisú",
+   "crepe",
+   "falafel",
+   "azafrán"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es crepe.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1043",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué alimento o preparación es: guiso francés de hortalizas?",
+  "opciones": [
+   "plátano",
+   "baklava",
+   "ratatouille",
+   "boniato"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es ratatouille.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1044",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué alimento o preparación es: preparación horneada que sube gracias a claras batidas?",
+  "opciones": [
+   "tequila",
+   "coco",
+   "crepe",
+   "suflé"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es suflé.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1045",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué alimento o preparación es: claras de huevo batidas con azúcar?",
+  "opciones": [
+   "sake",
+   "taco",
+   "merengue",
+   "mantequilla"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es merengue.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1046",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué alimento o preparación es: postre de huevo y leche cuajado al baño de María?",
+  "opciones": [
+   "café",
+   "flan",
+   "suflé",
+   "guarapo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es flan.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1047",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué alimento o preparación es: crema dulce de leche y yema, popular en Cuba?",
+  "opciones": [
+   "cuscús",
+   "natilla",
+   "tortilla",
+   "falafel"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es natilla.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1048",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué alimento o preparación es: conserva de fruta cocida con azúcar?",
+  "opciones": [
+   "sal",
+   "mermelada",
+   "vino",
+   "queso"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es mermelada.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1049",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué alimento o preparación es: producto elaborado a partir del cacao?",
+  "opciones": [
+   "chocolate",
+   "queso",
+   "té",
+   "ravioli"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es chocolate.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1050",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué alimento o preparación es: semilla base del chocolate?",
+  "opciones": [
+   "garbanzo",
+   "tiramisú",
+   "sidra",
+   "cacao"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es cacao.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1051",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué alimento o preparación es: bebida hecha de granos tostados de un cafeto?",
+  "opciones": [
+   "vainilla",
+   "kimchi",
+   "gluten",
+   "café"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es café.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1052",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué alimento o preparación es: infusión de las hojas de Camellia sinensis?",
+  "opciones": [
+   "té",
+   "kimchi",
+   "azafrán",
+   "malanga"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es té.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1053",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué alimento o preparación es: cóctel cubano de ron, lima, azúcar y hierbabuena?",
+  "opciones": [
+   "café",
+   "guayaba",
+   "mojito",
+   "perejil"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es mojito.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1054",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué alimento o preparación es: cóctel cubano de ron, limón y azúcar, a menudo frappé?",
+  "opciones": [
+   "daiquirí",
+   "plátano",
+   "gluten",
+   "ron"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es daiquirí.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1055",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué alimento o preparación es: jugo extraído de la caña de azúcar?",
+  "opciones": [
+   "calabaza",
+   "guarapo",
+   "roquefort",
+   "espagueti"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es guarapo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1056",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué alimento o preparación es: aguardiente obtenido de la caña de azúcar?",
+  "opciones": [
+   "ron",
+   "ajiaco",
+   "cruasán",
+   "mojo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es ron.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1057",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué alimento o preparación es: bebida de uva fermentada?",
+  "opciones": [
+   "cruasán",
+   "vino",
+   "roquefort",
+   "quimbombó"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es vino.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1058",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué alimento o preparación es: bebida fermentada de cereales, normalmente con lúpulo?",
+  "opciones": [
+   "daiquirí",
+   "cerveza",
+   "albahaca",
+   "falafel"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es cerveza.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1059",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué alimento o preparación es: bebida fermentada de manzana?",
+  "opciones": [
+   "yogur",
+   "sidra",
+   "orégano",
+   "miel"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es sidra.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1060",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué alimento o preparación es: destilado mexicano de agave azul?",
+  "opciones": [
+   "tequila",
+   "albahaca",
+   "sidra",
+   "paella"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es tequila.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1061",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué alimento o preparación es: destilado transparente muy asociado a Rusia y Polonia?",
+  "opciones": [
+   "vodka",
+   "chocolate",
+   "sashimi",
+   "merengue"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es vodka.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1062",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué alimento o preparación es: bebida japonesa fermentada de arroz?",
+  "opciones": [
+   "ramen",
+   "perejil",
+   "guayaba",
+   "sake"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es sake.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1063",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué alimento o preparación es: condimento ácido obtenido por fermentación acética?",
+  "opciones": [
+   "vinagre",
+   "jengibre",
+   "sushi",
+   "bechamel"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es vinagre.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1064",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué alimento o preparación es: salsa emulsionada de huevo y aceite?",
+  "opciones": [
+   "mango",
+   "cacao",
+   "parmesano",
+   "mayonesa"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es mayonesa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1065",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué alimento o preparación es: salsa blanca de leche, harina y mantequilla?",
+  "opciones": [
+   "queso",
+   "crepe",
+   "azúcar",
+   "bechamel"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es bechamel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1066",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué alimento o preparación es: salsa italiana de albahaca?",
+  "opciones": [
+   "mozzarella",
+   "pesto",
+   "queso",
+   "tiramisú"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es pesto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1067",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué alimento o preparación es: salsa dulce de tomate envasada?",
+  "opciones": [
+   "crepe",
+   "albahaca",
+   "kétchup",
+   "lasaña"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es kétchup.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1068",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué alimento o preparación es: salsa hecha con semillas de la planta del mismo nombre?",
+  "opciones": [
+   "mostaza",
+   "guarapo",
+   "tofu",
+   "baklava"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es mostaza.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1069",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué alimento o preparación es: especia obtenida de los estigmas de una flor?",
+  "opciones": [
+   "chocolate",
+   "comino",
+   "merengue",
+   "azafrán"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es azafrán.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1070",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué alimento o preparación es: especia que es la corteza de un árbol?",
+  "opciones": [
+   "canela",
+   "almíbar",
+   "azafrán",
+   "hummus"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es canela.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1071",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué alimento o preparación es: aroma que procede de las vainas de una orquídea?",
+  "opciones": [
+   "garbanzo",
+   "vainilla",
+   "arroz congrí",
+   "casabe"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es vainilla.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1072",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué alimento o preparación es: semilla aromática imprescindible en muchos sofritos?",
+  "opciones": [
+   "paella",
+   "azafrán",
+   "comino",
+   "tofu"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es comino.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1073",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué alimento o preparación es: hierba seca típica de la pizza?",
+  "opciones": [
+   "pimienta",
+   "ratatouille",
+   "orégano",
+   "pimentón"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es orégano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1074",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué alimento o preparación es: hierba base del pesto?",
+  "opciones": [
+   "mermelada",
+   "suflé",
+   "albahaca",
+   "taco"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es albahaca.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1075",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué alimento o preparación es: hierba de hojas verdes muy usada para adornar?",
+  "opciones": [
+   "hummus",
+   "sal",
+   "lenteja",
+   "perejil"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es perejil.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1076",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué alimento o preparación es: hierba cuyas semillas también se usan como especia?",
+  "opciones": [
+   "cilantro",
+   "lasaña",
+   "perejil",
+   "vainilla"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es cilantro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1077",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué alimento o preparación es: rizoma picante y aromático?",
+  "opciones": [
+   "jengibre",
+   "crepe",
+   "arroz congrí",
+   "mojito"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es jengibre.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1078",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué alimento o preparación es: polvo rojo de pimientos secos?",
+  "opciones": [
+   "chocolate",
+   "ravioli",
+   "pimentón",
+   "espagueti"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es pimentón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1079",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué alimento o preparación es: condimento formado sobre todo por cloruro de sodio?",
+  "opciones": [
+   "taco",
+   "azúcar",
+   "cilantro",
+   "sal"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es sal.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1080",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué alimento o preparación es: endulzante obtenido de la caña o la remolacha?",
+  "opciones": [
+   "mojo",
+   "azúcar",
+   "albahaca",
+   "vainilla"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es azúcar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1081",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué alimento o preparación es: hongo que hace crecer la masa?",
+  "opciones": [
+   "orégano",
+   "casabe",
+   "levadura",
+   "baklava"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es levadura.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1082",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué alimento o preparación es: proteína del trigo que da elasticidad a la masa?",
+  "opciones": [
+   "gluten",
+   "parmesano",
+   "orégano",
+   "azafrán"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es gluten.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1083",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué alimento o preparación es: raíz comestible también llamada mandioca?",
+  "opciones": [
+   "yuca",
+   "sidra",
+   "feta",
+   "tortilla"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es yuca.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1084",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué alimento o preparación es: tubérculo dulce también llamado batata?",
+  "opciones": [
+   "boniato",
+   "parmesano",
+   "yogur",
+   "sal"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es boniato.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1085",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué alimento o preparación es: vianda cubana muy usada en purés para niños?",
+  "opciones": [
+   "malanga",
+   "tamal",
+   "mojito",
+   "taco"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es malanga.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1086",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué alimento o preparación es: fruta con la que se hacen los tostones?",
+  "opciones": [
+   "sushi",
+   "hummus",
+   "cilantro",
+   "plátano"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es plátano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1087",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué alimento o preparación es: fruta tropical de pulpa amarilla y una semilla grande?",
+  "opciones": [
+   "tiramisú",
+   "mango",
+   "taco",
+   "cerveza"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es mango.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1088",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué alimento o preparación es: fruta tropical con la que se hacen cascos en almíbar?",
+  "opciones": [
+   "guayaba",
+   "mamey",
+   "hummus",
+   "tiramisú"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es guayaba.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1089",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué alimento o preparación es: fruta de cáscara marrón y pulpa rojiza?",
+  "opciones": [
+   "ron",
+   "chocolate",
+   "mamey",
+   "canela"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es mamey.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1090",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué alimento o preparación es: fruta tropical con corona de hojas?",
+  "opciones": [
+   "vainilla",
+   "falafel",
+   "lenteja",
+   "piña"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es piña.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1091",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué alimento o preparación es: fruta que da agua y una pulpa blanca?",
+  "opciones": [
+   "baguette",
+   "guacamole",
+   "coco",
+   "ramen"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es coco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1092",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué alimento o preparación es: fruta verde de semilla grande que se come en ensalada?",
+  "opciones": [
+   "arroz congrí",
+   "mantequilla",
+   "aguacate",
+   "yogur"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es aguacate.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1093",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué alimento o preparación es: legumbre pequeña en forma de disco?",
+  "opciones": [
+   "garbanzo",
+   "jengibre",
+   "baguette",
+   "lenteja"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es lenteja.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1094",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué alimento o preparación es: legumbre base del hummus?",
+  "opciones": [
+   "garbanzo",
+   "café",
+   "baguette",
+   "té"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es garbanzo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1095",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué alimento o preparación es: hortaliza de piel morada brillante?",
+  "opciones": [
+   "ropa vieja",
+   "baguette",
+   "jengibre",
+   "berenjena"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es berenjena.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1096",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué alimento o preparación es: hortaliza grande de pulpa anaranjada?",
+  "opciones": [
+   "taco",
+   "falafel",
+   "tofu",
+   "calabaza"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es calabaza.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1097",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué alimento o preparación es: vegetal de vainas verdes y textura babosa?",
+  "opciones": [
+   "malanga",
+   "quimbombó",
+   "flan",
+   "cuscús"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es quimbombó.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1098",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué alimento o preparación es: semilla aromática que se ralla sobre la bechamel?",
+  "opciones": [
+   "canela",
+   "nuez moscada",
+   "ramen",
+   "cruasán"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es nuez moscada.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1099",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué alimento o preparación es: especia picante en granos, pareja habitual de la sal?",
+  "opciones": [
+   "tahini",
+   "natilla",
+   "pimienta",
+   "casabe"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es pimienta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-1100",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué alimento o preparación es: azúcar disuelta en agua y espesada al fuego?",
+  "opciones": [
+   "almíbar",
+   "tamal",
+   "quimbombó",
+   "cerveza"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es almíbar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2001",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: torta de maíz típica de Venezuela y Colombia?",
+  "opciones": [
+   "arepa",
+   "croqueta",
+   "limonada",
+   "nuez"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es arepa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2002",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: masa rellena y doblada, horneada o frita?",
+  "opciones": [
+   "brownie",
+   "perro caliente",
+   "pad thai",
+   "empanada"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es empanada.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2003",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: torta de maíz rellena típica de El Salvador?",
+  "opciones": [
+   "dim sum",
+   "pupusa",
+   "jamón serrano",
+   "goulash"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es pupusa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2004",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: pescado crudo marinado en cítricos?",
+  "opciones": [
+   "nachos",
+   "arroz frito",
+   "feijoada",
+   "ceviche"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es ceviche.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2005",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: guiso brasileño de frijoles negros y cerdo?",
+  "opciones": [
+   "feijoada",
+   "tabulé",
+   "espresso",
+   "nuez"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es feijoada.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2006",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: carne a la parrilla, ritual argentino?",
+  "opciones": [
+   "aceituna",
+   "asado",
+   "miso",
+   "sorbete"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es asado.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2007",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: salsa de perejil, ajo y vinagre para carnes?",
+  "opciones": [
+   "chimichurri",
+   "cuba libre",
+   "fajitas",
+   "dónut"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es chimichurri.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2008",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: dulce de leche y azúcar cocidos hasta caramelizar?",
+  "opciones": [
+   "dulce de leche",
+   "pupusa",
+   "ceviche",
+   "jamón serrano"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es dulce de leche.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2009",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: dos galletas unidas por un relleno dulce?",
+  "opciones": [
+   "goulash",
+   "bacalao",
+   "cascos de guayaba",
+   "alfajor"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es alfajor.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2010",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: salsa mexicana compleja que puede llevar cacao?",
+  "opciones": [
+   "chucrut",
+   "mole",
+   "ceviche",
+   "ghee"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es mole.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2011",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: caldo mexicano con maíz de grano grande?",
+  "opciones": [
+   "nuez",
+   "pozole",
+   "tempura",
+   "pad thai"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es pozole.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2012",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: tortilla enrollada y bañada en salsa picante?",
+  "opciones": [
+   "naan",
+   "enchilada",
+   "torrejas",
+   "tocino"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es enchilada.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2013",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: tortilla de harina cerrada con relleno?",
+  "opciones": [
+   "burrito",
+   "nuez",
+   "wasabi",
+   "magdalena"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es burrito.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2014",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: totopos cubiertos con queso?",
+  "opciones": [
+   "nachos",
+   "gyros",
+   "horchata",
+   "caviar"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es nachos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2015",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: tiras de carne salteadas que se envuelven en tortilla?",
+  "opciones": [
+   "vaca frita",
+   "mazapán",
+   "fajitas",
+   "chucrut"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es fajitas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2016",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: disco de carne picada servido en pan redondo?",
+  "opciones": [
+   "perro caliente",
+   "alcachofa",
+   "focaccia",
+   "hamburguesa"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es hamburguesa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2017",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: salchicha servida en pan alargado?",
+  "opciones": [
+   "pho",
+   "morcilla",
+   "perro caliente",
+   "masas de cerdo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es perro caliente.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2018",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: pan con pierna, jamón, queso, pepinillo y mostaza?",
+  "opciones": [
+   "galleta",
+   "cuba libre",
+   "pad thai",
+   "sándwich cubano"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es sándwich cubano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2019",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: masa rebozada y frita, a menudo de jamón o pollo?",
+  "opciones": [
+   "cuba libre",
+   "croqueta",
+   "feijoada",
+   "pato laqueado"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es croqueta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2020",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: pan con carne sazonada y papas a la juliana?",
+  "opciones": [
+   "alcachofa",
+   "frita cubana",
+   "moussaka",
+   "gyros"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es frita cubana.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2021",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: raíz hervida y aliñada con ajo y naranja?",
+  "opciones": [
+   "pretzel",
+   "kéfir",
+   "yuca con mojo",
+   "aceituna"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es yuca con mojo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2022",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: grano cocido solo con agua, sal y algo de grasa?",
+  "opciones": [
+   "arroz blanco",
+   "enchilada",
+   "tempura",
+   "chorizo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es arroz blanco.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2023",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: nombre popular del arroz con frijoles negros?",
+  "opciones": [
+   "yuca con mojo",
+   "chapati",
+   "moros y cristianos",
+   "pierogi"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es moros y cristianos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2024",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: carne molida guisada con aceitunas y pasas?",
+  "opciones": [
+   "arroz frito",
+   "remolacha",
+   "ceviche",
+   "picadillo a la habanera"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es picadillo a la habanera.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2025",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: carne deshebrada y dorada con cebolla y limón?",
+  "opciones": [
+   "asado",
+   "gofre",
+   "alcaparra",
+   "vaca frita"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es vaca frita.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2026",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: trozos de puerco fritos típicos de Cuba?",
+  "opciones": [
+   "caviar",
+   "masas de cerdo",
+   "arroz blanco",
+   "pho"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es masas de cerdo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2027",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: base de la polenta y del tamal en cazuela?",
+  "opciones": [
+   "empanada",
+   "harina de maíz",
+   "dátil",
+   "masas de cerdo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es harina de maíz.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2028",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: dulce de coco rallado y azúcar?",
+  "opciones": [
+   "moussaka",
+   "samosa",
+   "coquito",
+   "naan"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es coquito.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2029",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: dulce en almíbar que suele servirse con queso?",
+  "opciones": [
+   "cascos de guayaba",
+   "wasabi",
+   "sorbete",
+   "chorizo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es cascos de guayaba.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2030",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: dulce cubano hecho de batata?",
+  "opciones": [
+   "borsch",
+   "boniatillo",
+   "espárrago",
+   "samosa"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es boniatillo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2031",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: rebanadas de pan remojadas, fritas y endulzadas?",
+  "opciones": [
+   "chapati",
+   "horchata",
+   "harina de maíz",
+   "torrejas"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es torrejas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2032",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: postre de grano cocido en lácteo con canela?",
+  "opciones": [
+   "dulce de leche",
+   "arroz con leche",
+   "pato laqueado",
+   "pretzel"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es arroz con leche.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2033",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: pastel cremoso con base de galleta?",
+  "opciones": [
+   "pho",
+   "tzatziki",
+   "tarta de queso",
+   "arroz frito"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es tarta de queso.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2034",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué comida o bebida es: bizcocho denso de chocolate en cuadros?",
+  "opciones": [
+   "gyros",
+   "naan",
+   "brownie",
+   "arepa"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es brownie.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2035",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué comida o bebida es: postre congelado y cremoso?",
+  "opciones": [
+   "wasabi",
+   "helado",
+   "piña colada",
+   "ceviche"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es helado.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2036",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué comida o bebida es: postre helado de fruta sin leche?",
+  "opciones": [
+   "turrón",
+   "sorbete",
+   "moros y cristianos",
+   "kéfir"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es sorbete.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2037",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué comida o bebida es: postre tembloroso que cuaja en frío?",
+  "opciones": [
+   "gelatina",
+   "enchilada",
+   "kéfir",
+   "tarta de queso"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es gelatina.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2038",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué comida o bebida es: pequeña masa horneada y seca?",
+  "opciones": [
+   "galleta",
+   "tocino",
+   "mole",
+   "pozole"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es galleta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2039",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué comida o bebida es: bizcocho individual en molde de papel?",
+  "opciones": [
+   "miso",
+   "empanada",
+   "magdalena",
+   "rábano"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es magdalena.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2040",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué comida o bebida es: torta esponjosa hecha en plancha?",
+  "opciones": [
+   "arroz con leche",
+   "panqueque",
+   "helado",
+   "fajitas"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es panqueque.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2041",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué comida o bebida es: masa cocida entre placas con cuadrícula?",
+  "opciones": [
+   "naan",
+   "gofre",
+   "galleta",
+   "alfajor"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es gofre.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2042",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué comida o bebida es: masa frita en forma de rosca?",
+  "opciones": [
+   "yuca con mojo",
+   "dónut",
+   "tarta de queso",
+   "ghee"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es dónut.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2043",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué comida o bebida es: pan francés rico en huevo y mantequilla?",
+  "opciones": [
+   "chorizo",
+   "helado",
+   "brioche",
+   "caviar"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es brioche.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2044",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué comida o bebida es: pan plano italiano con aceite de oliva?",
+  "opciones": [
+   "wasabi",
+   "aceituna",
+   "dónut",
+   "focaccia"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es focaccia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2045",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué comida o bebida es: pan plano árabe que forma un bolsillo?",
+  "opciones": [
+   "dim sum",
+   "fajitas",
+   "pan de pita",
+   "ceviche"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es pan de pita.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2046",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué comida o bebida es: pan plano indio cocido en horno de barro?",
+  "opciones": [
+   "borsch",
+   "naan",
+   "focaccia",
+   "gyros"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es naan.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2047",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué comida o bebida es: pan en rosca que se hierve antes de hornear?",
+  "opciones": [
+   "brownie",
+   "bagel",
+   "nachos",
+   "tarta de queso"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es bagel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2048",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué comida o bebida es: pan alemán en forma de lazo?",
+  "opciones": [
+   "espresso",
+   "pretzel",
+   "tabulé",
+   "pupusa"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es pretzel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2049",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué comida o bebida es: queso fundido en el que se mojan trozos de pan?",
+  "opciones": [
+   "fondue",
+   "pupusa",
+   "pierogi",
+   "croqueta"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es fondue.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2050",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué comida o bebida es: guiso húngaro con pimentón?",
+  "opciones": [
+   "chucrut",
+   "yuca con mojo",
+   "miso",
+   "goulash"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es goulash.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2051",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué comida o bebida es: sopa de remolacha de Europa oriental?",
+  "opciones": [
+   "requesón",
+   "cascos de guayaba",
+   "mazapán",
+   "borsch"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es borsch.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2052",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué comida o bebida es: empanadillas polacas hervidas?",
+  "opciones": [
+   "pierogi",
+   "cascos de guayaba",
+   "ghee",
+   "jamón serrano"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es pierogi.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2053",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué comida o bebida es: pastel griego de berenjena y carne?",
+  "opciones": [
+   "borsch",
+   "tocino",
+   "moussaka",
+   "sangría"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es moussaka.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2054",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué comida o bebida es: salsa griega de yogur y pepino?",
+  "opciones": [
+   "tzatziki",
+   "chorizo",
+   "mazapán",
+   "kebab"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es tzatziki.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2055",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué comida o bebida es: carne asada en espiral vertical al estilo griego?",
+  "opciones": [
+   "espárrago",
+   "gyros",
+   "magdalena",
+   "perro caliente"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es gyros.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2056",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué comida o bebida es: carne ensartada o asada de origen turco?",
+  "opciones": [
+   "kebab",
+   "chimichurri",
+   "panqueque",
+   "mole"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es kebab.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2057",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué comida o bebida es: ensalada libanesa de perejil y bulgur?",
+  "opciones": [
+   "panqueque",
+   "tabulé",
+   "magdalena",
+   "alcachofa"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es tabulé.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2058",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué comida o bebida es: fritura japonesa de rebozado ligero?",
+  "opciones": [
+   "tzatziki",
+   "tempura",
+   "limonada",
+   "tarta de queso"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es tempura.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2059",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué comida o bebida es: pasta japonesa de soja fermentada?",
+  "opciones": [
+   "empanada",
+   "miso",
+   "horchata",
+   "feijoada"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es miso.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2060",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué comida o bebida es: condimento verde picante japonés?",
+  "opciones": [
+   "wasabi",
+   "limonada",
+   "miso",
+   "arroz blanco"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es wasabi.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2061",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué comida o bebida es: líquido oscuro y salado de soja fermentada?",
+  "opciones": [
+   "salsa de soja",
+   "fondue",
+   "masas de cerdo",
+   "pan de pita"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es salsa de soja.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2062",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué comida o bebida es: bocados chinos al vapor que acompañan el té?",
+  "opciones": [
+   "harina de maíz",
+   "sangría",
+   "tocino",
+   "dim sum"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es dim sum.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2063",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué comida o bebida es: ave de piel crujiente famosa en Pekín?",
+  "opciones": [
+   "pato laqueado",
+   "cuba libre",
+   "vaca frita",
+   "pad thai"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es pato laqueado.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2064",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué comida o bebida es: plato chino de grano salteado en wok?",
+  "opciones": [
+   "morcilla",
+   "goulash",
+   "galleta",
+   "arroz frito"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es arroz frito.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2065",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué comida o bebida es: fideos de arroz salteados de Tailandia?",
+  "opciones": [
+   "pupusa",
+   "dónut",
+   "capuchino",
+   "pad thai"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es pad thai.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2066",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué comida o bebida es: sopa vietnamita de fideos de arroz?",
+  "opciones": [
+   "gelatina",
+   "pho",
+   "pupusa",
+   "yuca con mojo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es pho.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2067",
+  "categoria": "Gastronomía",
+  "dificultad": "medio",
+  "pregunta": "¿Qué comida o bebida es: empanadilla triangular india?",
+  "opciones": [
+   "dónut",
+   "limonada",
+   "samosa",
+   "sándwich cubano"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es samosa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2068",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué comida o bebida es: pan plano integral sin levadura de la India?",
+  "opciones": [
+   "chapati",
+   "gyros",
+   "coquito",
+   "helado"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es chapati.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2069",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué comida o bebida es: mantequilla clarificada?",
+  "opciones": [
+   "fondue",
+   "kéfir",
+   "pan de pita",
+   "ghee"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es ghee.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2070",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué comida o bebida es: leche azucarada y espesada por evaporación?",
+  "opciones": [
+   "leche condensada",
+   "dátil",
+   "ghee",
+   "torrejas"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es leche condensada.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2071",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué comida o bebida es: lácteo fresco obtenido del suero?",
+  "opciones": [
+   "chucrut",
+   "requesón",
+   "asado",
+   "pozole"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es requesón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2072",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué comida o bebida es: bebida láctea fermentada con granos?",
+  "opciones": [
+   "arroz blanco",
+   "ghee",
+   "kéfir",
+   "coquito"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es kéfir.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2073",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué comida o bebida es: bebida dulce de chufa o arroz?",
+  "opciones": [
+   "nuez",
+   "brioche",
+   "horchata",
+   "piña colada"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es horchata.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2074",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué comida o bebida es: refresco de limón, agua y azúcar?",
+  "opciones": [
+   "pretzel",
+   "focaccia",
+   "limonada",
+   "fajitas"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es limonada.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2075",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué comida o bebida es: vino mezclado con frutas?",
+  "opciones": [
+   "torrejas",
+   "espresso",
+   "pepinillo",
+   "sangría"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es sangría.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2076",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué comida o bebida es: vino espumoso de una región francesa?",
+  "opciones": [
+   "champán",
+   "sándwich cubano",
+   "sangría",
+   "requesón"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es champán.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2077",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué comida o bebida es: mezcla de ron y refresco de cola?",
+  "opciones": [
+   "cuba libre",
+   "dónut",
+   "asado",
+   "moussaka"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es cuba libre.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2078",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué comida o bebida es: cóctel de ron, coco y ananá?",
+  "opciones": [
+   "fondue",
+   "croqueta",
+   "piña colada",
+   "perro caliente"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es piña colada.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2079",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué comida o bebida es: café concentrado hecho a presión?",
+  "opciones": [
+   "fajitas",
+   "capuchino",
+   "champán",
+   "espresso"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es espresso.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2080",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué comida o bebida es: café con leche y abundante espuma?",
+  "opciones": [
+   "mole",
+   "capuchino",
+   "limonada",
+   "requesón"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es capuchino.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2081",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué comida o bebida es: fruto seco base del mazapán?",
+  "opciones": [
+   "horchata",
+   "pozole",
+   "almendra",
+   "helado"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es almendra.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2082",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué comida o bebida es: dulce de almendra molida y azúcar?",
+  "opciones": [
+   "mazapán",
+   "galleta",
+   "horchata",
+   "ghee"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es mazapán.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2083",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué comida o bebida es: dulce navideño de almendras y miel?",
+  "opciones": [
+   "turrón",
+   "miso",
+   "sorbete",
+   "nachos"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es turrón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2084",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué comida o bebida es: huevas de esturión saladas?",
+  "opciones": [
+   "caviar",
+   "galleta",
+   "empanada",
+   "espresso"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es caviar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2085",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué comida o bebida es: pierna de cerdo curada española?",
+  "opciones": [
+   "jamón serrano",
+   "enchilada",
+   "moussaka",
+   "fajitas"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es jamón serrano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2086",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué comida o bebida es: embutido de cerdo con pimentón?",
+  "opciones": [
+   "vaca frita",
+   "torrejas",
+   "champán",
+   "chorizo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es chorizo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2087",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué comida o bebida es: embutido hecho con sangre?",
+  "opciones": [
+   "yuca con mojo",
+   "morcilla",
+   "fajitas",
+   "tempura"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es morcilla.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2088",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué comida o bebida es: grasa y carne curada del cerdo, a menudo en lonchas?",
+  "opciones": [
+   "tocino",
+   "bacalao",
+   "torrejas",
+   "yuca con mojo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es tocino.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2089",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué comida o bebida es: pescado que suele conservarse salado?",
+  "opciones": [
+   "kebab",
+   "fondue",
+   "bacalao",
+   "leche condensada"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es bacalao.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2090",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué comida o bebida es: pasta de pescado que imita mariscos?",
+  "opciones": [
+   "requesón",
+   "tarta de queso",
+   "pepinillo",
+   "surimi"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es surimi.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2091",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué comida o bebida es: fruto del que se saca el aceite de oliva?",
+  "opciones": [
+   "gofre",
+   "burrito",
+   "aceituna",
+   "harina de maíz"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es aceituna.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2092",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué comida o bebida es: pequeño brote encurtido de sabor intenso?",
+  "opciones": [
+   "asado",
+   "ceviche",
+   "alcaparra",
+   "empanada"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es alcaparra.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2093",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué comida o bebida es: pequeño fruto conservado en vinagre?",
+  "opciones": [
+   "chucrut",
+   "cuba libre",
+   "gofre",
+   "pepinillo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es pepinillo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2094",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué comida o bebida es: col agria fermentada alemana?",
+  "opciones": [
+   "chucrut",
+   "borsch",
+   "gofre",
+   "pierogi"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es chucrut.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2095",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué comida o bebida es: raíz rojo intenso usada en ensaladas?",
+  "opciones": [
+   "alfajor",
+   "gofre",
+   "cuba libre",
+   "remolacha"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es remolacha.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2096",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué comida o bebida es: tallo tierno verde o blanco?",
+  "opciones": [
+   "fajitas",
+   "tarta de queso",
+   "coquito",
+   "espárrago"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es espárrago.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2097",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué comida o bebida es: flor comestible de hojas en capas?",
+  "opciones": [
+   "jamón serrano",
+   "alcachofa",
+   "naan",
+   "brownie"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es alcachofa.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2098",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué comida o bebida es: raíz pequeña, roja y picante?",
+  "opciones": [
+   "leche condensada",
+   "rábano",
+   "harina de maíz",
+   "panqueque"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es rábano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2099",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué comida o bebida es: fruto seco con forma parecida a un cerebro?",
+  "opciones": [
+   "arroz con leche",
+   "bagel",
+   "nuez",
+   "pozole"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es nuez.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-2100",
+  "categoria": "Gastronomía",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué comida o bebida es: fruto dulce de una palmera del desierto?",
+  "opciones": [
+   "dátil",
+   "enchilada",
+   "alcachofa",
+   "tempura"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es dátil.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-3001",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué alimento ponen las gallinas?",
+  "opciones": [
+   "Huevo",
+   "Desayuno",
+   "Ácido",
+   "Dulce"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Huevo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-3002",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿De qué animal se obtiene la leche que más se vende?",
+  "opciones": [
+   "Ácido",
+   "Agua",
+   "Desayuno",
+   "Vaca"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Vaca.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-3003",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué fruta es amarilla, curva y se pela con la mano?",
+  "opciones": [
+   "Cuchara",
+   "Plátano",
+   "Agua",
+   "Ácido"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Plátano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-3004",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué bebida es indispensable para vivir y no tiene sabor?",
+  "opciones": [
+   "Agua",
+   "Jugo",
+   "Cuchara",
+   "Vaca"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Agua.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-3005",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el sabor del azúcar?",
+  "opciones": [
+   "Dulce",
+   "Ácido",
+   "Zanahoria",
+   "Jugo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Dulce.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-3006",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Cuál es el sabor del limón?",
+  "opciones": [
+   "Cuchara",
+   "Ácido",
+   "Vaca",
+   "Desayuno"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Ácido.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-3007",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué se obtiene al exprimir naranjas?",
+  "opciones": [
+   "Huevo",
+   "Zanahoria",
+   "Ácido",
+   "Jugo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Jugo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-3008",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Con qué comida del día se empieza la mañana?",
+  "opciones": [
+   "Ácido",
+   "Huevo",
+   "Desayuno",
+   "Plátano"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Desayuno.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-3009",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué cubierto se usa para tomar sopa?",
+  "opciones": [
+   "Ácido",
+   "Huevo",
+   "Vaca",
+   "Cuchara"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Cuchara.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "GAS-3010",
+  "categoria": "Gastronomía",
+  "dificultad": "facil",
+  "pregunta": "¿Qué verdura larga y anaranjada suelen comer los conejos en los dibujos?",
+  "opciones": [
+   "Desayuno",
+   "Plátano",
+   "Agua",
+   "Zanahoria"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Zanahoria.",
+  "imagen": null,
+  "fuente": ""
+ }
+]

@@ -1,0 +1,3442 @@
+[
+ {
+  "id": "TEC-0001",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué significan las siglas CPU?",
+  "opciones": [
+   "Unidad Central de Procesamiento",
+   "Control Personal Universal",
+   "Conexión Principal USB",
+   "Código de Programa Único"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "CPU significa unidad central de procesamiento.",
+  "imagen": null,
+  "fuente": "Documentación de arquitectura de computadores"
+ },
+ {
+  "id": "TEC-0002",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Cuál de estos dispositivos se utiliza principalmente para almacenar datos de forma permanente?",
+  "opciones": [
+   "RAM",
+   "SSD",
+   "Caché de CPU",
+   "Registro"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "Una unidad SSD conserva los datos sin alimentación eléctrica.",
+  "imagen": null,
+  "fuente": "Documentación técnica de almacenamiento"
+ },
+ {
+  "id": "TEC-0003",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué protocolo se utiliza habitualmente para transferir páginas web cifradas?",
+  "opciones": [
+   "FTP",
+   "HTTP sin cifrar",
+   "HTTPS",
+   "SMTP"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "HTTPS protege la comunicación web mediante cifrado TLS.",
+  "imagen": null,
+  "fuente": "RFC 9110; RFC 8446"
+ },
+ {
+  "id": "TEC-5001",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué significa CPU?",
+  "opciones": [
+   "Unidad de control de pantalla",
+   "Puerto central de usuario",
+   "Unidad central de procesamiento",
+   "Programa central único"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "Respuesta: Unidad central de procesamiento.",
+  "imagen": null,
+  "fuente": null
+ },
+ {
+  "id": "TEC-5002",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Cuántos bits tiene un byte?",
+  "opciones": [
+   "4",
+   "16",
+   "32",
+   "8"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "Respuesta: 8.",
+  "imagen": null,
+  "fuente": null
+ },
+ {
+  "id": "TEC-1001",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: unidad que ejecuta las instrucciones de una computadora?",
+  "opciones": [
+   "HTTPS",
+   "depurador",
+   "ZIP",
+   "CPU"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es CPU.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1002",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: memoria volátil de trabajo?",
+  "opciones": [
+   "HTML",
+   "caché",
+   "RAM",
+   "ransomware"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es RAM.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1003",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: dispositivo señalador que se mueve con la mano?",
+  "opciones": [
+   "hercio",
+   "robot",
+   "ratón",
+   "hipervínculo"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es ratón.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1004",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: dispositivo de entrada con teclas para escribir?",
+  "opciones": [
+   "teclado",
+   "realidad aumentada",
+   "HTML",
+   "USB"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es teclado.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1005",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: pantalla que muestra la imagen de la computadora?",
+  "opciones": [
+   "controlador",
+   "software libre",
+   "monitor",
+   "realidad aumentada"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es monitor.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1006",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: periférico que pasa documentos a papel?",
+  "opciones": [
+   "BIOS",
+   "impresora",
+   "software libre",
+   "interfaz gráfica"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es impresora.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1007",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: periférico que digitaliza documentos en papel?",
+  "opciones": [
+   "HTTP",
+   "macOS",
+   "escáner",
+   "MP3"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es escáner.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1008",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: puerto serie universal muy usado para periféricos?",
+  "opciones": [
+   "resolución",
+   "dirección MAC",
+   "UEFI",
+   "USB"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es USB.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1009",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: tecnología de red local inalámbrica?",
+  "opciones": [
+   "panel solar",
+   "sistema operativo",
+   "disco duro",
+   "Wi-Fi"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Wi-Fi.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1010",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: tecnología inalámbrica de corto alcance para emparejar accesorios?",
+  "opciones": [
+   "HDMI",
+   "fuente de alimentación",
+   "SQL",
+   "Bluetooth"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Bluetooth.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1011",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: programa para visitar páginas web?",
+  "opciones": [
+   "navegador",
+   "PDF",
+   "pantalla táctil",
+   "cookie"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es navegador.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1012",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: software que administra el equipo?",
+  "opciones": [
+   "depurador",
+   "ZIP",
+   "sistema operativo",
+   "phishing"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es sistema operativo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1013",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: programa que detecta software malicioso?",
+  "opciones": [
+   "antivirus",
+   "VPN",
+   "software libre",
+   "UEFI"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es antivirus.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1014",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: clave secreta para acceder a una cuenta?",
+  "opciones": [
+   "contraseña",
+   "bit",
+   "sistema operativo",
+   "SQL"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es contraseña.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1015",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: equipo que encamina datos entre redes?",
+  "opciones": [
+   "Linux",
+   "router",
+   "URL",
+   "navegador"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es router.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1016",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: equipo que modula y demodula señales para comunicar datos?",
+  "opciones": [
+   "módem",
+   "robot",
+   "fibra óptica",
+   "ZIP"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es módem.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1017",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: almacenamiento magnético en platos giratorios?",
+  "opciones": [
+   "cifrado",
+   "JavaScript",
+   "firewall",
+   "disco duro"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es disco duro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1018",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: unidad de almacenamiento sin partes móviles basada en memoria flash?",
+  "opciones": [
+   "phishing",
+   "UEFI",
+   "FTP",
+   "SSD"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es SSD.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1019",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: procesador especializado en gráficos?",
+  "opciones": [
+   "disco duro",
+   "GPU",
+   "inteligencia artificial",
+   "compilador"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es GPU.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1020",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: circuito principal donde se conectan los componentes?",
+  "opciones": [
+   "módem",
+   "spyware",
+   "panel solar",
+   "placa base"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es placa base.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1021",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: componente que suministra electricidad a la PC?",
+  "opciones": [
+   "módem",
+   "fibra óptica",
+   "fuente de alimentación",
+   "Windows"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es fuente de alimentación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1022",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: firmware clásico que arranca la PC?",
+  "opciones": [
+   "BIOS",
+   "Python",
+   "firewall",
+   "hoja de cálculo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es BIOS.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1023",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: sucesor moderno del BIOS?",
+  "opciones": [
+   "UEFI",
+   "GPS",
+   "bit",
+   "cifrado"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es UEFI.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1024",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: interfaz digital de audio y video?",
+  "opciones": [
+   "teclado",
+   "HDMI",
+   "aprendizaje automático",
+   "dron"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es HDMI.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1025",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: estándar de red local por cable?",
+  "opciones": [
+   "Java",
+   "QR",
+   "Ethernet",
+   "UEFI"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Ethernet.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1026",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: sistema de posicionamiento por satélite?",
+  "opciones": [
+   "GPU",
+   "píxel",
+   "GPS",
+   "NFC"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es GPS.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1027",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: comunicación a pocos centímetros usada en pagos sin contacto?",
+  "opciones": [
+   "HTTP",
+   "acelerómetro",
+   "NFC",
+   "procesador de textos"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es NFC.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1028",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: código bidimensional de cuadros que leen las cámaras?",
+  "opciones": [
+   "ZIP",
+   "copia de seguridad",
+   "QR",
+   "BIOS"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es QR.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1029",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: formato de documento portátil?",
+  "opciones": [
+   "compilador",
+   "PDF",
+   "spam",
+   "módem"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es PDF.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1030",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: lenguaje de marcado de las páginas web?",
+  "opciones": [
+   "giroscopio",
+   "VPN",
+   "HTML",
+   "NFC"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es HTML.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1031",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: lenguaje de estilos de las páginas web?",
+  "opciones": [
+   "CSS",
+   "contraseña",
+   "teclado",
+   "módem"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es CSS.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1032",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: lenguaje de programación nativo de los navegadores?",
+  "opciones": [
+   "píxel",
+   "JavaScript",
+   "Windows",
+   "APK"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es JavaScript.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1033",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: lenguaje de programación que usa la sangría para delimitar bloques?",
+  "opciones": [
+   "Bluetooth",
+   "bug",
+   "Python",
+   "dirección MAC"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Python.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1034",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término corresponde a: lenguaje de consulta de bases de datos relacionales?",
+  "opciones": [
+   "spyware",
+   "bug",
+   "SQL",
+   "APK"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es SQL.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1035",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término corresponde a: lenguaje que se ejecuta en la máquina virtual JVM?",
+  "opciones": [
+   "Java",
+   "controlador",
+   "bit",
+   "FTP"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Java.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1036",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término corresponde a: núcleo libre creado por Linus Torvalds?",
+  "opciones": [
+   "módem",
+   "cifrado",
+   "caché",
+   "Linux"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Linux.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1037",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término corresponde a: sistema móvil de Google basado en Linux?",
+  "opciones": [
+   "DNS",
+   "HTTP",
+   "píxel",
+   "Android"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Android.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1038",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término corresponde a: sistema operativo del iPhone?",
+  "opciones": [
+   "IMAP",
+   "hipervínculo",
+   "ZIP",
+   "iOS"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es iOS.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1039",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término corresponde a: sistema operativo de Microsoft?",
+  "opciones": [
+   "router",
+   "realidad aumentada",
+   "firewall",
+   "Windows"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Windows.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1040",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término corresponde a: sistema operativo de las computadoras Mac?",
+  "opciones": [
+   "NFC",
+   "hercio",
+   "macOS",
+   "CPU"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es macOS.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1041",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término corresponde a: protocolo de transferencia de páginas web?",
+  "opciones": [
+   "realidad virtual",
+   "HTTP",
+   "panel solar",
+   "cookie"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es HTTP.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1042",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término corresponde a: versión cifrada del protocolo web?",
+  "opciones": [
+   "servidor",
+   "panel solar",
+   "código abierto",
+   "HTTPS"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es HTTPS.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1043",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término corresponde a: protocolo clásico de transferencia de archivos?",
+  "opciones": [
+   "hoja de cálculo",
+   "FTP",
+   "caché",
+   "macOS"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es FTP.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1044",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término corresponde a: protocolo para enviar correo?",
+  "opciones": [
+   "copia de seguridad",
+   "SMTP",
+   "inteligencia artificial",
+   "satélite"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es SMTP.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1045",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término corresponde a: protocolo para leer correo sincronizado con el servidor?",
+  "opciones": [
+   "dirección IP",
+   "bit",
+   "CPU",
+   "IMAP"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es IMAP.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1046",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término corresponde a: sistema que traduce nombres de dominio a direcciones IP?",
+  "opciones": [
+   "acelerómetro",
+   "troyano",
+   "DNS",
+   "malware"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es DNS.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1047",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término corresponde a: protocolo que asigna direcciones IP automáticamente?",
+  "opciones": [
+   "DHCP",
+   "inteligencia artificial",
+   "acelerómetro",
+   "hipervínculo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es DHCP.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1048",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término corresponde a: número que identifica un equipo en una red?",
+  "opciones": [
+   "depurador",
+   "hoja de cálculo",
+   "dirección IP",
+   "JavaScript"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es dirección IP.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1049",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término corresponde a: identificador físico de una tarjeta de red?",
+  "opciones": [
+   "aprendizaje automático",
+   "dirección MAC",
+   "ratón",
+   "ransomware"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es dirección MAC.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1050",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término corresponde a: barrera que filtra el tráfico de red?",
+  "opciones": [
+   "realidad virtual",
+   "firewall",
+   "phishing",
+   "Java"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es firewall.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1051",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término corresponde a: túnel cifrado a través de una red?",
+  "opciones": [
+   "VPN",
+   "interfaz gráfica",
+   "Bluetooth",
+   "dron"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es VPN.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1052",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término corresponde a: engaño que suplanta identidades para robar datos?",
+  "opciones": [
+   "IMAP",
+   "SQL",
+   "PNG",
+   "phishing"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es phishing.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1053",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término corresponde a: término general para software malicioso?",
+  "opciones": [
+   "ZIP",
+   "malware",
+   "píxel",
+   "Windows"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es malware.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1054",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término corresponde a: software que cifra archivos y exige rescate?",
+  "opciones": [
+   "servidor",
+   "ransomware",
+   "SQL",
+   "compilador"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es ransomware.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1055",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término corresponde a: correo masivo no deseado?",
+  "opciones": [
+   "servidor",
+   "software libre",
+   "spam",
+   "impresora"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es spam.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1056",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término corresponde a: programa malicioso que se disfraza de legítimo?",
+  "opciones": [
+   "software libre",
+   "antivirus",
+   "hoja de cálculo",
+   "troyano"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es troyano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1057",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término corresponde a: software que espía al usuario?",
+  "opciones": [
+   "Wi-Fi",
+   "DNS",
+   "fibra óptica",
+   "spyware"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es spyware.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1058",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término corresponde a: proceso que vuelve ilegible la información sin una clave?",
+  "opciones": [
+   "ratón",
+   "cifrado",
+   "BIOS",
+   "bug"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es cifrado.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1059",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término corresponde a: duplicado de datos para recuperarlos tras una pérdida?",
+  "opciones": [
+   "MP3",
+   "sistema operativo",
+   "copia de seguridad",
+   "phishing"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es copia de seguridad.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1060",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término corresponde a: almacenamiento y servicios en servidores remotos?",
+  "opciones": [
+   "dron",
+   "nube",
+   "Windows",
+   "NFC"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es nube.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1061",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término corresponde a: equipo o programa que atiende peticiones de clientes?",
+  "opciones": [
+   "servidor",
+   "CSS",
+   "FTP",
+   "Java"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es servidor.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1062",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término corresponde a: colección organizada de información?",
+  "opciones": [
+   "Bluetooth",
+   "JPEG",
+   "base de datos",
+   "código abierto"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es base de datos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1063",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término corresponde a: secuencia finita de pasos para resolver un problema?",
+  "opciones": [
+   "algoritmo",
+   "nube",
+   "software libre",
+   "hercio"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es algoritmo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1064",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término corresponde a: programa que traduce código fuente a otro lenguaje?",
+  "opciones": [
+   "BIOS",
+   "Windows",
+   "compilador",
+   "impresora 3D"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es compilador.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1065",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término corresponde a: herramienta para localizar errores paso a paso?",
+  "opciones": [
+   "DNS",
+   "depurador",
+   "robot",
+   "URL"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es depurador.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1066",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término corresponde a: error en un programa?",
+  "opciones": [
+   "VPN",
+   "bug",
+   "hercio",
+   "phishing"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es bug.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1067",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término corresponde a: programas que se pueden usar, estudiar, modificar y distribuir?",
+  "opciones": [
+   "base de datos",
+   "SQL",
+   "software libre",
+   "robot"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es software libre.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1068",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término corresponde a: software cuyo código fuente está disponible con licencia abierta?",
+  "opciones": [
+   "caché",
+   "código abierto",
+   "PDF",
+   "SQL"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es código abierto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1069",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término corresponde a: unidad mínima de información?",
+  "opciones": [
+   "fibra óptica",
+   "teclado",
+   "inteligencia artificial",
+   "bit"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es bit.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1070",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término corresponde a: grupo de ocho bits?",
+  "opciones": [
+   "HTTP",
+   "byte",
+   "troyano",
+   "controlador"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es byte.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1071",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término corresponde a: elemento más pequeño de una imagen digital?",
+  "opciones": [
+   "Java",
+   "píxel",
+   "Ethernet",
+   "Bluetooth"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es píxel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1072",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término corresponde a: cantidad de píxeles de una imagen o pantalla?",
+  "opciones": [
+   "acelerómetro",
+   "resolución",
+   "spyware",
+   "hipervínculo"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es resolución.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1073",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término corresponde a: unidad de frecuencia de refresco?",
+  "opciones": [
+   "dron",
+   "hercio",
+   "SQL",
+   "copia de seguridad"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es hercio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1074",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término corresponde a: pantalla que responde al contacto de los dedos?",
+  "opciones": [
+   "SSD",
+   "caché",
+   "pantalla táctil",
+   "spyware"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es pantalla táctil.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1075",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término corresponde a: sensor que detecta la rotación del teléfono?",
+  "opciones": [
+   "macOS",
+   "giroscopio",
+   "procesador de textos",
+   "phishing"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es giroscopio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1076",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término corresponde a: sensor que mide la aceleración?",
+  "opciones": [
+   "router",
+   "caché",
+   "acelerómetro",
+   "NFC"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es acelerómetro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1077",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término corresponde a: acumulador habitual de los teléfonos?",
+  "opciones": [
+   "Wi-Fi",
+   "contraseña",
+   "HTML",
+   "batería de litio"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es batería de litio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1078",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término corresponde a: dispositivo que convierte luz en electricidad?",
+  "opciones": [
+   "HTTPS",
+   "panel solar",
+   "compilador",
+   "antivirus"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es panel solar.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1079",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término corresponde a: aeronave sin piloto a bordo?",
+  "opciones": [
+   "dron",
+   "impresora",
+   "USB",
+   "batería de litio"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es dron.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1080",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término corresponde a: máquina programable que realiza tareas físicas?",
+  "opciones": [
+   "robot",
+   "procesador de textos",
+   "QR",
+   "ZIP"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es robot.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1081",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término corresponde a: campo que busca que las máquinas hagan tareas que requieren inteligencia?",
+  "opciones": [
+   "compilador",
+   "PNG",
+   "código abierto",
+   "inteligencia artificial"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es inteligencia artificial.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1082",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término corresponde a: técnica con la que un sistema mejora a partir de datos?",
+  "opciones": [
+   "aprendizaje automático",
+   "SMTP",
+   "fibra óptica",
+   "Linux"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es aprendizaje automático.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1083",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término corresponde a: entorno simulado que sustituye la visión del mundo real?",
+  "opciones": [
+   "realidad virtual",
+   "dron",
+   "MP3",
+   "UEFI"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es realidad virtual.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1084",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término corresponde a: superposición de elementos digitales sobre el mundo real?",
+  "opciones": [
+   "PDF",
+   "phishing",
+   "HTML",
+   "realidad aumentada"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es realidad aumentada.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1085",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término corresponde a: máquina que fabrica objetos capa a capa?",
+  "opciones": [
+   "cifrado",
+   "impresora 3D",
+   "dirección MAC",
+   "procesador de textos"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es impresora 3D.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1086",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término corresponde a: cable que transmite datos mediante luz?",
+  "opciones": [
+   "HTML",
+   "CSS",
+   "Android",
+   "fibra óptica"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es fibra óptica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1087",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término corresponde a: aparato en órbita que puede retransmitir comunicaciones?",
+  "opciones": [
+   "píxel",
+   "satélite",
+   "giroscopio",
+   "firewall"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es satélite.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1088",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término corresponde a: formato de paquete de instalación de Android?",
+  "opciones": [
+   "cifrado",
+   "caché",
+   "APK",
+   "SQL"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es APK.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1089",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término corresponde a: formato común de archivos comprimidos?",
+  "opciones": [
+   "compilador",
+   "ZIP",
+   "acelerómetro",
+   "router"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es ZIP.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1090",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término corresponde a: formato de audio comprimido?",
+  "opciones": [
+   "MP3",
+   "navegador",
+   "impresora",
+   "RAM"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es MP3.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1091",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término corresponde a: formato de fotografías con compresión con pérdida?",
+  "opciones": [
+   "base de datos",
+   "HTTP",
+   "JPEG",
+   "firewall"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es JPEG.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1092",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término corresponde a: formato de imagen sin pérdida con transparencia?",
+  "opciones": [
+   "GPS",
+   "PNG",
+   "phishing",
+   "fuente de alimentación"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es PNG.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1093",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término corresponde a: memoria rápida que guarda datos de uso frecuente?",
+  "opciones": [
+   "teclado",
+   "caché",
+   "RAM",
+   "firewall"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es caché.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1094",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término corresponde a: pequeño dato que un sitio guarda en el navegador?",
+  "opciones": [
+   "fibra óptica",
+   "byte",
+   "USB",
+   "cookie"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es cookie.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1095",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término corresponde a: elemento que al pulsarlo lleva a otro recurso?",
+  "opciones": [
+   "Python",
+   "disco duro",
+   "navegador",
+   "hipervínculo"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es hipervínculo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1096",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término corresponde a: dirección de un recurso en la web?",
+  "opciones": [
+   "URL",
+   "realidad aumentada",
+   "Windows",
+   "RAM"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es URL.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1097",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término corresponde a: programa de celdas y fórmulas como Excel?",
+  "opciones": [
+   "bit",
+   "hoja de cálculo",
+   "USB",
+   "código abierto"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es hoja de cálculo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1098",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término corresponde a: programa para redactar documentos como Word?",
+  "opciones": [
+   "impresora",
+   "Linux",
+   "módem",
+   "procesador de textos"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es procesador de textos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1099",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término corresponde a: programa que permite al sistema manejar un dispositivo?",
+  "opciones": [
+   "sistema operativo",
+   "Ethernet",
+   "teclado",
+   "controlador"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es controlador.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-1100",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término corresponde a: forma de usar un programa con ventanas e iconos?",
+  "opciones": [
+   "aprendizaje automático",
+   "disco duro",
+   "interfaz gráfica",
+   "URL"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es interfaz gráfica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2001",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: unidad de alrededor de mil bytes?",
+  "opciones": [
+   "punto de acceso",
+   "contenedor",
+   "kilobyte",
+   "modo avión"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es kilobyte.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2002",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: unidad de alrededor de mil millones de bytes?",
+  "opciones": [
+   "conector USB-C",
+   "big data",
+   "gigabyte",
+   "latencia"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es gigabyte.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2003",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: unidad de alrededor de un billón de bytes?",
+  "opciones": [
+   "ataque de denegación de servicio",
+   "WAN",
+   "atajo de teclado",
+   "terabyte"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es terabyte.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2004",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: numeración que usa solo ceros y unos?",
+  "opciones": [
+   "keylogger",
+   "sistema binario",
+   "parche",
+   "paquete de datos"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es sistema binario.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2005",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: numeración en base dieciséis?",
+  "opciones": [
+   "terabyte",
+   "variable",
+   "hexadecimal",
+   "máquina virtual"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es hexadecimal.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2006",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: parte física de una computadora?",
+  "opciones": [
+   "captura de pantalla",
+   "API",
+   "hardware",
+   "modo avión"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es hardware.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2007",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: parte lógica o programas?",
+  "opciones": [
+   "puerto de red",
+   "máquina virtual",
+   "software",
+   "IMEI"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es software.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2008",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: programa grabado en un dispositivo?",
+  "opciones": [
+   "blockchain",
+   "paquete de datos",
+   "firmware",
+   "OLED"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es firmware.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2009",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: dispositivo externo conectado a la computadora?",
+  "opciones": [
+   "TCP",
+   "certificado digital",
+   "algoritmo de compresión",
+   "periférico"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es periférico.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2010",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: pantalla principal con iconos?",
+  "opciones": [
+   "cadena de texto",
+   "OCR",
+   "roaming",
+   "escritorio"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es escritorio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2011",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: contenedor para organizar archivos?",
+  "opciones": [
+   "carpeta",
+   "OCR",
+   "protocolo",
+   "extensión"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es carpeta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2012",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: conjunto de datos con un nombre?",
+  "opciones": [
+   "captura de pantalla",
+   "archivo",
+   "matriz",
+   "instalador"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es archivo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2013",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: letras tras el punto del nombre de un fichero?",
+  "opciones": [
+   "RFID",
+   "sistema binario",
+   "extensión",
+   "papelera de reciclaje"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es extensión.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2014",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: memoria temporal de lo copiado?",
+  "opciones": [
+   "portapapeles",
+   "instalador",
+   "latencia",
+   "algoritmo de compresión"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es portapapeles.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2015",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: lugar donde van los archivos borrados antes de eliminarse?",
+  "opciones": [
+   "proxy",
+   "papelera de reciclaje",
+   "tarjeta SD",
+   "código de barras"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es papelera de reciclaje.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2016",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: combinación de teclas que ejecuta una orden?",
+  "opciones": [
+   "atajo de teclado",
+   "kilobyte",
+   "archivo",
+   "protocolo"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es atajo de teclado.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2017",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: marca que señala dónde se escribirá?",
+  "opciones": [
+   "podcast",
+   "cadena de texto",
+   "VoIP",
+   "cursor"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es cursor.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2018",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: imagen de lo que muestra el monitor?",
+  "opciones": [
+   "captura de pantalla",
+   "gusano informático",
+   "software",
+   "tarjeta SD"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es captura de pantalla.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2019",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: nueva versión que corrige o mejora un programa?",
+  "opciones": [
+   "blockchain",
+   "podcast",
+   "inversor",
+   "actualización"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es actualización.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2020",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: pequeña corrección de software?",
+  "opciones": [
+   "UPS",
+   "blockchain",
+   "parche",
+   "atajo de teclado"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es parche.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2021",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: programa que coloca una aplicación en el equipo?",
+  "opciones": [
+   "LED",
+   "kernel",
+   "variable",
+   "instalador"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es instalador.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2022",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: sistema que registra la historia del código?",
+  "opciones": [
+   "sensor de proximidad",
+   "controlador de versiones",
+   "software",
+   "modo avión"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es controlador de versiones.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2023",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: almacén de un proyecto de código?",
+  "opciones": [
+   "inversor",
+   "memoria flash",
+   "archivo",
+   "repositorio"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es repositorio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2024",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: nombre que guarda un valor en un programa?",
+  "opciones": [
+   "atajo de teclado",
+   "UPS",
+   "variable",
+   "LAN"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es variable.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2025",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: estructura que repite instrucciones?",
+  "opciones": [
+   "LED",
+   "IMEI",
+   "tarjeta SIM",
+   "bucle"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es bucle.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2026",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: estructura que decide según una prueba?",
+  "opciones": [
+   "condicional",
+   "papelera de reciclaje",
+   "XML",
+   "latencia"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es condicional.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2027",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: bloque de código reutilizable con nombre?",
+  "opciones": [
+   "parche",
+   "función",
+   "ataque de denegación de servicio",
+   "CSV"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es función.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2028",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: colección ordenada accesible por índices?",
+  "opciones": [
+   "controlador de versiones",
+   "USSD",
+   "intérprete",
+   "matriz"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es matriz.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2029",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: secuencia de caracteres?",
+  "opciones": [
+   "big data",
+   "VoIP",
+   "proceso",
+   "cadena de texto"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es cadena de texto.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2030",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: tipo de dato verdadero o falso?",
+  "opciones": [
+   "conector USB-C",
+   "streaming",
+   "booleano",
+   "matriz"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es booleano.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2031",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: técnica en que una función se llama a sí misma?",
+  "opciones": [
+   "roaming",
+   "portapapeles",
+   "recursividad",
+   "gigabyte"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es recursividad.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2032",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: instrucciones escritas por el programador?",
+  "opciones": [
+   "sensor de proximidad",
+   "contenedor",
+   "firmware",
+   "código fuente"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es código fuente.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2033",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: archivo listo para correr?",
+  "opciones": [
+   "superusuario",
+   "ejecutable",
+   "chatbot",
+   "extensión"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es ejecutable.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2034",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué término tecnológico corresponde a: programa que ejecuta código línea a línea?",
+  "opciones": [
+   "IMEI",
+   "intérprete",
+   "kernel",
+   "contenedor"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es intérprete.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2035",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término tecnológico corresponde a: computadora simulada por software?",
+  "opciones": [
+   "puerto de red",
+   "actualización",
+   "máquina virtual",
+   "cursor"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es máquina virtual.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2036",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término tecnológico corresponde a: entorno aislado que empaqueta una aplicación?",
+  "opciones": [
+   "contenedor",
+   "bucle",
+   "puerto de red",
+   "motor de búsqueda"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es contenedor.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2037",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término tecnológico corresponde a: núcleo del sistema operativo?",
+  "opciones": [
+   "VoIP",
+   "kernel",
+   "XML",
+   "IMEI"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es kernel.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2038",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término tecnológico corresponde a: programa en ejecución?",
+  "opciones": [
+   "puerto de red",
+   "máquina virtual",
+   "contenedor",
+   "proceso"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es proceso.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2039",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término tecnológico corresponde a: forma de usar el equipo escribiendo órdenes?",
+  "opciones": [
+   "LCD",
+   "autenticación",
+   "máquina virtual",
+   "interfaz de línea de comandos"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es interfaz de línea de comandos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2040",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término tecnológico corresponde a: cuenta con todos los permisos en Linux?",
+  "opciones": [
+   "matriz",
+   "tarjeta SIM",
+   "puerta trasera",
+   "superusuario"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es superusuario.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2041",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término tecnológico corresponde a: comprobación de la identidad de un usuario?",
+  "opciones": [
+   "recursividad",
+   "autenticación",
+   "cortafuegos de aplicación",
+   "repositorio"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es autenticación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2042",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término tecnológico corresponde a: acceso que pide un segundo factor además de la clave?",
+  "opciones": [
+   "blockchain",
+   "intranet",
+   "OLED",
+   "verificación en dos pasos"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es verificación en dos pasos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2043",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término tecnológico corresponde a: identificación por huella o rostro?",
+  "opciones": [
+   "VoIP",
+   "parche",
+   "biometría",
+   "firmware"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es biometría.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2044",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término tecnológico corresponde a: documento electrónico que acredita identidad?",
+  "opciones": [
+   "SMS",
+   "certificado digital",
+   "OLED",
+   "captura de pantalla"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es certificado digital.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2045",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término tecnológico corresponde a: filtro especializado que protege sitios web?",
+  "opciones": [
+   "autenticación",
+   "macro",
+   "tarjeta SIM",
+   "cortafuegos de aplicación"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es cortafuegos de aplicación.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2046",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término tecnológico corresponde a: malware que se propaga solo por la red?",
+  "opciones": [
+   "biometría",
+   "gusano informático",
+   "atajo de teclado",
+   "cursor"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es gusano informático.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2047",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término tecnológico corresponde a: programa que registra las pulsaciones?",
+  "opciones": [
+   "keylogger",
+   "LCD",
+   "ejecutable",
+   "cadena de texto"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es keylogger.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2048",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término tecnológico corresponde a: red de equipos infectados controlados a distancia?",
+  "opciones": [
+   "botnet",
+   "conector USB-C",
+   "VoIP",
+   "LCD"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es botnet.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2049",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término tecnológico corresponde a: acceso oculto que salta la seguridad?",
+  "opciones": [
+   "puerta trasera",
+   "dominio",
+   "repositorio",
+   "LED"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es puerta trasera.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2050",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término tecnológico corresponde a: manipular personas para obtener información?",
+  "opciones": [
+   "cadena de texto",
+   "dominio",
+   "ingeniería social",
+   "condicional"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es ingeniería social.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2051",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término tecnológico corresponde a: saturar un servidor para dejarlo inaccesible?",
+  "opciones": [
+   "ataque de denegación de servicio",
+   "protocolo",
+   "verificación en dos pasos",
+   "kilobyte"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es ataque de denegación de servicio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2052",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término tecnológico corresponde a: probar todas las claves posibles?",
+  "opciones": [
+   "fuerza bruta",
+   "superusuario",
+   "CSV",
+   "cadena de texto"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es fuerza bruta.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2053",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término tecnológico corresponde a: intermediario entre el cliente y el servidor?",
+  "opciones": [
+   "big data",
+   "cadena de texto",
+   "proxy",
+   "contenedor"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es proxy.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2054",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término tecnológico corresponde a: número que identifica un servicio en un equipo?",
+  "opciones": [
+   "máquina virtual",
+   "JSON",
+   "código de barras",
+   "puerto de red"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es puerto de red.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2055",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término tecnológico corresponde a: fragmento en que viaja la información?",
+  "opciones": [
+   "terabyte",
+   "atajo de teclado",
+   "paquete de datos",
+   "biometría"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es paquete de datos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2056",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término tecnológico corresponde a: conjunto de reglas de comunicación?",
+  "opciones": [
+   "captura de pantalla",
+   "protocolo",
+   "papelera de reciclaje",
+   "ejecutable"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es protocolo.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2057",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término tecnológico corresponde a: protocolo de transporte fiable y orientado a conexión?",
+  "opciones": [
+   "LED",
+   "alojamiento web",
+   "TCP",
+   "hardware"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es TCP.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2058",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término tecnológico corresponde a: protocolo de transporte sin conexión?",
+  "opciones": [
+   "UDP",
+   "escritorio",
+   "archivo",
+   "código de barras"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es UDP.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2059",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término tecnológico corresponde a: red de área local?",
+  "opciones": [
+   "interfaz de línea de comandos",
+   "autenticación",
+   "LAN",
+   "código fuente"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es LAN.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2060",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término tecnológico corresponde a: red de área amplia?",
+  "opciones": [
+   "WAN",
+   "SMS",
+   "software",
+   "keylogger"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es WAN.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2061",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término tecnológico corresponde a: equipo que ofrece conexión inalámbrica?",
+  "opciones": [
+   "carpeta",
+   "captura de pantalla",
+   "punto de acceso",
+   "fuerza bruta"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es punto de acceso.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2062",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término tecnológico corresponde a: capacidad de transmisión de un enlace?",
+  "opciones": [
+   "código de barras",
+   "ancho de banda",
+   "conector USB-C",
+   "OLED"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es ancho de banda.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2063",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término tecnológico corresponde a: retardo en la comunicación?",
+  "opciones": [
+   "extensión",
+   "inversor",
+   "latencia",
+   "biometría"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es latencia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2064",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término tecnológico corresponde a: usar la red de otro operador en el extranjero?",
+  "opciones": [
+   "roaming",
+   "gigabyte",
+   "IMEI",
+   "verificación en dos pasos"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es roaming.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2065",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término tecnológico corresponde a: chip que identifica al abonado móvil?",
+  "opciones": [
+   "gusano informático",
+   "tarjeta SIM",
+   "memoria flash",
+   "código de barras"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es tarjeta SIM.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2066",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término tecnológico corresponde a: versión integrada y digital del chip del abonado?",
+  "opciones": [
+   "eSIM",
+   "XML",
+   "máquina virtual",
+   "fuerza bruta"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es eSIM.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2067",
+  "categoria": "Tecnología",
+  "dificultad": "medio",
+  "pregunta": "¿Qué término tecnológico corresponde a: número de serie único de un teléfono?",
+  "opciones": [
+   "inversor",
+   "alojamiento web",
+   "macro",
+   "IMEI"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es IMEI.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2068",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término tecnológico corresponde a: códigos con asterisco y numeral del operador?",
+  "opciones": [
+   "dominio",
+   "puerto de red",
+   "VoIP",
+   "USSD"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es USSD.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2069",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término tecnológico corresponde a: mensaje corto de texto?",
+  "opciones": [
+   "interfaz de línea de comandos",
+   "cadena de texto",
+   "SMS",
+   "tabla dinámica"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es SMS.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2070",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término tecnológico corresponde a: llamadas de voz por internet?",
+  "opciones": [
+   "VoIP",
+   "podcast",
+   "captura de pantalla",
+   "software"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es VoIP.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2071",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término tecnológico corresponde a: reproducción mientras se descarga?",
+  "opciones": [
+   "repositorio",
+   "recursividad",
+   "matriz",
+   "streaming"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es streaming.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2072",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término tecnológico corresponde a: programa de audio por episodios?",
+  "opciones": [
+   "contenedor",
+   "VoIP",
+   "podcast",
+   "terabyte"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es podcast.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2073",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término tecnológico corresponde a: servicio que localiza páginas por palabras?",
+  "opciones": [
+   "SMS",
+   "máquina virtual",
+   "motor de búsqueda",
+   "USSD"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es motor de búsqueda.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2074",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término tecnológico corresponde a: nombre que identifica un sitio en internet?",
+  "opciones": [
+   "dominio",
+   "punto de acceso",
+   "cursor",
+   "fuerza bruta"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es dominio.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2075",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término tecnológico corresponde a: servicio que guarda un sitio en un servidor?",
+  "opciones": [
+   "big data",
+   "botnet",
+   "alojamiento web",
+   "periférico"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es alojamiento web.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2076",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término tecnológico corresponde a: red privada de una organización?",
+  "opciones": [
+   "intranet",
+   "VoIP",
+   "podcast",
+   "código de barras"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es intranet.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2077",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término tecnológico corresponde a: interfaz para que programas se comuniquen?",
+  "opciones": [
+   "macro",
+   "API",
+   "superusuario",
+   "UDP"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es API.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2078",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término tecnológico corresponde a: formato de texto de pares clave y valor entre llaves?",
+  "opciones": [
+   "parche",
+   "JSON",
+   "escritorio",
+   "alojamiento web"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es JSON.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2079",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término tecnológico corresponde a: lenguaje de etiquetas para estructurar datos?",
+  "opciones": [
+   "inversor",
+   "matriz",
+   "XML",
+   "ancho de banda"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es XML.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2080",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término tecnológico corresponde a: archivo de valores separados por comas?",
+  "opciones": [
+   "keylogger",
+   "CSV",
+   "proceso",
+   "instalador"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es CSV.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2081",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término tecnológico corresponde a: secuencia grabada de órdenes en una hoja o documento?",
+  "opciones": [
+   "macro",
+   "puerta trasera",
+   "TCP",
+   "fuerza bruta"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es macro.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2082",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término tecnológico corresponde a: resumen interactivo de datos en una hoja de cálculo?",
+  "opciones": [
+   "API",
+   "actualización",
+   "tabla dinámica",
+   "máquina virtual"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es tabla dinámica.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2083",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término tecnológico corresponde a: enchufe reversible y ovalado?",
+  "opciones": [
+   "conector USB-C",
+   "UPS",
+   "LED",
+   "tabla dinámica"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es conector USB-C.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2084",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término tecnológico corresponde a: memoria que conserva datos sin corriente?",
+  "opciones": [
+   "SMS",
+   "memoria flash",
+   "gigabyte",
+   "conector USB-C"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es memoria flash.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2085",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término tecnológico corresponde a: pequeña memoria extraíble de cámaras?",
+  "opciones": [
+   "tarjeta SD",
+   "puerta trasera",
+   "big data",
+   "podcast"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es tarjeta SD.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2086",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término tecnológico corresponde a: combinación de varios discos?",
+  "opciones": [
+   "LAN",
+   "sistema binario",
+   "algoritmo de compresión",
+   "RAID"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es RAID.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2087",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término tecnológico corresponde a: batería que mantiene el equipo ante apagones?",
+  "opciones": [
+   "API",
+   "inversor",
+   "UPS",
+   "paquete de datos"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es UPS.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2088",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término tecnológico corresponde a: aparato que convierte corriente continua en alterna?",
+  "opciones": [
+   "botnet",
+   "proxy",
+   "fuerza bruta",
+   "inversor"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es inversor.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2089",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término tecnológico corresponde a: diodo que emite luz?",
+  "opciones": [
+   "LED",
+   "software",
+   "extensión",
+   "punto de acceso"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es LED.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2090",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término tecnológico corresponde a: pantalla en que cada píxel emite su propia luz?",
+  "opciones": [
+   "OLED",
+   "conector USB-C",
+   "sensor de proximidad",
+   "LCD"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es OLED.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2091",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término tecnológico corresponde a: pantalla de cristal líquido?",
+  "opciones": [
+   "hardware",
+   "LCD",
+   "papelera de reciclaje",
+   "intranet"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es LCD.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2092",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término tecnológico corresponde a: apaga la pantalla al acercar el teléfono a la oreja?",
+  "opciones": [
+   "USSD",
+   "eSIM",
+   "sensor de proximidad",
+   "chatbot"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es sensor de proximidad.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2093",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término tecnológico corresponde a: reconocimiento de texto en imágenes?",
+  "opciones": [
+   "streaming",
+   "máquina virtual",
+   "OCR",
+   "modo avión"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es OCR.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2094",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término tecnológico corresponde a: líneas paralelas que identifican productos?",
+  "opciones": [
+   "punto de acceso",
+   "código de barras",
+   "OLED",
+   "código fuente"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es código de barras.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2095",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término tecnológico corresponde a: identificación mediante etiquetas por radiofrecuencia?",
+  "opciones": [
+   "portapapeles",
+   "RFID",
+   "podcast",
+   "gusano informático"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es RFID.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2096",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término tecnológico corresponde a: registro distribuido de bloques encadenados?",
+  "opciones": [
+   "papelera de reciclaje",
+   "algoritmo de compresión",
+   "blockchain",
+   "hardware"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es blockchain.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2097",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término tecnológico corresponde a: análisis de volúmenes enormes de datos?",
+  "opciones": [
+   "paquete de datos",
+   "código de barras",
+   "big data",
+   "cortafuegos de aplicación"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es big data.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2098",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término tecnológico corresponde a: objetos cotidianos conectados a la red?",
+  "opciones": [
+   "internet de las cosas",
+   "tarjeta SD",
+   "macro",
+   "red neuronal"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es internet de las cosas.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2099",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término tecnológico corresponde a: programa que conversa con las personas?",
+  "opciones": [
+   "XML",
+   "protocolo",
+   "puerto de red",
+   "chatbot"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es chatbot.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-2100",
+  "categoria": "Tecnología",
+  "dificultad": "dificil",
+  "pregunta": "¿Qué término tecnológico corresponde a: modelo de IA inspirado en el cerebro?",
+  "opciones": [
+   "gusano informático",
+   "proceso",
+   "red neuronal",
+   "big data"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es red neuronal.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-3001",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué aparato se usa para hacer llamadas y lleva una pantalla táctil?",
+  "opciones": [
+   "Cámara",
+   "Teléfono inteligente",
+   "Batería",
+   "Audífonos"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Teléfono inteligente.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-3002",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué dispositivo se usa para escuchar audio en privado pegado a los oídos?",
+  "opciones": [
+   "Audífonos",
+   "Mando a distancia",
+   "Batería",
+   "La arroba"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Audífonos.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-3003",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué aparato se usa para cambiar de canal a distancia?",
+  "opciones": [
+   "Audífonos",
+   "Cargador",
+   "Proyector",
+   "Mando a distancia"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Mando a distancia.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-3004",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué componente del teléfono almacena la energía?",
+  "opciones": [
+   "Mando a distancia",
+   "Proyector",
+   "La arroba",
+   "Batería"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Batería.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-3005",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué lente del móvil sirve para tomar fotos?",
+  "opciones": [
+   "Mando a distancia",
+   "Cámara",
+   "La arroba",
+   "Barra espaciadora"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "La respuesta es Cámara.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-3006",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué accesorio recarga el teléfono desde la corriente?",
+  "opciones": [
+   "Cámara",
+   "Barra espaciadora",
+   "Cargador",
+   "La arroba"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "La respuesta es Cargador.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-3007",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué símbolo separa el usuario del dominio en un correo?",
+  "opciones": [
+   "Teléfono inteligente",
+   "Proyector",
+   "Batería",
+   "La arroba"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es La arroba.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-3008",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué aparato proyecta la imagen de una computadora en una pared?",
+  "opciones": [
+   "Cámara",
+   "Barra espaciadora",
+   "Audífonos",
+   "Proyector"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Proyector.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-3009",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué tecla se usa para dejar un espacio entre palabras?",
+  "opciones": [
+   "Cargador",
+   "Mando a distancia",
+   "Batería",
+   "Barra espaciadora"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "La respuesta es Barra espaciadora.",
+  "imagen": null,
+  "fuente": ""
+ },
+ {
+  "id": "TEC-3010",
+  "categoria": "Tecnología",
+  "dificultad": "facil",
+  "pregunta": "¿Qué dispositivo capta la voz para grabarla?",
+  "opciones": [
+   "Micrófono",
+   "Mando a distancia",
+   "Audífonos",
+   "La arroba"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "La respuesta es Micrófono.",
+  "imagen": null,
+  "fuente": ""
+ }
+]

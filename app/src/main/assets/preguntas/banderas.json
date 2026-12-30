@@ -1,0 +1,786 @@
+[
+ {
+  "id": "BAN-0001",
+  "categoria": "Banderas",
+  "dificultad": "facil",
+  "pregunta": "¿De qué país es esta bandera? (n.º 1)",
+  "opciones": [
+   "Armenia",
+   "Francia",
+   "Ghana",
+   "Vietnam"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "Es la bandera de Francia.",
+  "imagen": "bandera_01.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0002",
+  "categoria": "Banderas",
+  "dificultad": "facil",
+  "pregunta": "¿De qué país es esta bandera? (n.º 2)",
+  "opciones": [
+   "Italia",
+   "Mauricio",
+   "Senegal",
+   "Japón"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "Es la bandera de Italia.",
+  "imagen": "bandera_02.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0003",
+  "categoria": "Banderas",
+  "dificultad": "medio",
+  "pregunta": "¿De qué país es esta bandera? (n.º 3)",
+  "opciones": [
+   "Senegal",
+   "Francia",
+   "Irlanda",
+   "Japón"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "Es la bandera de Irlanda.",
+  "imagen": "bandera_03.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0004",
+  "categoria": "Banderas",
+  "dificultad": "medio",
+  "pregunta": "¿De qué país es esta bandera? (n.º 4)",
+  "opciones": [
+   "Somalia",
+   "Estonia",
+   "Bulgaria",
+   "Bélgica"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "Es la bandera de Bélgica.",
+  "imagen": "bandera_04.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0005",
+  "categoria": "Banderas",
+  "dificultad": "medio",
+  "pregunta": "¿De qué país es esta bandera? (n.º 5)",
+  "opciones": [
+   "Vietnam",
+   "Somalia",
+   "Suiza",
+   "Nigeria"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "Es la bandera de Nigeria.",
+  "imagen": "bandera_05.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0006",
+  "categoria": "Banderas",
+  "dificultad": "dificil",
+  "pregunta": "¿De qué país es esta bandera? (n.º 6)",
+  "opciones": [
+   "Benín",
+   "Malí",
+   "Hungría",
+   "Armenia"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "Es la bandera de Malí.",
+  "imagen": "bandera_06.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0007",
+  "categoria": "Banderas",
+  "dificultad": "dificil",
+  "pregunta": "¿De qué país es esta bandera? (n.º 7)",
+  "opciones": [
+   "Guinea",
+   "Vietnam",
+   "Suecia",
+   "Francia"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "Es la bandera de Guinea.",
+  "imagen": "bandera_07.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0008",
+  "categoria": "Banderas",
+  "dificultad": "facil",
+  "pregunta": "¿De qué país es esta bandera? (n.º 8)",
+  "opciones": [
+   "Hungría",
+   "Ghana",
+   "Perú",
+   "Irlanda"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "Es la bandera de Perú.",
+  "imagen": "bandera_08.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0009",
+  "categoria": "Banderas",
+  "dificultad": "facil",
+  "pregunta": "¿De qué país es esta bandera? (n.º 9)",
+  "opciones": [
+   "Italia",
+   "Gabón",
+   "Suiza",
+   "Alemania"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "Es la bandera de Alemania.",
+  "imagen": "bandera_09.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0010",
+  "categoria": "Banderas",
+  "dificultad": "facil",
+  "pregunta": "¿De qué país es esta bandera? (n.º 10)",
+  "opciones": [
+   "Jamaica",
+   "Finlandia",
+   "Suecia",
+   "Países Bajos"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "Es la bandera de Países Bajos.",
+  "imagen": "bandera_10.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0011",
+  "categoria": "Banderas",
+  "dificultad": "facil",
+  "pregunta": "¿De qué país es esta bandera? (n.º 11)",
+  "opciones": [
+   "Rusia",
+   "Alemania",
+   "Tailandia",
+   "Guinea"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "Es la bandera de Rusia.",
+  "imagen": "bandera_11.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0012",
+  "categoria": "Banderas",
+  "dificultad": "medio",
+  "pregunta": "¿De qué país es esta bandera? (n.º 12)",
+  "opciones": [
+   "Alemania",
+   "Japón",
+   "Hungría",
+   "Lituania"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "Es la bandera de Hungría.",
+  "imagen": "bandera_12.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0013",
+  "categoria": "Banderas",
+  "dificultad": "medio",
+  "pregunta": "¿De qué país es esta bandera? (n.º 13)",
+  "opciones": [
+   "Benín",
+   "Finlandia",
+   "Austria",
+   "Cuba"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "Es la bandera de Austria.",
+  "imagen": "bandera_13.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0014",
+  "categoria": "Banderas",
+  "dificultad": "medio",
+  "pregunta": "¿De qué país es esta bandera? (n.º 14)",
+  "opciones": [
+   "Dinamarca",
+   "Bangladés",
+   "Bulgaria",
+   "Mauricio"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "Es la bandera de Bulgaria.",
+  "imagen": "bandera_14.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0015",
+  "categoria": "Banderas",
+  "dificultad": "medio",
+  "pregunta": "¿De qué país es esta bandera? (n.º 15)",
+  "opciones": [
+   "Vietnam",
+   "Lituania",
+   "Ghana",
+   "Dinamarca"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "Es la bandera de Lituania.",
+  "imagen": "bandera_15.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0016",
+  "categoria": "Banderas",
+  "dificultad": "medio",
+  "pregunta": "¿De qué país es esta bandera? (n.º 16)",
+  "opciones": [
+   "Colombia",
+   "Benín",
+   "Estonia",
+   "Italia"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "Es la bandera de Estonia.",
+  "imagen": "bandera_16.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0017",
+  "categoria": "Banderas",
+  "dificultad": "dificil",
+  "pregunta": "¿De qué país es esta bandera? (n.º 17)",
+  "opciones": [
+   "Camerún",
+   "Armenia",
+   "Panamá",
+   "Emiratos Árabes Unidos"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "Es la bandera de Armenia.",
+  "imagen": "bandera_17.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0018",
+  "categoria": "Banderas",
+  "dificultad": "dificil",
+  "pregunta": "¿De qué país es esta bandera? (n.º 18)",
+  "opciones": [
+   "Sierra Leona",
+   "Emiratos Árabes Unidos",
+   "Polonia",
+   "Vietnam"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "Es la bandera de Sierra Leona.",
+  "imagen": "bandera_18.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0019",
+  "categoria": "Banderas",
+  "dificultad": "dificil",
+  "pregunta": "¿De qué país es esta bandera? (n.º 19)",
+  "opciones": [
+   "Jamaica",
+   "Chequia",
+   "Gabón",
+   "Bulgaria"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "Es la bandera de Gabón.",
+  "imagen": "bandera_19.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0020",
+  "categoria": "Banderas",
+  "dificultad": "dificil",
+  "pregunta": "¿De qué país es esta bandera? (n.º 20)",
+  "opciones": [
+   "Gabón",
+   "Perú",
+   "Nigeria",
+   "Yemen"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "Es la bandera de Yemen.",
+  "imagen": "bandera_20.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0021",
+  "categoria": "Banderas",
+  "dificultad": "facil",
+  "pregunta": "¿De qué país es esta bandera? (n.º 21)",
+  "opciones": [
+   "Cuba",
+   "Suiza",
+   "Ucrania",
+   "Malí"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "Es la bandera de Ucrania.",
+  "imagen": "bandera_21.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0022",
+  "categoria": "Banderas",
+  "dificultad": "facil",
+  "pregunta": "¿De qué país es esta bandera? (n.º 22)",
+  "opciones": [
+   "Polonia",
+   "Nigeria",
+   "Dinamarca",
+   "Países Bajos"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "Es la bandera de Polonia.",
+  "imagen": "bandera_22.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0023",
+  "categoria": "Banderas",
+  "dificultad": "facil",
+  "pregunta": "¿De qué país es esta bandera? (n.º 23)",
+  "opciones": [
+   "Colombia",
+   "Gabón",
+   "Finlandia",
+   "Dinamarca"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "Es la bandera de Colombia.",
+  "imagen": "bandera_23.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0024",
+  "categoria": "Banderas",
+  "dificultad": "dificil",
+  "pregunta": "¿De qué país es esta bandera? (n.º 24)",
+  "opciones": [
+   "Letonia",
+   "Irlanda",
+   "Camerún",
+   "Senegal"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "Es la bandera de Letonia.",
+  "imagen": "bandera_24.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0025",
+  "categoria": "Banderas",
+  "dificultad": "medio",
+  "pregunta": "¿De qué país es esta bandera? (n.º 25)",
+  "opciones": [
+   "Mauricio",
+   "Jamaica",
+   "Tailandia",
+   "Ghana"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "Es la bandera de Tailandia.",
+  "imagen": "bandera_25.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0026",
+  "categoria": "Banderas",
+  "dificultad": "dificil",
+  "pregunta": "¿De qué país es esta bandera? (n.º 26)",
+  "opciones": [
+   "Somalia",
+   "Mauricio",
+   "Sierra Leona",
+   "Bangladés"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "Es la bandera de Mauricio.",
+  "imagen": "bandera_26.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0027",
+  "categoria": "Banderas",
+  "dificultad": "facil",
+  "pregunta": "¿De qué país es esta bandera? (n.º 27)",
+  "opciones": [
+   "Suecia",
+   "Irlanda",
+   "Yemen",
+   "Francia"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "Es la bandera de Suecia.",
+  "imagen": "bandera_27.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0028",
+  "categoria": "Banderas",
+  "dificultad": "facil",
+  "pregunta": "¿De qué país es esta bandera? (n.º 28)",
+  "opciones": [
+   "Dinamarca",
+   "Guinea",
+   "Camerún",
+   "Vietnam"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "Es la bandera de Dinamarca.",
+  "imagen": "bandera_28.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0029",
+  "categoria": "Banderas",
+  "dificultad": "medio",
+  "pregunta": "¿De qué país es esta bandera? (n.º 29)",
+  "opciones": [
+   "Austria",
+   "Suecia",
+   "Finlandia",
+   "Gabón"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "Es la bandera de Finlandia.",
+  "imagen": "bandera_29.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0030",
+  "categoria": "Banderas",
+  "dificultad": "medio",
+  "pregunta": "¿De qué país es esta bandera? (n.º 30)",
+  "opciones": [
+   "Países Bajos",
+   "Emiratos Árabes Unidos",
+   "Noruega",
+   "Irlanda"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "Es la bandera de Noruega.",
+  "imagen": "bandera_30.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0031",
+  "categoria": "Banderas",
+  "dificultad": "medio",
+  "pregunta": "¿De qué país es esta bandera? (n.º 31)",
+  "opciones": [
+   "Ucrania",
+   "Letonia",
+   "Alemania",
+   "Islandia"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "Es la bandera de Islandia.",
+  "imagen": "bandera_31.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0032",
+  "categoria": "Banderas",
+  "dificultad": "facil",
+  "pregunta": "¿De qué país es esta bandera? (n.º 32)",
+  "opciones": [
+   "Tailandia",
+   "Noruega",
+   "Palaos",
+   "Suiza"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "Es la bandera de Suiza.",
+  "imagen": "bandera_32.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0033",
+  "categoria": "Banderas",
+  "dificultad": "facil",
+  "pregunta": "¿De qué país es esta bandera? (n.º 33)",
+  "opciones": [
+   "Japón",
+   "Chequia",
+   "Camerún",
+   "Benín"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "Es la bandera de Japón.",
+  "imagen": "bandera_33.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0034",
+  "categoria": "Banderas",
+  "dificultad": "medio",
+  "pregunta": "¿De qué país es esta bandera? (n.º 34)",
+  "opciones": [
+   "Senegal",
+   "Japón",
+   "Sierra Leona",
+   "Bangladés"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "Es la bandera de Bangladés.",
+  "imagen": "bandera_34.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0035",
+  "categoria": "Banderas",
+  "dificultad": "dificil",
+  "pregunta": "¿De qué país es esta bandera? (n.º 35)",
+  "opciones": [
+   "Cuba",
+   "Palaos",
+   "Bahamas",
+   "Jamaica"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "Es la bandera de Palaos.",
+  "imagen": "bandera_35.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0036",
+  "categoria": "Banderas",
+  "dificultad": "facil",
+  "pregunta": "¿De qué país es esta bandera? (n.º 36)",
+  "opciones": [
+   "Yemen",
+   "Dinamarca",
+   "Vietnam",
+   "Armenia"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "Es la bandera de Vietnam.",
+  "imagen": "bandera_36.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0037",
+  "categoria": "Banderas",
+  "dificultad": "dificil",
+  "pregunta": "¿De qué país es esta bandera? (n.º 37)",
+  "opciones": [
+   "Vietnam",
+   "Polonia",
+   "Francia",
+   "Somalia"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "Es la bandera de Somalia.",
+  "imagen": "bandera_37.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0038",
+  "categoria": "Banderas",
+  "dificultad": "facil",
+  "pregunta": "¿De qué país es esta bandera? (n.º 38)",
+  "opciones": [
+   "Ghana",
+   "Ucrania",
+   "Italia",
+   "Chile"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "Es la bandera de Chile.",
+  "imagen": "bandera_38.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0039",
+  "categoria": "Banderas",
+  "dificultad": "dificil",
+  "pregunta": "¿De qué país es esta bandera? (n.º 39)",
+  "opciones": [
+   "Senegal",
+   "Ghana",
+   "Chile",
+   "Cuba"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "Es la bandera de Ghana.",
+  "imagen": "bandera_39.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0040",
+  "categoria": "Banderas",
+  "dificultad": "dificil",
+  "pregunta": "¿De qué país es esta bandera? (n.º 40)",
+  "opciones": [
+   "Bélgica",
+   "Benín",
+   "Letonia",
+   "Camerún"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "Es la bandera de Camerún.",
+  "imagen": "bandera_40.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0041",
+  "categoria": "Banderas",
+  "dificultad": "dificil",
+  "pregunta": "¿De qué país es esta bandera? (n.º 41)",
+  "opciones": [
+   "Tailandia",
+   "Bahamas",
+   "Senegal",
+   "Chequia"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "Es la bandera de Senegal.",
+  "imagen": "bandera_41.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0042",
+  "categoria": "Banderas",
+  "dificultad": "facil",
+  "pregunta": "¿De qué país es esta bandera? (n.º 42)",
+  "opciones": [
+   "Cuba",
+   "Botsuana",
+   "Suiza",
+   "Italia"
+  ],
+  "respuesta_correcta": 0,
+  "explicacion": "Es la bandera de Cuba.",
+  "imagen": "bandera_42.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0043",
+  "categoria": "Banderas",
+  "dificultad": "medio",
+  "pregunta": "¿De qué país es esta bandera? (n.º 43)",
+  "opciones": [
+   "Benín",
+   "Italia",
+   "Chequia",
+   "Letonia"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "Es la bandera de Chequia.",
+  "imagen": "bandera_43.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0044",
+  "categoria": "Banderas",
+  "dificultad": "medio",
+  "pregunta": "¿De qué país es esta bandera? (n.º 44)",
+  "opciones": [
+   "Senegal",
+   "Noruega",
+   "Panamá",
+   "Yemen"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "Es la bandera de Panamá.",
+  "imagen": "bandera_44.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0045",
+  "categoria": "Banderas",
+  "dificultad": "dificil",
+  "pregunta": "¿De qué país es esta bandera? (n.º 45)",
+  "opciones": [
+   "Hungría",
+   "Letonia",
+   "Benín",
+   "Ucrania"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "Es la bandera de Benín.",
+  "imagen": "bandera_45.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0046",
+  "categoria": "Banderas",
+  "dificultad": "medio",
+  "pregunta": "¿De qué país es esta bandera? (n.º 46)",
+  "opciones": [
+   "Ghana",
+   "Armenia",
+   "Yemen",
+   "Emiratos Árabes Unidos"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "Es la bandera de Emiratos Árabes Unidos.",
+  "imagen": "bandera_46.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0047",
+  "categoria": "Banderas",
+  "dificultad": "facil",
+  "pregunta": "¿De qué país es esta bandera? (n.º 47)",
+  "opciones": [
+   "Guinea",
+   "Jamaica",
+   "Italia",
+   "Somalia"
+  ],
+  "respuesta_correcta": 1,
+  "explicacion": "Es la bandera de Jamaica.",
+  "imagen": "bandera_47.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0048",
+  "categoria": "Banderas",
+  "dificultad": "dificil",
+  "pregunta": "¿De qué país es esta bandera? (n.º 48)",
+  "opciones": [
+   "Yemen",
+   "Japón",
+   "Bahamas",
+   "Lituania"
+  ],
+  "respuesta_correcta": 2,
+  "explicacion": "Es la bandera de Bahamas.",
+  "imagen": "bandera_48.svg",
+  "fuente": "Dibujo propio simplificado"
+ },
+ {
+  "id": "BAN-0049",
+  "categoria": "Banderas",
+  "dificultad": "dificil",
+  "pregunta": "¿De qué país es esta bandera? (n.º 49)",
+  "opciones": [
+   "Estonia",
+   "Ucrania",
+   "Hungría",
+   "Botsuana"
+  ],
+  "respuesta_correcta": 3,
+  "explicacion": "Es la bandera de Botsuana.",
+  "imagen": "bandera_49.svg",
+  "fuente": "Dibujo propio simplificado"
+ }
+]
